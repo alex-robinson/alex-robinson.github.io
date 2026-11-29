@@ -347,6 +347,34 @@
     "first_seen": "2026-11-26"
   },
   {
+    "title": "Channelized‐Basal‐Melt‐Induced Fracture: A Precursor to D‐29 Iceberg Calving from Roi Baudouin Ice Shelf, East Antarctica",
+    "journal": "JGR Earth Surface",
+    "source": "rss:jgr-earthsurface",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JF008334?af=R",
+    "doi": "10.1029/2025jf008334",
+    "abstract": "Journal of Geophysical Research: Earth Surface, Volume 131, Issue 12, December 2026.",
+    "authors": [
+      "P. H. Jackson",
+      "I. C. Willis",
+      "R. L. Dell",
+      "K. Boxall",
+      "T. R. Chudley"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 22.0,
+    "matched": [
+      "ice shelf",
+      "Antarctica",
+      "calving",
+      "iceberg"
+    ],
+    "published": "2026-11-28",
+    "first_seen": "2026-11-29"
+  },
+  {
     "title": "An age calculator for high-latitude Quaternary foraminifera using amino acid racemization",
     "journal": "Scientific Reports",
     "source": "openalex:paleoclimate",
@@ -1250,6 +1278,73 @@
     "first_seen": "2026-11-27"
   },
   {
+    "title": "Sedimentary Evidence for Flood‐Driven Sediment Delivery From the Greenland Ice Sheet to Disko Bay Fjords",
+    "journal": "Geophysical Research Letters",
+    "source": "rss:grl",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL120784?af=R",
+    "doi": "10.1029/2025gl120784",
+    "abstract": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "authors": [
+      "Ian Delaney",
+      "Samuel Toucanne",
+      "Julia Wellner",
+      "Irina Overeem",
+      "Marjolein Gevers",
+      "Brahimsamba Bomou",
+      "J. Paul Liu",
+      "Ethan Pierce",
+      "Brandee Carlson",
+      "Loïc Biderbost",
+      "Faye Perchanok",
+      "Jules Bredon",
+      "Kristian K. Kjeldsen",
+      "Samuel L. Jaccard"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 10.0,
+    "matched": [
+      "ice sheet",
+      "Greenland"
+    ],
+    "published": "2026-11-28",
+    "first_seen": "2026-11-29"
+  },
+  {
+    "title": "Permafrost Degradation Modulates Recent Silicate Chemical Weathering Records in East Siberian Arctic Shelf Sediments",
+    "journal": "JGR Earth Surface",
+    "source": "rss:jgr-earthsurface",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JF009411?af=R",
+    "doi": "10.1029/2026jf009411",
+    "abstract": "Journal of Geophysical Research: Earth Surface, Volume 131, Issue 12, December 2026.",
+    "authors": [
+      "Zenghui Yu",
+      "Limin Hu",
+      "Anatolii Astakhov",
+      "Fudong Lin",
+      "Jiazong Du",
+      "Li Jiang",
+      "Li Li",
+      "Gang Yang",
+      "Valentina Sattarova",
+      "Yuriy Vasilenko",
+      "Xuefa Shi"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 10.0,
+    "matched": [
+      "Arctic",
+      "permafrost"
+    ],
+    "published": "2026-11-28",
+    "first_seen": "2026-11-29"
+  },
+  {
     "title": "Observationally-constrained CMIP6 projections of a snow-free Northern Hemisphere",
     "journal": "Nature Communications",
     "source": "rss:ncomms",
@@ -1518,6 +1613,36 @@
     ],
     "published": "2026-11-27",
     "first_seen": "2026-11-28"
+  },
+  {
+    "title": "Monsoon-related hydroclimatic variability and post-depositional alteration in coastal loess of Shandong, China, since MIS 6",
+    "journal": "Palaeogeography Palaeoclimatology Palaeoecology",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.palaeo.2026.114370",
+    "doi": "10.1016/j.palaeo.2026.114370",
+    "abstract": null,
+    "authors": [
+      "Lin Zeng",
+      "弋双文",
+      "Xianqiang Meng",
+      "Thomas Stevens",
+      "Zhao Kaige",
+      "Zhenyong Wei",
+      "Xiaoqing Zeng",
+      "Longsheng Wang",
+      "Xianbin Liu",
+      "Wenzhe Lyu"
+    ],
+    "is_editorial": false,
+    "abstract_missing": true,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 8.0,
+    "matched": [
+      "MIS stage"
+    ],
+    "published": "2026-11-24",
+    "first_seen": "2026-11-29"
   },
   {
     "title": "Quantifying the role of temporal-scale-dependent precipitation change in mass balance in the Dongkemadi Glacier, Tibetan Plateau",
@@ -2378,6 +2503,62 @@
     "first_seen": "2026-11-28"
   },
   {
+    "title": "Ice Growth and Decay in a Tibetan Plateau Reservoir: The Coupled Controls From Local Meteorology and Under‐Ice Processes",
+    "journal": "Water Resources Research",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1029/2025wr042997",
+    "doi": "10.1029/2025wr042997",
+    "abstract": "Most reservoirs on the Tibetan Plateau experience seasonal ice cover, yet the mechanisms of their ice processes remain poorly understood. This study monitored ice growth and decay at a typical reservoir over two consecutive winters (2023–2025). Continuous surface heat loss, driven by the Plateau's cold and windy climate with prevailing clear skies, led to average ice growth rates of 1.0 and 0.8 cm day −1 before melting with maximum ice thicknesses of 33.1 and 22.0 cm. Average basal melt rates were 3.1 and 1.8 cm day −1 during the melting periods, exceeding the surface melt rate (1 cm day −1), due to strong solar radiation and snow‐free ice surface. Net longwave radiation dominated the surface heat loss and ice growth, followed by the turbulent heat flux under the region's clear‐sky, low‐humidity, and windy conditions. The water‐ice heat flux F w regulated the basal heat budget and exhibited pronounced seasonal and interannual variations, decreasing during ice growth due to declined transmitted radiation and water temperature, further reduced during snow‐covered periods, but rising sharply during melting. Water‐level drawdown likely suppressed F w through under‐ice heat loss, while warm inflows enhanced F w, accelerating melting. The mean F w were 41.9 and 30.6 W m −2 respectively for these two ice‐seasons, took up 37% and 40% of the conductive heat flux during growth, and were entirely used for basal ablation during melting. These findings provide deep insight into the seasonal evolution of ice cover in Tibetan Plateau reservoirs and highlight the impacts of reservoir operation and unique highland climate.",
+    "authors": [
+      "Ming Li",
+      "Wenfeng Huang",
+      "Ruige Shi",
+      "Wen Zhao",
+      "Sen Li",
+      "Галина Эдуардовна Здоровеннова",
+      "Zhijun Li"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 6.0,
+    "matched": [
+      "surface melt",
+      "basal melt"
+    ],
+    "published": "2026-11-28",
+    "first_seen": "2026-11-29"
+  },
+  {
+    "title": "New calibrations for paleoclimate and paleoaltimetry on the southeastern margin of the Qinghai–Tibetan Plateau: evidence from leaf δ13C and leaf wax n-alkanes in alpine oaks",
+    "journal": "Global and Planetary Change",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.gloplacha.2026.105812",
+    "doi": "10.1016/j.gloplacha.2026.105812",
+    "abstract": null,
+    "authors": [
+      "梁水清",
+      "Tao Su",
+      "XJ Huang",
+      "He Tang",
+      "Jian Huang",
+      "Iuliana Vasiliev",
+      "Andreas Mulch",
+      "Genming Luo"
+    ],
+    "is_editorial": false,
+    "abstract_missing": true,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 6.0,
+    "matched": [
+      "paleoclimate"
+    ],
+    "published": "2026-11-24",
+    "first_seen": "2026-11-29"
+  },
+  {
     "title": "Urban climate dynamics in informal settlements: Spatiotemporal rainfall and temperature variability in Thembelihle, Johannesburg",
     "journal": "PLOS Climate",
     "source": "rss:plos-climate",
@@ -2525,6 +2706,64 @@
     ],
     "published": "2026-11-27",
     "first_seen": "2026-11-27"
+  },
+  {
+    "title": "Reconstructing high-latitude dust deposition: integrating contemporary measurements and sediment archives",
+    "journal": "Earth-Science Reviews",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.earscirev.2026.105776",
+    "doi": "10.1016/j.earscirev.2026.105776",
+    "abstract": "High-latitude dust links terrestrial, atmospheric, cryospheric and aquatic systems, yet its variability across event to millennial timescales remains poorly constrained. We review dust-deposition measurements and reconstruction approaches and evaluate their integration using a worked example from Kangerlussuaq, west Greenland. Following PRISMA principles, four Web of Science searches identified 556 records; after duplicate removal and screening, 114 studies underwent detailed assessment and 29 core studies reporting direct or combined measured and reconstructed deposition records were extracted. Contemporary measurements and environmental archives provide complementary records, but methodological inconsistencies and limited calibration constrain direct flux comparisons. Hall Deposition Trap measurements and sediment records from six lakes show broadly comparable, silt-dominated particle-size signatures and declining deposition with distance from the Greenland Ice Sheet margin. Their absolute fluxes differ, consistent with differences in temporal integration, catchment inputs and within-basin redistribution. Over the last one to two millennia, non-ice-margin lakes show increasing minerogenic accumulation alongside broadly stable particle-size distributions. This indicates greater accumulation of texturally similar material, but does not uniquely distinguish changes in sediment availability, entrainment conditions, transport capacity or provenance. Contrasting proximal and distal accumulation histories further highlight the need to separate local from regional controls. Lake sediments can extend high-latitude dust reconstructions when atmospheric inputs are evaluated alongside catchment and basin processes. Paired monitoring, appropriate sediment-focusing correction, independent source evidence and standardised reporting are central to distinguishing short-term variability from sustained changes in deposition.",
+    "authors": [
+      "Maud A. J. van Soest",
+      "Joanna E. Bullard",
+      "Clay Prater",
+      "Nicholas John Anderson"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 5.0,
+    "matched": [
+      "ice sheet",
+      "Greenland"
+    ],
+    "published": "2026-11-23",
+    "first_seen": "2026-11-29"
+  },
+  {
+    "title": "A comprehensive luminescence chronology for the Middle Palaeolithic Khonako III loess-palaeosol sequence in Southern Tajikistan",
+    "journal": "Quaternary Geochronology",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.quageo.2026.101782",
+    "doi": "10.1016/j.quageo.2026.101782",
+    "abstract": "The Khovaling Loess Plateau in Southern Tajikistan is an important archive for reconstructing past climate change and is of considerable archaeological significance in Central Asia, particularly because of its Lower and Middle Palaeolithic sites. The most extensive assemblages of Middle Palaeolithic industries have been recovered from the Khonako III section, specifically from pedocomplexes (PCs) 2 and 1, as well as from the intervening loess unit L2. In this study, we present a detailed luminescence analysis of the upper part of the Khonako III section, extending down to the upper part of the unit L3, using quartz optically stimulated luminescence (OSL) and polymineral post-infrared infrared stimulated luminescence (pIRIR 200,290 ) dating techniques. We investigated the upper chronological limit of quartz OSL dating and found that parts of the L1 unit might have been affected by post-depositional processes, resulting in differential bleaching between the quartz OSL and polymineral pIRIR 200,290 signals. The polymineral pIRIR 200,290 signal showed generally satisfactory luminescence characteristics. However, dose estimation was found to depend on the size of the test dose when the test dose was within the range of 10–100% of the estimated dose. Based on dose recovery tests, we selected a test dose of approximately 100% of the estimated dose, allowing us to establish a chronology for the L1 to the L3 loess units, ranging from ∼16 ka to ∼220 ka. Notably, deposits accumulated during Marine Isotopic Stage (MIS) 1 are absent from the stratigraphic record. From MIS 2 to MIS 6, no major depositional hiatuses were identified in the section. The deposits of early MIS 7 seem to be missing from the record. Age-depth modelling and calculated dust accumulation rates indicate a major accumulation event at ∼149 ka, followed by substantial accumulation events at ∼60 ka, ∼41 ka and ∼24 ka. Comparison of with our chronology with those of other nearby sections of the Khovaling loess plateau suggests that the timing of closure of the pedocomplexes may vary locally and is not necessarily contemporaneous with the MIS age boundaries. Nonetheless, we attribute the PC2 in Khonako II to MIS 7, despite potential disturbances, and PC1 to MIS 5, confirming that several discrete hominin occupations took place between MIS 7 to MIS 5. Consequently, the industries of PC2 in Khonako III represent the oldest currently known Middle Palaeolithic industries in Central Asia.",
+    "authors": [
+      "Amélie Challier",
+      "Kristina Jørkov Thomsen",
+      "Natalia A. Taratunina",
+      "Andrew Sean Murray",
+      "Guillaume Guérin",
+      "Aske Lohse Sørensen",
+      "Mads Faurschou Knudsen",
+      "Redzhep Kurbanov",
+      "Piotr Sosin",
+      "Olga Meshcheryakova",
+      "Asliddin Karayev",
+      "Jan‐Pieter Buylaert"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 5.0,
+    "matched": [
+      "MIS stage",
+      "climate change"
+    ],
+    "published": "2026-11-24",
+    "first_seen": "2026-11-29"
   },
   {
     "title": "Cryoseismic monitoring in the Schirmacher Oasis, East Antarctica",
@@ -3031,6 +3270,33 @@
     ],
     "published": "2026-11-27",
     "first_seen": "2026-11-27"
+  },
+  {
+    "title": "Even in Low‐Accumulation Dronning Maud Land, Antarctica, Stable Water Isotopes Record Interannual Temperature Variability",
+    "journal": "Geophysical Research Letters",
+    "source": "rss:grl",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123309?af=R",
+    "doi": "10.1029/2026gl123309",
+    "abstract": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "authors": [
+      "Thomas Laepple",
+      "Thomas Münch",
+      "Johannes Freitag",
+      "Maria Hörhold",
+      "Martin Werner",
+      "Melanie Behrens",
+      "Nora Hirsch"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 4.0,
+    "matched": [
+      "Antarctica"
+    ],
+    "published": "2026-11-28",
+    "first_seen": "2026-11-29"
   },
   {
     "title": "Seismically Induced Enhancement of Aquitard Permeability Revealed by Groundwater Responses to Lake Seiches",
