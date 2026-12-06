@@ -785,36 +785,6 @@
     "first_seen": "2026-12-04"
   },
   {
-    "title": "Reconstructing Ross Sea cryosphere–ocean variability during the Miocene Climatic Optimum using palynology",
-    "journal": "Journal of Micropalaeontology",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.5194/jm-45-763-2026",
-    "doi": "10.5194/jm-45-763-2026",
-    "abstract": "The fate of the Antarctic Ice Sheet (AIS) under climate warming remains highly debated. Geological evidence from the warm Miocene Climatic Optimum (MCO, ∼ 17–14.7 Ma) is still limited to a few circum-Antarctic records but generally suggests substantial AIS retreat and reduced or absent sea ice. Yet the magnitude and temporal variability of the cryosphere dynamics within the generally warm MCO remain poorly constrained. Here, we present a marine and terrestrial palynological record from sediments recovered at site U1521 on the outer shelf of the central Ross Sea during the International Ocean Discovery Program (IODP) Expedition 374, spanning portions of the interval ∼ 17.3–14.5 Ma. Dinoflagellate cysts and freshwater-tolerant and brackish-water algae indicate variable surface ocean temperature, productivity and ice melting related to the transition from a marine-terminated ice sheet (16.3–16.2 Ma) to fully open-ocean peak warmth conditions (16.0 Ma). Terrestrial palynomorphs also indicate alternate cooling and warming phases on the hinterland, closely coupled to ice and ocean dynamics. Persistent vegetation implies continued (at least partially) ice-free terrestrial habitats. These results highlight substantial variability in AIS and ocean conditions during the MCO despite an overall warm climate state.",
-    "authors": [
-      "Suning Hou",
-      "Joseph G. Prebble",
-      "Evi Wubben",
-      "Laura De Santis",
-      "Robert M. McKay",
-      "Denise K. Kulhanek",
-      "Francesca Sangiorgi"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 15.0,
-    "matched": [
-      "ice sheet",
-      "cryosphere",
-      "Antarctic",
-      "sea ice"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
     "title": "A benchmark deep learning dataset for the classification of supraglacial lake drainage mechanism across  the central-west Greenland Ice Sheet",
     "journal": "Earth System Science Data",
     "source": "rss:essd",
@@ -1006,35 +976,6 @@
     ],
     "published": "2026-12-04",
     "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Sub-regional warming, cryosphere change, and climate vulnerability hotspots in Pakistan's HKH region: Insights from CMIP6 projections and remote sensing",
-    "journal": "The Science of The Total Environment",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1016/j.scitotenv.2026.182423",
-    "doi": "10.1016/j.scitotenv.2026.182423",
-    "abstract": null,
-    "authors": [
-      "Qurat-ul-Ain Ahmad",
-      "Mohammed Alahmadi",
-      "Anees Ahmad",
-      "Nuzba Shaheen",
-      "Mohsin Tariq",
-      "Muhammad Abid",
-      "Muhammad Arif Goheer"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 12.0,
-    "matched": [
-      "cryosphere",
-      "CMIP",
-      "remote sensing"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
   },
   {
     "title": "Simulated evidence for ice over 1 Ma in the Dome A region,  East Antarctica",
@@ -1277,38 +1218,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "title": "Spatial structure of diatom communities inhabiting Antarctic cryoconite holes",
-    "journal": "Journal of Glaciology",
-    "source": "openalex:0022-1430",
-    "url": "https://doi.org/10.1017/jog.2026.10230",
-    "doi": "10.1017/jog.2026.10230",
-    "abstract": "Cryoconite holes are water-filled depressions on glacier surfaces hosting a broad range of organisms, including diatoms. Yet, the biogeographic structure of these diatom communities has not been explored for the Antarctic Realm. Combining both light microscopy and rbcL metabarcoding, we investigated spatial variation in cryoconite diatom communities across two major Antarctic regions (i.e. Antarctic Peninsula and Continent), each represented by four additional subregions. Well-developed diatom communities were observed in most subregions, with species and genus richness comparable across sites, and molecular results generally in agreement with morphological observations at the genus level. A small number of taxa dominated, with six genera accounting for ~95% of all valves counted. Of these, Psammothidium and Humidophila were the most abundant and prevalent, while the genus Muelleria was common in, yet confined to, one subregion (McMurdo Dry Valleys). Beta-diversity analyses revealed clear differences in diatom community composition among regions and subregions. Notably, ~87% of all species were region-specific (81% on the Peninsula and 73% on the Continent), indicating pronounced spatial structure. Accordingly, our results suggest that the integration of dispersal limitation, environmental characteristics, and regional history influences cryoconite diatom community assembly at large spatial scales, and advance our understanding of microbial ecology within Antarctica.",
-    "authors": [
-      "Raquel Viso",
-      "Jan Kollár",
-      "Kateřina Kopalová",
-      "Linda Nedbalová",
-      "Josef Elster",
-      "Flavia Dory",
-      "Barbara Leoni",
-      "Carla Puigdomenech",
-      "Diane Marie McKnight",
-      "Tyler J. Kohler"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 9.0,
-    "matched": [
-      "glacier",
-      "Antarctic",
-      "Antarctica"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
     "title": "Opportunities and challenges in representing the interactions between urban areas and regional climate change in CORDEX - Lessons learnt from FPS URB-RCC",
     "journal": "PLOS Climate",
     "source": "rss:plos-climate",
@@ -1502,66 +1411,6 @@
     ],
     "published": "2026-12-04",
     "first_seen": "2026-12-05"
-  },
-  {
-    "title": "An open-source tool for mapping key metrics of glacier health from space",
-    "journal": "Journal of Glaciology",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1017/jog.2026.10229",
-    "doi": "10.1017/jog.2026.10229",
-    "abstract": "Satellite-based observations enable monitoring of glacier health metrics, essential for assessing glacier response to climate change and the environmental services they provide. Here, we present a Google Earth Engine tool for automated mapping of key climate- and mass balance- modulated parameters, including total visible ice area, snow-covered area (SCA), accumulation-area ratio, and snowline altitude (often used as a proxy for the equilibrium-line altitude). The tool uses Landsat near-infrared reflectance, commonly used spectral band ratios, and scene-specific thresholding to distinguish snow-covered from ice or firn surfaces. Validation for 60 glaciers across 13 regions shows strong agreement with manual observations of satellite imagery and weaker agreement with field-based observations from the World Glacier Monitoring Service (WGMS), likely reflecting differences in methodology and observation timing. The tool substantially improves WGMS temporal coverage, filling ~63% of glacier-year gaps and increasing the total number of observations (e.g., SCA by ~65%). Beyond the glaciers studied here, the tool is designed to enable efficient and accessible generation of multi-decadal glacier health time series for individual glaciers globally, with appropriate user evaluation and consideration of known limitations. Thus, the tool will hold value for a range of academic and non-academic users, particularly for education, outreach, and community stakeholders.",
-    "authors": [
-      "Kara A. Lamantia",
-      "Laura J. Larocca",
-      "Rainey Aberle",
-      "Fabien Maussion",
-      "James M. Lea"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 8.0,
-    "matched": [
-      "glacier",
-      "firn",
-      "proxy",
-      "climate change"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Sea-level and monsoon precipitation controls on sedimentary organic carbon burial on the northern South China Sea continental shelf during the early Holocene",
-    "journal": "Geo-Marine Letters",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1007/s00367-026-00871-7",
-    "doi": "10.1007/s00367-026-00871-7",
-    "abstract": null,
-    "authors": [
-      "Xiaoxu Qu",
-      "Chao Huang",
-      "Yongyi Luo",
-      "Jiang Huang",
-      "Long Huang",
-      "Deming Kong",
-      "Fajin Chen",
-      "Xin Huang",
-      "Wenfeng Deng",
-      "Aaron P. Potito",
-      "Zhiguo Rao"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 8.0,
-    "matched": [
-      "Holocene",
-      "sea level"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
   },
   {
     "title": "Monsoon-related hydroclimatic variability and post-depositional alteration in coastal loess of Shandong, China, since MIS 6",
@@ -1775,62 +1624,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "title": "Finite‐Source Characterization of Small to Moderate Earthquakes: A Bayesian Inversion Framework for Full Apparent Source Spectra Beyond Corner‐Frequency Limitations",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JB033207?af=R",
-    "doi": "10.1029/2025jb033207",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Zaiwang Liu",
-      "Haoran Meng",
-      "Min Zhou",
-      "Fengjiang Ju",
-      "Chunquan Yu",
-      "Kejie Chen"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 7.0,
-    "matched": [
-      "solid earth",
-      "Bayesian"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Meridional ocean temperature gradient drives climate stability in the Late Ordovician",
-    "journal": "Science Advances",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1126/sciadv.aej0478",
-    "doi": "10.1126/sciadv.aej0478",
-    "abstract": "The Hirnantian glaciation (Late Ordovician, 445 million years ago) involved rapid tropical cooling of ∼7°C, difficult to reproduce without invoking a major decline in atmospheric carbon dioxide (CO 2). A previous modeling study provided an appealing explanation by identifying a climatic instability in the Late Ordovician ocean-atmosphere system using the Fast Ocean Atmosphere Model (FOAM), whereby a modest decrease in atmospheric partial pressure of CO 2 (P co 2) triggered abrupt tropical cooling. Here, our simulations with the comprehensive IPSL-CM5A2 model instead show continuous cooling as P co 2 decreases. We attribute this contrasting behavior to the warmer high-latitude climate simulated by FOAM, which predisposes sea ice to an abrupt transition and arises from overly diffusive ocean dynamics and coupled cloud radiative processes. Yet, broader model intercomparison suggests that climate stability is controlled by the equator-to-pole temperature gradient, rather than by model realism or complexity. These findings have major implications for constraining the onset and evolution of the Hirnantian glaciation, by exploiting proxy-constrained meridional temperature gradients and contrasting model parameterizations as physically motivated end-member hypotheses.",
-    "authors": [
-      "Joseph Naar",
-      "Yannick Donnadieu",
-      "Alexandre Pohl",
-      "Guillaume Le Hir",
-      "Jean‐Baptiste Ladant",
-      "Daniel John Lunt"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 7.0,
-    "matched": [
-      "sea ice",
-      "proxy",
-      "model intercomparison",
-      "parameterization"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
     "title": "A Reassessment of Post‐Breakup Cenozoic Igneous Volumes and Mantle Melt Mechanisms Between the Conjugate Margins of the NE Greenland and Vøring Plateau, NE Atlantic",
     "journal": "JGR Solid Earth",
     "source": "rss:jgr-solidearth",
@@ -1875,120 +1668,6 @@
     ],
     "published": null,
     "first_seen": "2026-12-03"
-  },
-  {
-    "title": "Atmospheric Quasi‐Biweekly Oscillations Induce Marine Heatwaves in the Taiwan Strait",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127379?af=R",
-    "doi": "10.1029/2026gl127379",
-    "abstract": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-    "authors": [
-      "Shihan Li",
-      "Yun Qiu",
-      "Shijian Hu",
-      "Xinyu Lin"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "heat wave"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Seismic legacy effects on warming-induced damage evolution of glacier ice: event-constrained numerical simulations",
-    "journal": "Carbon Neutral Systems",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1007/s44438-026-00044-0",
-    "doi": "10.1007/s44438-026-00044-0",
-    "abstract": "The 2026 Nepal–China mixed rock–ice avalanche raises questions about whether prior seismic disturbances may influence subsequent warming-induced damage in glacier ice. However, the effects of inherited seismic damage on later warming, especially for the weakening of glacier ice, remain poorly understood. Herein, an event-constrained two-dimensional numerical model is developed based on the 2026 avalanche. An irreversible damage model driven by the historical maximum positive principal elastic strain is proposed and implemented in ABAQUS to investigate glacier ice damage evolution under seismic disturbance, warming, and sequential earthquake–warming loading. Results show that seismic disturbance produces localized damage in the upper glacier and near the ice–rock interface, whereas warming induces more widespread basal damage. The incremental area of severe damage ($$D\\ge 0.9$$) exhibits three stages: limited development at warming increments of $$\\Delta T<1.4^\\circ C$$, earlier development under seismic preconditioning at $$1.4^\\circ \\text{C}\\le \\Delta T<4^\\circ \\text{C}$$, and sustained amplification at $$4^\\circ \\text{C}\\le \\Delta T\\le 10^\\circ \\text{C}$$. At $$\\Delta T=10^\\circ C$$, the model-derived incremental severe damage area reaches approximately 2.6 × 104 m2 with seismic preconditioning, about 3.3 times 7.9 × 103 m2 under warming alone. Moreover, a nearly continuous zone of severe basal damage near the ice–rock interface develops at $$\\Delta T=4^\\circ \\text{C}$$ with seismic pre-disturbance, compared with 8 °C without it. These findings indicate that seismic legacy preferentially intensifies severe damage in previously weakened regions and promotes earlier damage localization under subsequent warming, providing mechanistic insights relevant to climate-related mountain hazard and vulnerability assessment.",
-    "authors": [
-      "Tian Zhang",
-      "Lin Wu",
-      "Xiaoqin Li",
-      "Prem Bahadur Thapa",
-      "Yuxiang Hu",
-      "Yu Lan",
-      "Liming Tian",
-      "Qin Zhou",
-      "Ru Zhang",
-      "Jianfeng Liu",
-      "Christian Truitt Lüddeke",
-      "Aimin Xue",
-      "Shihan Shan",
-      "Shengyou Zhang"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "glacier",
-      "irreversible",
-      "numerical method"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Early–Middle Holocene humid period in the central Mediterranean from speleothem growth at Grotta della Serratura (Southern Italy)",
-    "journal": "Journal of Quaternary Science",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1002/jqs.70144",
-    "doi": "10.1002/jqs.70144",
-    "abstract": "A phase of speleothem deposition within the Holocene archeological succession of the Serratura Cave (Southern Italy) indicates a period of increasing precipitation in the area. The related increment of cave dripping was probably responsible for the cessation of human occupation in the cave, because of unfavorable conditions. 230 Th/U dating of one flowstone and three stalagmites indicate carbonate deposition from ca. 9.5 to 7.8 ka BP. This interval of growth is in reasonable agreement with a wetter phase identified by δ 18 O record at Corchia Cave and increasing flooding at Renella Cave, both in the Apuan Alps (Central Italy). A review of terrestrial records in peninsular Italy further evidences a wetter Early–Middle Holocene, although lacustrine lake level may suggest different seasonal distribution of rainfall in different areas. However, there are still several open questions concerning the chronology of this wetter interval and its synchronicity over different areas.",
-    "authors": [
-      "Giovanni Zanchetta",
-      "Ilaria Isola",
-      "Mónica Bini",
-      "Giulia Cheli",
-      "Hai Cheng",
-      "Andrea Columbu",
-      "Mauro Antonio Di Vito",
-      "Fabio Martini",
-      "Lucia Sarti",
-      "Jue Xue"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "Holocene"
-    ],
-    "published": "2026-11-26",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Response to correspondence on “Beyond evaporation: Strengthening the paleoclimatic interpretation of lacustrine dolomite”",
-    "journal": "Solid Earth Sciences",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.sesci.2026.100348",
-    "doi": "10.1016/j.sesci.2026.100348",
-    "abstract": null,
-    "authors": [
-      "Pu Zhang",
-      "Weiguo Liu",
-      "Ning Wang",
-      "Zhaofeng Zhang"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "paleoclimate"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
   },
   {
     "title": "Ice Growth and Decay in a Tibetan Plateau Reservoir: The Coupled Controls From Local Meteorology and Under‐Ice Processes",
@@ -2830,6 +2509,55 @@
     "first_seen": "2026-12-05"
   },
   {
+    "title": "In Situ Stress Measurements in Contourite Drifts Reveal the Stress Field and Its Control of Subsurface Fluid Dynamics in the Eastern Fram Strait, High Arctic",
+    "journal": "JGR Solid Earth",
+    "source": "rss:jgr-solidearth",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034164?af=R",
+    "doi": "10.1029/2026jb034164",
+    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "authors": [
+      "Y. Sakai",
+      "A. Plaza‐Faverola",
+      "W. Lin",
+      "Y. Yamamoto",
+      "O. Libman‐Roshal",
+      "L. Monito",
+      "R. G. Lucchi",
+      "K. St. John",
+      "T. A. Ronge",
+      "B. Reilly",
+      "Y. Zhong",
+      "J. Gruetzner",
+      "Y. Rosenthal",
+      "K. Husum",
+      "M. A. Barcena",
+      "S. De Schepper",
+      "A. González‐Lanchas",
+      "Y. Suganuma",
+      "C. Gebhardt",
+      "A. R. Lam",
+      "A. V. Sijinkumar",
+      "G. Goss",
+      "N. Greco",
+      "A. K. I. U. Kapuge",
+      "Y. Liu",
+      "M. Iizuka",
+      "L. Duxbury",
+      "L. Haygood"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 5.0,
+    "matched": [
+      "Arctic",
+      "solid earth"
+    ],
+    "published": "2026-12-05",
+    "first_seen": "2026-12-06"
+  },
+  {
     "title": "Even in Low‐Accumulation Dronning Maud Land, Antarctica, Stable Water Isotopes Record Interannual Temperature Variability",
     "journal": "Geophysical Research Letters",
     "source": "rss:grl",
@@ -3427,283 +3155,28 @@
     "first_seen": "2026-12-05"
   },
   {
-    "title": "Microstructural Evolution of San Carlos Olivine Aggregates Deformed to High Strain in Torsion",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034417?af=R",
-    "doi": "10.1029/2026jb034417",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
+    "journal": "Nature Communications",
+    "source": "rss:ncomms",
+    "url": "https://www.nature.com/articles/s41467-026-80030-9",
+    "doi": "10.1038/s41467-026-80030-9",
+    "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80030-9 This data-driven study identifies global patterns of organic carbon content in continental margin sediments. Cold, low-oxygen and permafrost-fed margins hold more organic carbon, while warm, oxygen-rich and broad margins hold less organic carbon.",
     "authors": [
-      "Cameron D. Meyers",
-      "David L. Kohlstedt"
+      "Sarah Paradis",
+      "Lisa Bröder",
+      "Nicolas Gruber",
+      "Timothy I. Eglinton"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 3.0,
+    "score": 4.0,
     "matched": [
-      "solid earth"
+      "permafrost"
     ],
-    "published": "2026-11-28",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Revealing a Doublet Moho Beneath the Songliao Basin Using a Physics‐Guided Deep Learning Approach for Passive Seismic Body Wave Detection",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JB033690?af=R",
-    "doi": "10.1029/2025jb033690",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Xin Fang",
-      "Zhongyuan Jin",
-      "Meiwen Chen"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-28",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Pulsed Uplift and Southeastward Propagation of the Northeastern Tibetan Plateau During the Middle to Late Miocene",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035380?af=R",
-    "doi": "10.1029/2026jb035380",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Bingshuai Li",
-      "Maodu Yan",
-      "Junling Pei",
-      "Weilin Zhang",
-      "Xiaomin Fang",
-      "Yi Chen",
-      "Jing Bao"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-28",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Locating a Landslide at Ngauruhoe (New Zealand): Comparison of Seismic Amplitude‐Based Methods and Seismo‐Acoustic Arrival Times",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035602?af=R",
-    "doi": "10.1029/2026jb035602",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "L. M. Watson",
-      "O. D. Lamb"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Controls on the Tectonic Evolution of the Early Earth: 2. Contrasted Effects of Water",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034564?af=R",
-    "doi": "10.1029/2026jb034564",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Charitra Jain",
-      "Stephan V. Sobolev"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Spatiotemporal Stress Evolution During Utah FORGE Stage 3 Stimulation Using Focal Mechanisms",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034493?af=R",
-    "doi": "10.1029/2026jb034493",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Ahmad Mohammadi",
-      "Xiaowei Chen",
-      "Ahmad Ghassemi",
-      "Nori Nakata"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Multitechnique Deep Seismic Imaging of the Petit‐Spot Volcanoes Province in the Japan Trench Area From Wide‐Angle OBS Data",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034281?af=R",
-    "doi": "10.1029/2026jb034281",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Andrzej Górszczyk",
-      "Yousef Amirzadeh",
-      "Gou Fujie",
-      "Serge Sambolian"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Controls on the Tectonic Evolution of the Early Earth: 1. Composite Rheology",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034559?af=R",
-    "doi": "10.1029/2026jb034559",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Charitra Jain",
-      "Stephan V. Sobolev"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Enhancement Flow for Ambient Noise Surface Waves and its Application to Unveil the Changbaishan Crustal Magmatic‐Hydrothermal Reservoirs",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034943?af=R",
-    "doi": "10.1029/2026jb034943",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Deng Pan",
-      "Ji Gao",
-      "Haijiang Zhang"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Mapping the Ivrea Geophysical Body Beneath the Western Alps Using Receiver Functions Analysis",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035072?af=R",
-    "doi": "10.1029/2026jb035072",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "J. M. Confal",
-      "S. Pondrelli",
-      "S. Salimbeni",
-      "N. Piana Agostinetti"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Measuring the Strength of an Intraslab Fault (II): Stress‐Field‐Based Estimates for the 2003 M7.1 Miyagi Sequence",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034846?af=R",
-    "doi": "10.1029/2026jb034846",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Lucile Costes",
-      "David Marsan",
-      "Blandine Gardonio"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Measuring the Strength of an Intraslab Fault (I): Seismicity‐Based Estimates for the 2003 M7.1 Miyagi Sequence",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034845?af=R",
-    "doi": "10.1029/2026jb034845",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Lucile Costes",
-      "Blandine Gardonio",
-      "David Marsan"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-11-27",
-    "first_seen": "2026-11-28"
+    "published": null,
+    "first_seen": "2026-12-06"
   },
   {
     "title": "Metasurface accelerated neural networks for gaze estimation in AR and VR",
@@ -4005,6 +3478,60 @@
     ],
     "published": "2026-12-04",
     "first_seen": "2026-12-05"
+  },
+  {
+    "title": "Exploring the Geological Structures in the Aseismic Zone of Taiwan",
+    "journal": "JGR Solid Earth",
+    "source": "rss:jgr-solidearth",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034508?af=R",
+    "doi": "10.1029/2026jb034508",
+    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "authors": [
+      "Yutsung Lo",
+      "Hsin‐Hua Huang",
+      "Horng‐Yuan Yen",
+      "Chung‐Pai Chang"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "solid earth"
+    ],
+    "published": "2026-12-06",
+    "first_seen": "2026-12-06"
+  },
+  {
+    "title": "Spatiotemporal Complexity of Megathrust Seismicity Controlled by Subducted‐Sediment Properties, Shear Heating, and Dehydration",
+    "journal": "JGR Solid Earth",
+    "source": "rss:jgr-solidearth",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034888?af=R",
+    "doi": "10.1029/2026jb034888",
+    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "authors": [
+      "C. H. Lin",
+      "J. Q. Fang",
+      "W. Mao",
+      "E. Armstrong",
+      "Z. C. Zhuo",
+      "J. N. Hooker",
+      "D. M. Fisher",
+      "E. Tan",
+      "G. Hirth",
+      "J. T. Freymueller"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "solid earth"
+    ],
+    "published": "2026-12-06",
+    "first_seen": "2026-12-06"
   },
   {
     "title": "Rising temperatures and obesity: A socio-ecological perspective in the United States",
