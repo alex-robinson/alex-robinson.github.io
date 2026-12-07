@@ -369,34 +369,6 @@
     "first_seen": "2026-12-01"
   },
   {
-    "title": "Channelized‐Basal‐Melt‐Induced Fracture: A Precursor to D‐29 Iceberg Calving from Roi Baudouin Ice Shelf, East Antarctica",
-    "journal": "JGR Earth Surface",
-    "source": "rss:jgr-earthsurface",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JF008334?af=R",
-    "doi": "10.1029/2025jf008334",
-    "abstract": "Journal of Geophysical Research: Earth Surface, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "P. H. Jackson",
-      "I. C. Willis",
-      "R. L. Dell",
-      "K. Boxall",
-      "T. R. Chudley"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 22.0,
-    "matched": [
-      "ice shelf",
-      "Antarctica",
-      "calving",
-      "iceberg"
-    ],
-    "published": "2026-11-28",
-    "first_seen": "2026-11-29"
-  },
-  {
     "title": "Mass Loss From the Greenland Ice Sheet in Response to Ice Shelf Collapse",
     "journal": "Geophysical Research Letters",
     "source": "rss:grl",
@@ -420,6 +392,35 @@
     ],
     "published": "2026-12-03",
     "first_seen": "2026-12-05"
+  },
+  {
+    "title": "Temporal variability of glacier calving at Nordenskiöldbreen, Svalbard, revealed by a seismo‐acoustic seabed array",
+    "journal": "Near Surface Geophysics",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1002/nsg.70101",
+    "doi": "10.1002/nsg.70101",
+    "abstract": "Monitoring glacier activity is important for understanding mass loss from Arctic tidewater glaciers, but continuous observations remain challenging because of the remote and harsh environments in which these glaciers occur. In this study, we investigate glacier activity at Nordenskiöldbreen, a partly marine‐terminating glacier in Svalbard, using passive seismo‐acoustic data recorded by 28 ocean‐bottom nodes deployed in Adolfbukta for 5 weeks during autumn 2021. The primary objective was to characterize temporal variability in calving activity and assess its relationship to environmental conditions. The study period spanned a transition from predominantly above‐freezing to subfreezing weather conditions, allowing investigation of glacier activity under changing conditions. Hydrophone recordings exhibited higher signal‐to‐noise ratios than geophone recordings. Glacier‐related signals were identified using a multi‐band short‐term‐average over long‐term‐average detector applied to hydrophone recordings, resulting in 15,406 detected events. Detections were complemented by spectrogram analysis, root‐mean‐square amplitude analysis and array‐based source localization. Events with dominant energy in the 3.0–6.0 Hz band exhibit emergent waveforms, broadband spectral content and back‐azimuths consistent with origins at the marine‐terminating sectors of the glacier and are therefore interpreted as calving events. At progressively higher frequencies, signals are interpreted as increasingly dominated by ice fracturing, either occurring independently or as part of the calving process. The occurrence rate of calving‐dominated events decreased markedly throughout the deployment and was substantially higher during above‐freezing than subfreezing conditions. In contrast, we find little evidence that tidal or oceanic conditions exert strong control on glacier activity. Analysis of the continuous acoustic field showed that background noise levels were primarily controlled by wind strength, and no persistent tremor associated with subglacial hydrological processes was observed. These results demonstrate that seabed seismo‐acoustic arrays can provide an effective tool for monitoring glacier calving and suggest that atmospheric conditions were an important control on short‐term calving variability at Nordenskiöldbreen during autumn 2021.",
+    "authors": [
+      "Helene Meling Stemland",
+      "Bent Ole Ruud",
+      "Tor Arne Johansen",
+      "Marianna Anichini"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 22.0,
+    "matched": [
+      "subglacial",
+      "glacier",
+      "Arctic",
+      "calving",
+      "mass loss",
+      "tidewater glacier"
+    ],
+    "published": "2026-12-05",
+    "first_seen": "2026-12-07"
   },
   {
     "title": "Modelling and parameterisation of ice-shelf melting in the Amundsen Sea, Antarctica",
@@ -813,6 +814,37 @@
     "first_seen": "2026-12-03"
   },
   {
+    "title": "A discontinuous Middle–Late Pleistocene valley record from Klishchyntsi, Middle Dnieper, Ukraine: Dnieperian glaciation, periglacial modification and loess deposition",
+    "journal": "Journal of Quaternary Science",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1002/jqs.70151",
+    "doi": "10.1002/jqs.70151",
+    "abstract": "Multiproxy analyses of the approximately 33‐m‐thick Klishchyntsi section in the Middle Dnieper valley, Ukraine, document a discontinuous succession affected by glacial and periglacial processes. The oldest palaeosol complex, S4, is correlated with Marine Isotope Stage (MIS) 11; S4‐I is tentatively assigned to the Holsteinian Interglacial (MIS 11c), and L4 and S3 to MIS 10 and MIS 9. The glacigenic complex comprises glaciolacustrine deposits overlain by probable mass‐flow diamicton and is regionally assigned to Dnieper 1/MIS 8 (Saale I, Saalian Complex). Beneath it, L3 contains a short interval of reversed remanence directions in L3LL1 and yields optically stimulated luminescence (OSL) ages mainly within MIS 6. Frost structures in the lower glaciolacustrine deposits indicate post‐depositional modification; probable solifluction affected sediments above the complex. These features cannot distinguish permafrost from deep seasonal freezing. Reworked sediments are coarser, less well sorted and more often multimodal than the upper loess. Above L2 loess, the S1 palaeosol is followed by the bipartite L1SS1 complex. Thin L1LL1 loess is OSL‐dated to MIS 2. Spectrophotometric contrasts distinguish palaeosols even where geochemical differentiation is weak. Sediment reworking below and above the glacigenic complex may account for inherited properties in younger valley deposits.",
+    "authors": [
+      "Przemysław Mroczek",
+      "Maryna Komar",
+      "Jerzy Nawrocki",
+      "Jacek Skurzyński",
+      "Karol Standzikowski",
+      "Maria Łanczont",
+      "Oleksyi Krokhmal",
+      "Sergiy Prylypko"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 15.0,
+    "matched": [
+      "interglacial",
+      "marine isotope stage",
+      "MIS stage",
+      "permafrost"
+    ],
+    "published": "2026-12-05",
+    "first_seen": "2026-12-07"
+  },
+  {
     "title": "Thaw slump erosion accelerates fluvial sediment transport after a heatwave on the Taymyr Peninsula, Russia",
     "journal": "The Cryosphere",
     "source": "rss:tc",
@@ -1076,73 +1108,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "title": "Sedimentary Evidence for Flood‐Driven Sediment Delivery From the Greenland Ice Sheet to Disko Bay Fjords",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL120784?af=R",
-    "doi": "10.1029/2025gl120784",
-    "abstract": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-    "authors": [
-      "Ian Delaney",
-      "Samuel Toucanne",
-      "Julia Wellner",
-      "Irina Overeem",
-      "Marjolein Gevers",
-      "Brahimsamba Bomou",
-      "J. Paul Liu",
-      "Ethan Pierce",
-      "Brandee Carlson",
-      "Loïc Biderbost",
-      "Faye Perchanok",
-      "Jules Bredon",
-      "Kristian K. Kjeldsen",
-      "Samuel L. Jaccard"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "ice sheet",
-      "Greenland"
-    ],
-    "published": "2026-11-28",
-    "first_seen": "2026-11-29"
-  },
-  {
-    "title": "Permafrost Degradation Modulates Recent Silicate Chemical Weathering Records in East Siberian Arctic Shelf Sediments",
-    "journal": "JGR Earth Surface",
-    "source": "rss:jgr-earthsurface",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JF009411?af=R",
-    "doi": "10.1029/2026jf009411",
-    "abstract": "Journal of Geophysical Research: Earth Surface, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Zenghui Yu",
-      "Limin Hu",
-      "Anatolii Astakhov",
-      "Fudong Lin",
-      "Jiazong Du",
-      "Li Jiang",
-      "Li Li",
-      "Gang Yang",
-      "Valentina Sattarova",
-      "Yuriy Vasilenko",
-      "Xuefa Shi"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "Arctic",
-      "permafrost"
-    ],
-    "published": "2026-11-28",
-    "first_seen": "2026-11-29"
-  },
-  {
     "title": "Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise",
     "journal": "Science Advances",
     "source": "rss:sciadv",
@@ -1216,6 +1181,53 @@
     ],
     "published": "2026-12-04",
     "first_seen": "2026-12-05"
+  },
+  {
+    "title": "A Lagrangian View of Water Contribution and Property Transformation in the Upper Limb of the AMOC Based on GLORYS12v1",
+    "journal": "JGR Oceans",
+    "source": "rss:jgr-oceans",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024470?af=R",
+    "doi": "10.1029/2026jc024470",
+    "abstract": "Journal of Geophysical Research: Oceans, Volume 131, Issue 12, December 2026.",
+    "authors": [
+      "Cristina Arumi",
+      "Ignasi Vallès‐Casanova",
+      "Matthew R. Mazloff",
+      "Alonso Hernández‐Guerra"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 10.0,
+    "matched": [
+      "AMOC"
+    ],
+    "published": "2026-12-07",
+    "first_seen": "2026-12-07"
+  },
+  {
+    "title": "Antarctic ice sheet slope statistics preserved at low sampling rates",
+    "journal": "Scientific Reports",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1038/s41598-026-63534-8",
+    "doi": "10.1038/s41598-026-63534-8",
+    "abstract": null,
+    "authors": [
+      "Yuan Li",
+      "Hong-Ya Li"
+    ],
+    "is_editorial": false,
+    "abstract_missing": true,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 10.0,
+    "matched": [
+      "ice sheet",
+      "Antarctic"
+    ],
+    "published": "2026-12-07",
+    "first_seen": "2026-12-07"
   },
   {
     "title": "Opportunities and challenges in representing the interactions between urban areas and regional climate change in CORDEX - Lessons learnt from FPS URB-RCC",
@@ -1413,34 +1425,26 @@
     "first_seen": "2026-12-05"
   },
   {
-    "title": "Monsoon-related hydroclimatic variability and post-depositional alteration in coastal loess of Shandong, China, since MIS 6",
-    "journal": "Palaeogeography Palaeoclimatology Palaeoecology",
+    "title": "Short-period Variations in the Earth’s Insolation: Latitudinal and Seasonal Variability",
+    "journal": "Atmospheric and Oceanic Optics",
     "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.palaeo.2026.114370",
-    "doi": "10.1016/j.palaeo.2026.114370",
-    "abstract": null,
+    "url": "https://doi.org/10.1134/s1024856026700715",
+    "doi": "10.1134/s1024856026700715",
+    "abstract": "Variations in solar radiation caused by perturbations of the Earth’s orbital motion by the Moon and some other planets of the solar system are studied. Short-period variations in the Earth’s insolation in the range of periods 3 months to 30 years over the period from 1300 to 3000 are considered. The amplitudes, periods, and phases of the main short-period oscillations for 12 astronomical months in the latitude range 90° S to 90° N are estimated. Calculations of seasonal and latitude dependences of periods and amplitudes of solar radiation arriving to the top of the atmosphere have shown that the periods of oscillations from 3 to 30 years are near constant and independent of latitude and time. Near the equinoxes, amplitudes in these oscillations caused by perturbations of the Earth’s orbit by Venus, Mars, Jupiter, and Saturn are approximately symmetrical relative to the equator; near the solstices, the region of maximal amplitudes shifts towards the high latitudes of the summer hemisphere. Two closely spaced oscillations with periods of 2.6702 ± 0.0001 and 2.7154 ± 0.0001 years with different latitudinal and seasonal dependences are shown to exist in all latitudinal zones probably for the first time. The spatiotemporal variations in the 2.71-year oscillation are similar to the variations in the 18.6-year oscillation associated with the Moon, with a minimum at the equator and a maximum at high latitudes, and the 2.67-year variations are caused by perturbations of the Earth’s orbit by Venus. The results of calculations of seasonal and latitudinal variations in solar radiation can be useful in climate modeling and analysis of the influence of short-period insolation variations on different geophysical and other processes.",
     "authors": [
-      "Lin Zeng",
-      "弋双文",
-      "Xianqiang Meng",
-      "Thomas Stevens",
-      "Zhao Kaige",
-      "Zhenyong Wei",
-      "Xiaoqing Zeng",
-      "Longsheng Wang",
-      "Xianbin Liu",
-      "Wenzhe Lyu"
+      "K. N. Visheratin",
+      "V. M. Fedorov"
     ],
     "is_editorial": false,
-    "abstract_missing": true,
+    "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 8.0,
+    "score": 9.0,
     "matched": [
-      "MIS stage"
+      "insolation"
     ],
-    "published": "2026-11-24",
-    "first_seen": "2026-11-29"
+    "published": "2026-12-01",
+    "first_seen": "2026-12-07"
   },
   {
     "title": "Observation‐Constrained Projections Reveal Reduced Intensification of Humid Heat Extremes Under Climate Change",
@@ -1624,6 +1628,31 @@
     "first_seen": "2026-12-05"
   },
   {
+    "title": "Mixing vs. stratification corresponds to opposing oxygenation trends in the Pacific water column during the last deglaciation",
+    "journal": "Global and Planetary Change",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.gloplacha.2026.105836",
+    "doi": "10.1016/j.gloplacha.2026.105836",
+    "abstract": null,
+    "authors": [
+      "Mengyuan Wang",
+      "Changfeng Feng",
+      "Luyuan Hu",
+      "Qin Zhou",
+      "Liping Tian"
+    ],
+    "is_editorial": false,
+    "abstract_missing": true,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 8.0,
+    "matched": [
+      "deglaciation"
+    ],
+    "published": "2026-12-01",
+    "first_seen": "2026-12-07"
+  },
+  {
     "title": "A Reassessment of Post‐Breakup Cenozoic Igneous Volumes and Mantle Melt Mechanisms Between the Conjugate Margins of the NE Greenland and Vøring Plateau, NE Atlantic",
     "journal": "JGR Solid Earth",
     "source": "rss:jgr-solidearth",
@@ -1668,62 +1697,6 @@
     ],
     "published": null,
     "first_seen": "2026-12-03"
-  },
-  {
-    "title": "Ice Growth and Decay in a Tibetan Plateau Reservoir: The Coupled Controls From Local Meteorology and Under‐Ice Processes",
-    "journal": "Water Resources Research",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1029/2025wr042997",
-    "doi": "10.1029/2025wr042997",
-    "abstract": "Most reservoirs on the Tibetan Plateau experience seasonal ice cover, yet the mechanisms of their ice processes remain poorly understood. This study monitored ice growth and decay at a typical reservoir over two consecutive winters (2023–2025). Continuous surface heat loss, driven by the Plateau's cold and windy climate with prevailing clear skies, led to average ice growth rates of 1.0 and 0.8 cm day −1 before melting with maximum ice thicknesses of 33.1 and 22.0 cm. Average basal melt rates were 3.1 and 1.8 cm day −1 during the melting periods, exceeding the surface melt rate (1 cm day −1), due to strong solar radiation and snow‐free ice surface. Net longwave radiation dominated the surface heat loss and ice growth, followed by the turbulent heat flux under the region's clear‐sky, low‐humidity, and windy conditions. The water‐ice heat flux F w regulated the basal heat budget and exhibited pronounced seasonal and interannual variations, decreasing during ice growth due to declined transmitted radiation and water temperature, further reduced during snow‐covered periods, but rising sharply during melting. Water‐level drawdown likely suppressed F w through under‐ice heat loss, while warm inflows enhanced F w, accelerating melting. The mean F w were 41.9 and 30.6 W m −2 respectively for these two ice‐seasons, took up 37% and 40% of the conductive heat flux during growth, and were entirely used for basal ablation during melting. These findings provide deep insight into the seasonal evolution of ice cover in Tibetan Plateau reservoirs and highlight the impacts of reservoir operation and unique highland climate.",
-    "authors": [
-      "Ming Li",
-      "Wenfeng Huang",
-      "Ruige Shi",
-      "Wen Zhao",
-      "Sen Li",
-      "Галина Эдуардовна Здоровеннова",
-      "Zhijun Li"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "surface melt",
-      "basal melt"
-    ],
-    "published": "2026-11-28",
-    "first_seen": "2026-11-29"
-  },
-  {
-    "title": "New calibrations for paleoclimate and paleoaltimetry on the southeastern margin of the Qinghai–Tibetan Plateau: evidence from leaf δ13C and leaf wax n-alkanes in alpine oaks",
-    "journal": "Global and Planetary Change",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.gloplacha.2026.105812",
-    "doi": "10.1016/j.gloplacha.2026.105812",
-    "abstract": null,
-    "authors": [
-      "梁水清",
-      "Tao Su",
-      "XJ Huang",
-      "He Tang",
-      "Jian Huang",
-      "Iuliana Vasiliev",
-      "Andreas Mulch",
-      "Genming Luo"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "paleoclimate"
-    ],
-    "published": "2026-11-24",
-    "first_seen": "2026-11-29"
   },
   {
     "title": "Mid‐Latitude Wave Activity Shapes Six Distinct Heat Wave Regimes Across the Contiguous United States",
@@ -2245,64 +2218,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "title": "Reconstructing high-latitude dust deposition: integrating contemporary measurements and sediment archives",
-    "journal": "Earth-Science Reviews",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.earscirev.2026.105776",
-    "doi": "10.1016/j.earscirev.2026.105776",
-    "abstract": "High-latitude dust links terrestrial, atmospheric, cryospheric and aquatic systems, yet its variability across event to millennial timescales remains poorly constrained. We review dust-deposition measurements and reconstruction approaches and evaluate their integration using a worked example from Kangerlussuaq, west Greenland. Following PRISMA principles, four Web of Science searches identified 556 records; after duplicate removal and screening, 114 studies underwent detailed assessment and 29 core studies reporting direct or combined measured and reconstructed deposition records were extracted. Contemporary measurements and environmental archives provide complementary records, but methodological inconsistencies and limited calibration constrain direct flux comparisons. Hall Deposition Trap measurements and sediment records from six lakes show broadly comparable, silt-dominated particle-size signatures and declining deposition with distance from the Greenland Ice Sheet margin. Their absolute fluxes differ, consistent with differences in temporal integration, catchment inputs and within-basin redistribution. Over the last one to two millennia, non-ice-margin lakes show increasing minerogenic accumulation alongside broadly stable particle-size distributions. This indicates greater accumulation of texturally similar material, but does not uniquely distinguish changes in sediment availability, entrainment conditions, transport capacity or provenance. Contrasting proximal and distal accumulation histories further highlight the need to separate local from regional controls. Lake sediments can extend high-latitude dust reconstructions when atmospheric inputs are evaluated alongside catchment and basin processes. Paired monitoring, appropriate sediment-focusing correction, independent source evidence and standardised reporting are central to distinguishing short-term variability from sustained changes in deposition.",
-    "authors": [
-      "Maud A. J. van Soest",
-      "Joanna E. Bullard",
-      "Clay Prater",
-      "Nicholas John Anderson"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 5.0,
-    "matched": [
-      "ice sheet",
-      "Greenland"
-    ],
-    "published": "2026-11-23",
-    "first_seen": "2026-11-29"
-  },
-  {
-    "title": "A comprehensive luminescence chronology for the Middle Palaeolithic Khonako III loess-palaeosol sequence in Southern Tajikistan",
-    "journal": "Quaternary Geochronology",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.quageo.2026.101782",
-    "doi": "10.1016/j.quageo.2026.101782",
-    "abstract": "The Khovaling Loess Plateau in Southern Tajikistan is an important archive for reconstructing past climate change and is of considerable archaeological significance in Central Asia, particularly because of its Lower and Middle Palaeolithic sites. The most extensive assemblages of Middle Palaeolithic industries have been recovered from the Khonako III section, specifically from pedocomplexes (PCs) 2 and 1, as well as from the intervening loess unit L2. In this study, we present a detailed luminescence analysis of the upper part of the Khonako III section, extending down to the upper part of the unit L3, using quartz optically stimulated luminescence (OSL) and polymineral post-infrared infrared stimulated luminescence (pIRIR 200,290 ) dating techniques. We investigated the upper chronological limit of quartz OSL dating and found that parts of the L1 unit might have been affected by post-depositional processes, resulting in differential bleaching between the quartz OSL and polymineral pIRIR 200,290 signals. The polymineral pIRIR 200,290 signal showed generally satisfactory luminescence characteristics. However, dose estimation was found to depend on the size of the test dose when the test dose was within the range of 10–100% of the estimated dose. Based on dose recovery tests, we selected a test dose of approximately 100% of the estimated dose, allowing us to establish a chronology for the L1 to the L3 loess units, ranging from ∼16 ka to ∼220 ka. Notably, deposits accumulated during Marine Isotopic Stage (MIS) 1 are absent from the stratigraphic record. From MIS 2 to MIS 6, no major depositional hiatuses were identified in the section. The deposits of early MIS 7 seem to be missing from the record. Age-depth modelling and calculated dust accumulation rates indicate a major accumulation event at ∼149 ka, followed by substantial accumulation events at ∼60 ka, ∼41 ka and ∼24 ka. Comparison of with our chronology with those of other nearby sections of the Khovaling loess plateau suggests that the timing of closure of the pedocomplexes may vary locally and is not necessarily contemporaneous with the MIS age boundaries. Nonetheless, we attribute the PC2 in Khonako II to MIS 7, despite potential disturbances, and PC1 to MIS 5, confirming that several discrete hominin occupations took place between MIS 7 to MIS 5. Consequently, the industries of PC2 in Khonako III represent the oldest currently known Middle Palaeolithic industries in Central Asia.",
-    "authors": [
-      "Amélie Challier",
-      "Kristina Jørkov Thomsen",
-      "Natalia A. Taratunina",
-      "Andrew Sean Murray",
-      "Guillaume Guérin",
-      "Aske Lohse Sørensen",
-      "Mads Faurschou Knudsen",
-      "Redzhep Kurbanov",
-      "Piotr Sosin",
-      "Olga Meshcheryakova",
-      "Asliddin Karayev",
-      "Jan‐Pieter Buylaert"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 5.0,
-    "matched": [
-      "MIS stage",
-      "climate change"
-    ],
-    "published": "2026-11-24",
-    "first_seen": "2026-11-29"
-  },
-  {
     "title": "Exploring Thwaites Glacier over the 20th century using a coupled ice-ocean model",
     "journal": "The Cryosphere",
     "source": "rss:tc",
@@ -2556,33 +2471,6 @@
     ],
     "published": "2026-12-05",
     "first_seen": "2026-12-06"
-  },
-  {
-    "title": "Even in Low‐Accumulation Dronning Maud Land, Antarctica, Stable Water Isotopes Record Interannual Temperature Variability",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123309?af=R",
-    "doi": "10.1029/2026gl123309",
-    "abstract": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-    "authors": [
-      "Thomas Laepple",
-      "Thomas Münch",
-      "Johannes Freitag",
-      "Maria Hörhold",
-      "Martin Werner",
-      "Melanie Behrens",
-      "Nora Hirsch"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "Antarctica"
-    ],
-    "published": "2026-11-28",
-    "first_seen": "2026-11-29"
   },
   {
     "title": "Rapid mass loss and climate-driven dynamics of the Juvfonne ice patch, Norway",
@@ -3179,6 +3067,28 @@
     "first_seen": "2026-12-06"
   },
   {
+    "title": "Machine learning based glacier mapping using dual-orbit sentinel-1 SAR coherence and topographic context",
+    "journal": "Cold Regions Science and Technology",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1016/j.coldregions.2026.105227",
+    "doi": "10.1016/j.coldregions.2026.105227",
+    "abstract": null,
+    "authors": [
+      "Ahmet Tarık Torun"
+    ],
+    "is_editorial": false,
+    "abstract_missing": true,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 4.0,
+    "matched": [
+      "glacier",
+      "machine learning"
+    ],
+    "published": "2026-12-01",
+    "first_seen": "2026-12-07"
+  },
+  {
     "title": "Metasurface accelerated neural networks for gaze estimation in AR and VR",
     "journal": "Nature Communications",
     "source": "rss:ncomms",
@@ -3534,6 +3444,31 @@
     "first_seen": "2026-12-06"
   },
   {
+    "title": "Great Lakes Ice Phenology: A New Model to Examine Ice Cover Variability, Timing, and Extent",
+    "journal": "Water Resources Research",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1029/2026wr043819",
+    "doi": "10.1029/2026wr043819",
+    "abstract": "A modeling framework that characterizes annual patterns can be advantageous for evaluating different features of the data over time. For instance, a modeling framework for evaluating changes in seasonal patterns of physical and biological features over time can be a useful tool for studying the effects of climate change. We introduce a smoothed hockey‐stick model and a Bayesian hierarchical modeling approach to summarize yearly Laurentian Great Lakes ice cover patterns, allowing detailed characterization of them and their trends. We found that the first and last days of at least 10% ice cover have shifted later and earlier, respectively, resulting in decreased duration. Furthermore, ice cover variations (day‐to‐day variation within a year and peak coverage variation over time) have increased and peak ice coverage have decreased over the study period. The effects of a reported regime shift that occurred after the 1997–1998 winter are largely reflected in the peak‐ice cover, with reduced peak ice coverage and a higher likelihood of little to no significant ice cover after the shift. We demonstrated the effectiveness of the Bayesian hierarchical modeling approach in summarizing the variation in ice cover patterns, providing insight for future climate impact studies and management strategies. This modeling approach can be applied to a wide range of phenomena that follow a similar annual pattern.",
+    "authors": [
+      "Sabrina Jaffe",
+      "Lacey A. Mason",
+      "Craig A. Stow",
+      "Song S. Qian"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "Bayesian",
+      "climate change"
+    ],
+    "published": "2026-12-01",
+    "first_seen": "2026-12-07"
+  },
+  {
     "title": "Rising temperatures and obesity: A socio-ecological perspective in the United States",
     "journal": "PLOS Climate",
     "source": "rss:plos-climate",
@@ -3556,6 +3491,27 @@
     ],
     "published": "2026-12-02",
     "first_seen": "2026-12-03"
+  },
+  {
+    "title": "ODEM v1.1: a standalone dust emission model with interchangeable emission schemes and reanalysis forcings",
+    "journal": "Geoscientific Model Development",
+    "source": "rss:gmd",
+    "url": "https://doi.org/10.5194/gmd-19-11585-2026",
+    "doi": "10.5194/gmd-19-11585-2026",
+    "abstract": "Dust storms affect air quality, climate and ecosystems, but models disagree on how much dust leaves the ground. We built an open tool that runs three published dust emission schemes on the same weather data, and the same scheme on two weather datasets, so that the two causes of disagreement can be separated. The choice of scheme changes the global estimate more than thirtyfold, the choice of weather data by a quarter at most. The tool is freely available with its inputs and outputs.",
+    "authors": [
+      "Metin Baykara"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 0.0,
+    "score": 2.0,
+    "matched": [
+      "reanalysis"
+    ],
+    "published": "2026-12-07",
+    "first_seen": "2026-12-07"
   },
   {
     "title": "A raster–vector framework for multi-scale hydrological–hydraulic modeling across large domains",
@@ -3777,5 +3733,79 @@
     "matched": [],
     "published": "2026-12-02",
     "first_seen": "2026-12-04"
+  },
+  {
+    "title": "SWEET – Shallow Water Equation Environment for Tests v1.0",
+    "journal": "Geoscientific Model Development",
+    "source": "rss:gmd",
+    "url": "https://doi.org/10.5194/gmd-19-11563-2026",
+    "doi": "10.5194/gmd-19-11563-2026",
+    "abstract": "We present the open-source software SWEET, with core written in C++, dedicated to the numerical simulation of global spectral methods for the rotating shallow water equations on the biperiodic plane and on the sphere. SWEET is designed to provide a fast and efficient environment for research around time integration methods relevant to atmospheric circulation models. The software offers a versatile implementation that allows users to easily set up and run custom time-stepping schemes.",
+    "authors": [
+      "Keerthi Gaddameedi",
+      "François Hamon",
+      "Dominik Huber",
+      "Thibaut Lunet",
+      "Pedro S. Peixoto",
+      "Martin Schreiber",
+      "Valentina Schüller",
+      "João Guilherme Caldas Steinstraesser"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 0.0,
+    "score": 0.0,
+    "matched": [],
+    "published": "2026-12-07",
+    "first_seen": "2026-12-07"
+  },
+  {
+    "title": "Triggering volcanic eruptions by gas bubbles accumulations  in the magma chamber",
+    "journal": "Geoscientific Model Development",
+    "source": "rss:gmd",
+    "url": "https://doi.org/10.5194/gmd-19-11617-2026",
+    "doi": "10.5194/gmd-19-11617-2026",
+    "abstract": "Here we present a model for Strombolian eruptions based on the brownian motion and the coalescence of mushy bodies present in the magma fluid. We are able to fit the distribution of the eruptions volumes. A numerical simulation is in perfect agreement with the theoretical model.",
+    "authors": [
+      "Cataldo Godano",
+      "Massimiliano Semeraro",
+      "Giuseppe Gonnella",
+      "Giovanni Macedonio",
+      "Francesco Oliveri",
+      "Patrizia Rogolino",
+      "Alessandro Sarracino"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 0.0,
+    "score": 0.0,
+    "matched": [],
+    "published": "2026-12-07",
+    "first_seen": "2026-12-07"
+  },
+  {
+    "title": "Global MPAS-A Simulations with a Constant Pressure Upper Boundary",
+    "journal": "Geoscientific Model Development",
+    "source": "rss:gmd",
+    "url": "https://doi.org/10.5194/gmd-19-11549-2026",
+    "doi": "10.5194/gmd-19-11549-2026",
+    "abstract": "In numerically simulating atmospheric phenomena that extend into the thermosphere, it is important to allow the atmosphere to expand/contract vertically in response the significant diabatic heating/cooling that occurs at these high altitudes. This paper examines the suitability of employing a new treatment of the upper boundary in the MPAS-A (Model for Prediction Across Scales – Atmosphere) model that permits its vertical mobility in deep-atmosphere global applications.",
+    "authors": [
+      "Joseph Klemp",
+      "William Skamarock",
+      "Soudeh Kamali",
+      "Han-Li Liu",
+      "Jihyeon Jang"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 0.0,
+    "score": 0.0,
+    "matched": [],
+    "published": "2026-12-07",
+    "first_seen": "2026-12-07"
   }
 ]
