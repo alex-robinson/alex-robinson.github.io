@@ -1,35 +1,5 @@
 [
   {
-    "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
-    "journal": "Earth and Planetary Science Letters",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1016/j.epsl.2026.120505",
-    "doi": "10.1016/j.epsl.2026.120505",
-    "abstract": "Seasonal increases in subglacial discharge profoundly impact ocean-driven melting of the Petermann Ice Shelf, yet the influence of discharge magnitude and emergence location on melt remains unclear. We use a regional 3-D ocean model of Petermann Fjord with realistic seafloor and ice-shelf geometry, forced by discharge from a subglacial hydrology model of the Petermann Glacier catchment. Two experiments are performed: (a) a distributed run with uniform grounding-line discharge, and (b) a quasi-realistic channelised run routing equivalent discharge through hydrologically informed outlets. Buoyancy forcing concentrated along eastern and western ice shelf basal channels in the channelised run produces locally enhanced plume-driven circulation, which is laterally confined by the narrow and steep channel walls, driving up to 53% increase in channel-averaged summer mean melt. Power–law fits reveal that a unit increase in discharge yields greater melt in the western channel, and channel geometry, and discharge magnitude and routing modulate the melt–discharge relationship. A free power–law fit significantly outperforms a fixed square–root dependence, underscoring that ocean–ice simulations must account for hydrologic and topographic controls to constrain future sea–level projections. At channel crests near the grounding line, discharge-intensified plume dynamics along steep channel walls accelerate localised melting by up to 145% over the channel-averaged summer mean. A higher melt-sensitivity to discharge combined with relatively thin ice in the western sector, where stabilising secondary ice-dynamical flow may be insufficient to delay melt-driven channel incision, has critical implications for the long-term stability of the glacier.",
-    "authors": [
-      "Abhay Prakash",
-      "Ankit Pramanik",
-      "Nina P. Kirchner"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 41.0,
-    "matched": [
-      "ice shelf",
-      "grounding line",
-      "subglacial",
-      "subglacial hydrology",
-      "glacier",
-      "Greenland",
-      "basal melt",
-      "ocean circulation"
-    ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
-  },
-  {
     "title": "Causal relationships between temperature and aerosol proxy records from Greenland and Antarctica during the last glacial period",
     "journal": "Environmental Research Communications",
     "source": "openalex:paleoclimate",
@@ -167,40 +137,6 @@
     "first_seen": "2026-12-10"
   },
   {
-    "title": "HydroFirn: a numerical model for large-scale multidimensional firn hydrology",
-    "journal": "Journal of Glaciology",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1017/jog.2026.10233",
-    "doi": "10.1017/jog.2026.10233",
-    "abstract": "Observations show the multidimensional dynamics of meltwater and distribution of ice layers in the firn on the Greenland Ice Sheet. However, state-of-the-art large-scale models for firn hydrology are essentially one-dimensional, limiting their ability to explain observed datasets and failing to reduce uncertainty in surface mass balance and sea-level rise estimates. Here, we present a large-scale, multidimensional, multiphase, and thermomechanical model to simulate firn hydrology. The model is highly efficient due to a novel algorithm in which an extra equation for pressure is solved only in saturated regions. Furthermore, the model can apply spatially heterogeneous boundary conditions to the unsaturated-saturated domain and allows for the dynamic formation of fully impermeable ice layers. The numerical results show excellent comparisons against analytic solutions to one- and two-dimensional problems that involve coupled unsaturated-saturated flows, thermodynamics, and phase change. We further apply the model to investigate field data from southwest Greenland and find that lateral heterogeneities strongly influence the depth of melt percolation and ice layer formation. Improved understanding of these local, multidimensional processes will provide physics-based constraints on firn densification, reduce uncertainty in converting altimetric elevation change to mass change, and improve estimates of freshwater fluxes to the ocean under a warming climate.",
-    "authors": [
-      "Mohammad Afzal Shadab",
-      "Surendra Adhikari",
-      "C. Max Stevens",
-      "Asa Kristina Rennermalm",
-      "Jing Xiao",
-      "Marc A. Hesse",
-      "and Reed M. Maxwell"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 27.0,
-    "matched": [
-      "ice sheet",
-      "Greenland",
-      "surface mass balance",
-      "meltwater",
-      "firn",
-      "sea level",
-      "sea-level rise",
-      "numerical method"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
     "title": "Towards the Bayesian calibration of a glacier surface energy balance model for unmonitored glaciers",
     "journal": "The Cryosphere",
     "source": "rss:tc",
@@ -291,29 +227,43 @@
     "first_seen": "2026-12-12"
   },
   {
-    "title": "Mass Loss From the Greenland Ice Sheet in Response to Ice Shelf Collapse",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125422?af=R",
-    "doi": "10.1029/2026gl125422",
-    "abstract": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "title": "Sub-millennial climate forcing and marine ecosystem sensitivity since the Late Glacial: A Northwestern Mediterranean perspective",
+    "journal": "Quaternary Science Reviews",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.quascirev.2026.110411",
+    "doi": "10.1016/j.quascirev.2026.110411",
+    "abstract": "In this study, we combine high-resolution analyses of calcareous nannofossils, planktonic foraminifera, stable isotopes (δ 18 O, δ 13 C), and elemental geochemistry (K/Al, Ca/Ti) from sediment core NDT_22_2016 (Ligurian Sea, North Tyrrhenian Sea) to reconstruct the paleoceanographic evolution of the Northwestern Mediterranean over the past 27.4 kyr. Variations in key nannofossil groups and specific taxa (warm water and lower photic zone groups, Emiliania huxleyi >4 μm, Helicosphaera carteri , and Braarudosphaera bigelowii ) provide a detailed record of water-column dynamics and surface salinity changes. Our findings reveal a profound ocean-atmosphere reorganization at the Late Pleistocene-Holocene transition, marked by a rapid expansion of stratified warm-water settings, from ca. 14.5 ka BP, driven by rising summer insolation. During the Late Glacial and across the deglaciation, Heinrich Stadial 2 (25.8 – 23.9 ka BP) and Heinrich Stadial 1 (17.3 – 14.5 ka BP) are characterized by prominent H. carteri blooms, reflecting the injection of low-salinity, turbid meltwater plumes. Conversely, the Last Glacial Maximum (23.9 – 17.3 ka BP) and the Younger Dryas (12.9 – 11.5 ka BP) record sharp increases in E. huxleyi >4 μm and Noelaerhabdaceae placoliths, indicating high coccolithophore productivity under cold, well-mixed water conditions. The onset of the Bølling-Allerød (∼14.5 ka BP) marks a pivotal transition toward oligotrophic conditions, where a distinct B. bigelowii proliferation broadly aligns with the regional onset of Organic Rich Layer 1 (ORL1 – starting at 14.5 ka BP) deposition. During the Early Holocene, stable stratified conditions were interrupted by the short-lived 8.2 ka cooling event. Finally, the increase in reworked nannofossils during the Little Ice Age reflects continental runoff associated with reconstructed multi-centennial North Atlantic Oscillation (NAO)-like atmospheric variability combined with human deforestation, before sharply declining in response to 20th-century river damming. This high-resolution archive provides critical constraints on the regional expression of basin-wide Mediterranean climate forcing and ecosystem sensitivity. Crucially, the high temporal resolution of the calcareous nannofossil analysis proved sufficient to resolve the sub-stadial internal structure of Heinrich events in this basin, providing the first high-resolution documentation of Heinrich Stadial 2 internal dynamics in the Ligurian Sea.",
     "authors": [
-      "Joanna Zanker",
-      "Jan De Rydt"
+      "Laura Bronzo",
+      "Pierluigi Martinelli",
+      "Antonio Cascella",
+      "José‐Abel Flores",
+      "Sergio Bonomo",
+      "Mar Selvaggi",
+      "Isabel Cacho",
+      "J. Frigola",
+      "Caterina Morigi",
+      "Rocco Gennari",
+      "Letizia Di Bella",
+      "Fabrizio Lirer"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 22.0,
+    "score": 24.0,
     "matched": [
-      "ice sheet",
-      "ice shelf",
-      "Greenland",
-      "mass loss"
+      "meltwater",
+      "deglaciation",
+      "last glacial maximum",
+      "Heinrich event",
+      "insolation",
+      "Holocene",
+      "sediment core",
+      "foraminifera"
     ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
+    "published": "2026-12-12",
+    "first_seen": "2026-12-13"
   },
   {
     "title": "Temporal variability of glacier calving at Nordenskiöldbreen, Svalbard, revealed by a seismo‐acoustic seabed array",
@@ -499,82 +449,32 @@
     "first_seen": "2026-12-09"
   },
   {
-    "title": "Monitoring water level dynamics in the presence of calving ice through satellite altimetry: the case of Lake Grey (Chilean Patagonia)",
-    "journal": "Remote Sensing Letters",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1080/2150704x.2026.2771405",
-    "doi": "10.1080/2150704x.2026.2771405",
-    "abstract": "Monitoring water levels in proglacial lakes via satellite altimetry is frequently hindered by surface ice obstruction and off-nadir targets. To address this, this study presents an automated classification method using backscatter, peakiness, and brightness temperature from Sentinel‑3B (S3B) and Sentinel‑6 (S6) to identify and remove ice‑mélange-influenced measurements over Lake Grey in Chilean Patagonia. K‑means clustering effectively distinguished open water, ice–water mixture, and calving ice conditions, with validation from Sentinel‑2 imagery confirming strong spatial consistency. The proposed filter was evaluated against AlTiS-derived water levels using RMSE, Bias, and the Kling-Gupta Efficiency (KGE). Results show improvements in retrieval accuracy, with RMSE reduced from 0.32 to 0.10 m for S3B and from 0.45 to 0.25 m for S6, elevating the KGE up to 0.98 alongside high correlations with in situ records (r ≈ 0.95–0.96). This approach provides a robust and transferable framework for long-term monitoring of proglacial lakes.",
-    "authors": [
-      "Patricio Aguilera-Fuentes",
-      "Lien Rodríguez‐López",
-      "Lisandra Bravo Alvarez",
-      "Luc Bourrel",
-      "Frédéric Frappart"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 18.0,
-    "matched": [
-      "calving",
-      "satellite altimetry"
-    ],
-    "published": "2026-12-02",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Where Does Meltwater from Greenland’s Ice Sheet End Up?",
-    "journal": "Eos",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1029/2026eo260382",
-    "doi": "10.1029/2026eo260382",
-    "abstract": "A new study models virtual meltwater from six coastal regions around Greenland to see where it would end up over the course of 30 years.",
-    "authors": [
-      "Nathaniel Scharping"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 18.0,
-    "matched": [
-      "ice sheet",
-      "Greenland",
-      "meltwater"
-    ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Clay Mineralogy of Late Quaternary Lacustrine Sediments of Khardung, Ladakh: A Proxy for Palaeoclimatic Variability and Weathering Regimes",
-    "journal": "Journal of the Geological Society of India",
+    "title": "Anchoring the late Quaternary chronostratigraphy of Western Arctic Ocean sedimentary archives",
+    "journal": "Quaternary Science Reviews",
     "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.17491/jgsi.2026.174701",
-    "doi": "10.17491/jgsi.2026.174701",
-    "abstract": "The Trans-Himalayan region of Ladakh preserves sensitive sedimentary archives that record the interplay between glaciation, aridity, and monsoon-westerly interactions during the Late Quaternary. This study presents the first clay mineralogical investigation of lacustrine deposits from the Khardung region, analysed using X-ray diffraction. The sediments exhibit variable proportions of illite, chlorite, and smectite, reflecting changes in weathering regimes and sediment supply. Illite-chlorite rich assemblages indicate relatively cold and arid phases dominated by physical weathering, broadly consistent with enhanced influence of the Westerlies and reduced Indian Summer Monsoon activity during glacial conditions. In contrast, smectite rich intervals (up to 56.5%) suggest comparatively enhanced chemical weathering under warmer and seasonally humid conditions, possibly corresponding to interglacial or interstadial phases, with additional contribution from mafic volcanic source rocks. A distinct smectite-chlorite association with absence of illite likely reflects variations in sediment provenance, potentially linked to increased input from volcanic and ophiolitic lithologies during climatic transitions. Overall, the mineralogical variability indicates dynamic palaeoenvironmental changes in the highaltitude Ladakh region. However, given the limited number of samples and reliance on existing chronological constraints, these interpretations remain preliminary. Future work integrating higher-resolution sampling, independent geochronology, and geochemical proxies is required to better constrain the timing and drivers of these changes.",
+    "url": "https://doi.org/10.1016/j.quascirev.2026.110424",
+    "doi": "10.1016/j.quascirev.2026.110424",
+    "abstract": "The Quaternary chronostratigraphy of Arctic Ocean sedimentary records adopted in most publications since 2000 was essentially based on calcareous nannofossil occurrences assigned to specific interglacials and cyclostratigraphic considerations. Recently, geochemical investigations and the re-identification of the calcareous nannofossils have challenged this chronostratigraphic framework. Quaternary time series from the Arctic Ocean must now be revisited and linked to global paleoclimate history. We attempt it here, looking back at a sedimentary record from the Western Arctic Ocean spanning the glacial-interglacial cycles of the Brunhes chron, but initially assigned to the Marine Isotope stages 1 to 7. In this region, data suggest a resilient ice cover, interrupted by relatively short periods of seasonally open sea-ice openings during peak interglacials. Over ridges, these interglacials are represented by thin sedimentary layers strongly affected by sedimentological processes such as bioturbation and sediment winnowing then re-deposition in sheltered sites by deep-contour and gravity currents. In addition, long-duration hiatuses due to perennial ice conditions and/or thick ice shelves during recent glacials further complicate the setting of high-resolution, continuous records of the late Quaternary history of the Arctic Ocean. Nevertheless, broad correlations of deglacial and interglacial units with the global marine isotope stratigraphy and preceding terminations can be established.",
     "authors": [
-      "Pranshu Bhardwaj",
-      "Y.C. Nagar",
-      "Tejpal Singh",
-      "M. S. Shekhar",
-      "Ishwar Chandra Rahi",
-      "Anupam Sharma"
+      "Tengfei Song",
+      "Claude Hillaire‐Marcel",
+      "Anne de Vernal",
+      "Yanguang Liu"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 18.0,
+    "score": 19.0,
     "matched": [
+      "ice shelf",
+      "Arctic",
       "paleoclimate",
       "interglacial",
-      "Quaternary",
-      "proxy"
+      "Quaternary"
     ],
-    "published": "2026-12-01",
-    "first_seen": "2026-12-05"
+    "published": "2026-12-12",
+    "first_seen": "2026-12-13"
   },
   {
     "title": "A sub‑decadal geochemical paleothermometer strengthens the Holocene temperature conundrum in continental Asia",
@@ -843,33 +743,6 @@
     "first_seen": "2026-12-11"
   },
   {
-    "title": "Evolution of upper-ocean stratification in the Andaman Sea across the Mid-Pleistocene transition: Evidence from planktonic foraminifera",
-    "journal": "Palaeogeography Palaeoclimatology Palaeoecology",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.palaeo.2026.114394",
-    "doi": "10.1016/j.palaeo.2026.114394",
-    "abstract": null,
-    "authors": [
-      "E. Sreevidya",
-      "R. A. Sebastian",
-      "M.B.L. Mascarenhas‐Pereira",
-      "Bejugam Nagender Nath",
-      "R. Mohan",
-      "Adukkam V. Sijinkumar"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 14.0,
-    "matched": [
-      "Mid-Pleistocene transition",
-      "foraminifera"
-    ],
-    "published": "2026-11-30",
-    "first_seen": "2026-12-05"
-  },
-  {
     "title": "High centennial-scale variability in an East Antarctic snow accumulation record spanning the last millennium",
     "journal": "Climate of the Past",
     "source": "rss:cp",
@@ -898,31 +771,6 @@
     ],
     "published": "2026-12-08",
     "first_seen": "2026-12-08"
-  },
-  {
-    "title": "An Analysis of Pacific Northwest Heatwaves Using Empirical Orthogonal Teleconnections",
-    "journal": "Journal of Climate",
-    "source": "openalex:0894-8755",
-    "url": "https://doi.org/10.1175/jcli-d-26-0006.1",
-    "doi": "10.1175/jcli-d-26-0006.1",
-    "abstract": "This paper uses Empirical Orthogonal Teleconnections (EOTs) to analyze daily maximum summertime temperatures (T2max). The approach is applied to a large ensemble of high-resolution regional atmospheric model simulations using the Weather Research and Forecasting (WRF) model driven by ERA5 and CMIP6 global climate models. Our analysis focuses on temperature variability in Washington and Oregon and its connection to large-scale dynamics over the western United States. Using EOT, we objectively identify dynamically distinct modes of temperature variability that are robustly represented both in the reanalysis and CMIP6 simulations. We then use the EOT results to identify unique heat events across the study region. These events are analyzed to establish the driving large-scale flow patterns and associated mesoscale characteristics. This analysis reveals multiple modes of variability in T2max, and when the top 10 percent of events are analyzed distinct forcing patterns for heatwaves in each mode are found. These forcing patterns are largely unique to each mode, with lagged relationships occurring between some. Additionally, there is a clear distinction between modes directly forced by dynamics conventionally associated with heatwaves in the region and modes that are forced remotely from other parts of the continental United States. The results provide an understanding of how heatwaves occur throughout the region in the past, opening the door for comparison with future climate projections to assess changes in heatwave-driving dynamics under anthropogenic forcings as well as more in-depth study into the nature of the driving dynamics in the various modes.",
-    "authors": [
-      "Satveer Sandhu",
-      "Eric P. Salathé"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 13.0,
-    "matched": [
-      "CMIP",
-      "reanalysis",
-      "ensemble",
-      "heat wave"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
   },
   {
     "title": "A first 90 m resolution active layer moisture dataset across the Qinghai–Tibet Plateau permafrost region",
@@ -1154,34 +1002,6 @@
     "first_seen": "2026-12-12"
   },
   {
-    "title": "A 23-year, 8 d temporal resolution Antarctic  supraglacial lake dataset from MODIS",
-    "journal": "Earth System Science Data",
-    "source": "rss:essd",
-    "url": "https://doi.org/10.5194/essd-18-9315-2026",
-    "doi": "10.5194/essd-18-9315-2026",
-    "abstract": "Supraglacial lakes on Antarctica affect ice stability. Because tracking their rapid changes is difficult, we combined satellite images using artificial intelligence to map these lakes every eight days from 2000 to 2023. We found that most lakes are very short-lived and primarily form near the edges of the ice. This record helps scientists understand fast-melting processes and their impact on future global sea level rise.",
-    "authors": [
-      "Shuo Wei",
-      "Lei Zheng",
-      "Qi Liang",
-      "Teng Li",
-      "Xiao Cheng"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 11.0,
-    "matched": [
-      "Antarctic",
-      "Antarctica",
-      "sea level",
-      "sea-level rise"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
     "title": "Interannual variability of the winter sea ice edge in the Southern Ocean modulated by topography and oceanic currents",
     "journal": "The Cryosphere",
     "source": "rss:tc",
@@ -1398,81 +1218,6 @@
     "first_seen": "2026-12-12"
   },
   {
-    "title": "Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise",
-    "journal": "Science Advances",
-    "source": "rss:sciadv",
-    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aee1203?af=R",
-    "doi": "10.1126/sciadv.aee1203?af=r",
-    "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
-    "authors": [
-      "Yiyang Xu",
-      "Carmine Donatelli",
-      "Sergio Fagherazzi"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "sea level",
-      "sea-level rise"
-    ],
-    "published": null,
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Implementing Nitrous Acid (HONO) Chemical Mechanism in the Community Earth System Model and Evaluating the Global HONO Impacts on Air Quality",
-    "journal": "JGR Atmospheres",
-    "source": "rss:jgr-atmospheres",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD045822?af=R",
-    "doi": "10.1029/2025jd045822",
-    "abstract": "Journal of Geophysical Research: Atmospheres, Volume 131, Issue 23, 16 December 2026.",
-    "authors": [
-      "Like Wang",
-      "Benjamin Gaubert",
-      "Maria Val Martin",
-      "Duseong S. Jo",
-      "Kerri A. Pratt",
-      "Nathaniel W. May",
-      "Yaoxian Huang"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "Earth system model",
-      "Earth system"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "HeatCast: Cross-modality alignment for subseasonal prediction of temperature anomalies and heatwaves",
-    "journal": "PLOS Climate",
-    "source": "rss:plos-climate",
-    "url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0001125",
-    "doi": "10.1371/journal.pclm.0001125",
-    "abstract": "by Jannatul Ferdous Jerin, Aishia Fyruz Aishi Heatwaves pose growing risks to public health in densely populated cities such as Dhaka, Bangladesh, yet skillful temperature prediction remains difficult at subseasonal lead times. We present HeatCast, a cross-modality alignment framework for deterministic subseasonal prediction of weekly temperature anomalies and heatwave weeks in Dhaka. HeatCast encodes multivariate predictors, spanning local thermodynamic, land-surface, oceanic, and large-scale atmospheric drivers, through two branches: a numerical climate-pattern encoder and a frozen GPT-2 encoder that processes the same sequences as textual prompts. A cross-modality alignment module integrates the two representations through channel-wise similarity retrieval. A separate model is trained for each lead time to forecast a 7-day temperature-anomaly window 1–6 weeks ahead, and heatwave weeks are then identified from the predicted anomalies. Evaluated over 2015–2024 against the ECMWF real-time subseasonal-to-seasonal (S2S) ensemble mean, HeatCast achieved lower RMSE at all six lead times. At Lead-1 it discriminated heatwave weeks almost perfectly (AUC 0.98, EDI 0.87, compared with 0.74 and 0.36 for ECMWF). Its EDI remained positive throughout the subseasonal window, and its frequency bias was generally closer to unity than ECMWF’s persistent over-forecasting. An ablation study showed that the language-model branch reduced RMSE by 19.87% at Lead-1 but only 1.36% at Lead-6. However, ECMWF achieved higher temporal correlation and rare-event detection skill at Leads 2–4 and higher AUC at Leads 3–4. HeatCast’s forecasts also became increasingly smooth at longer leads, underestimating strong warm anomalies. These results show that aligning numerical climate sequences with frozen language-model representations can extract useful subseasonal signal, particularly at short leads. HeatCast is a promising complement to dynamical S2S forecasts for heat-risk preparedness in Dhaka, with sharper extreme prediction at extended leads as the key next step.",
-    "authors": [
-      "Jannatul Ferdous Jerin",
-      "Aishia Fyruz Aishi"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "ensemble",
-      "heat wave"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
     "title": "A Lagrangian View of Water Contribution and Property Transformation in the Upper Limb of the AMOC Based on GLORYS12v1",
     "journal": "JGR Oceans",
     "source": "rss:jgr-oceans",
@@ -1621,67 +1366,30 @@
     "first_seen": "2026-12-10"
   },
   {
-    "title": "The decarbonizing challenge of ice core science",
-    "journal": "Nature Geoscience",
-    "source": "rss:ngeo",
-    "url": "https://www.nature.com/articles/s41561-026-02144-5",
-    "doi": "10.1038/s41561-026-02144-5",
-    "abstract": "Nature Geoscience, Published online: 04 December 2026; doi:10.1038/s41561-026-02144-5 Ice cores provide valuable insights into Earth’s past climate, although the fieldwork and laboratory work required to support this research have a substantial carbon footprint. The ice core research community has both an opportunity and a responsibility to help to pioneer more sustainable research practices.",
+    "title": "Turbulent Transport Dissimilarity Modulates the Relationship Between CO2 Flux and Surface Energy Balance Closure",
+    "journal": "JGR Atmospheres",
+    "source": "rss:jgr-atmospheres",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD047670?af=R",
+    "doi": "10.1029/2026jd047670",
+    "abstract": "Journal of Geophysical Research: Atmospheres, Volume 131, Issue 24, 28 December 2026.",
     "authors": [
-      "Alexis Lamothe",
-      "Pete Akers",
-      "Sandra Camara-Brugger",
-      "Rahul Dey",
-      "Romilly Harris Stuart",
-      "Carla Huber",
-      "Sarah Jackson",
-      "Kanon Kino",
-      "Etienne Legrain",
-      "Julia Marks-Peterson",
-      "Michaela Mühl",
-      "Delia Segato",
-      "Nicolas Stoll",
-      "Holly Winton",
-      "Alexandra Zuhr",
-      "Mathieu Casado"
+      "Changxing Lan",
+      "Jielan Xie",
+      "Ye Wang",
+      "Jian Hang",
+      "Baomin Wang"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 9.0,
+    "score": 10.0,
     "matched": [
-      "ice core"
+      "surface energy balance",
+      "CO2"
     ],
-    "published": null,
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Low-altitude palaeoglaciation and glacier sensitivity in monsoon-dominated eastern Himalaya",
-    "journal": "Journal of Glaciology",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1017/jog.2026.10231",
-    "doi": "10.1017/jog.2026.10231",
-    "abstract": "The eastern Himalaya receive some of the highest precipitation on Earth yet remain among the least constrained regions in terms of Late Quaternary glacier-climate history. We develop a locally calibrated, Phase-Coupled Degree-Day Model (PC-DDM) that resolves daily temperature variability, precipitation phase partitioning, and monsoon seasonality, and propagates climatic uncertainty through Monte Carlo simulations. We validated modelled melt against annual ablation on southeastern Tibet glaciers to within ~13% and applied the PC-DDM to geomorphologically constrained equilibrium line altitudes (ELAs) from the Dri catchment, Dibang Valley, yielding the first quantitative coupled temperature-precipitation reconstructions for the eastern Himalaya. Three palaeoglacial regimes were identified during the Late-glacial, Last Glacial Maximum and Marine Isotope Stages 4/3. At its maximum, the Dri palaeoglacier descended to ~1300 m a.s.l, while reconstructed ELA depression exceeded 1000 m, placing it among the lowest elevations documented in tropical-subtropical latitudes. Across all regimes, temperature and temperature-controlled precipitation phase are identified as the primary control on glacier mass balance. A 1°C warming at constant precipitation produces mass balance deficits of -1.07 to -1.35 m (w.e.) a -1 . Empirical relationships linking temperature change and ∆ELA with snowfall and total precipitation provide a framework for glacier-climate reconstruction across the eastern Himalaya and southeastern Tibet.",
-    "authors": [
-      "Shashank Nitundil",
-      "Philip David Hughes",
-      "Abi Stone",
-      "Christopher M. Darvill",
-      "Matt D. Tomkins"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 9.0,
-    "matched": [
-      "glacier",
-      "last glacial maximum",
-      "Quaternary"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
+    "published": "2026-12-12",
+    "first_seen": "2026-12-13"
   },
   {
     "title": "Short-period Variations in the Earth’s Insolation: Latitudinal and Seasonal Variability",
@@ -1855,64 +1563,6 @@
     ],
     "published": null,
     "first_seen": "2026-12-11"
-  },
-  {
-    "title": "Upper-ocean thermal variability east of Tokara Strait since the last deglaciation",
-    "journal": "Quaternary International",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.quaint.2026.110574",
-    "doi": "10.1016/j.quaint.2026.110574",
-    "abstract": null,
-    "authors": [
-      "Yiheng Gao",
-      "Yonghua Wu",
-      "Haowen Dang",
-      "Jiaao Liu",
-      "Peijun Qiao",
-      "Fengdeng Shi",
-      "Sheng Liu",
-      "Yanguang Liu",
-      "Xuefa Shi"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 8.0,
-    "matched": [
-      "deglaciation"
-    ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Sea-level-driven vegetation succession and coastal wetland stabilization during the mid-Holocene in the Yangtze River Delta",
-    "journal": "Palaeogeography Palaeoclimatology Palaeoecology",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.palaeo.2026.114401",
-    "doi": "10.1016/j.palaeo.2026.114401",
-    "abstract": null,
-    "authors": [
-      "Li Xiao",
-      "Yongzhi Huang",
-      "Xiaoyu Zhang",
-      "Yinglu Chen",
-      "Yan Liu",
-      "Jing Chen",
-      "Maotian Li",
-      "Sun Qianli"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 8.0,
-    "matched": [
-      "Holocene",
-      "sea level"
-    ],
-    "published": "2026-12-01",
-    "first_seen": "2026-12-05"
   },
   {
     "title": "Mixing vs. stratification corresponds to opposing oxygenation trends in the Pacific water column during the last deglaciation",
@@ -2175,158 +1825,29 @@
     "first_seen": "2026-12-09"
   },
   {
-    "title": "Tropospheric Warming and Moistening Amplify the 2021 Pacific Northwest Heatwave via Downwelling Longwave Radiation",
-    "journal": "JGR Atmospheres",
-    "source": "rss:jgr-atmospheres",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD047333?af=R",
-    "doi": "10.1029/2026jd047333",
-    "abstract": "Journal of Geophysical Research: Atmospheres, Volume 131, Issue 23, 16 December 2026.",
+    "title": "Continent‐Scale Receiver‐Function Imaging of Mantle Transition Zone Topography Beneath Antarctica",
+    "journal": "JGR Solid Earth",
+    "source": "rss:jgr-solidearth",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034347?af=R",
+    "doi": "10.1029/2026jb034347",
+    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
     "authors": [
-      "Y. Wei",
-      "Y. Huang",
-      "Y. Wang",
-      "F. Huang"
+      "Ayoub Kaviani",
+      "Mohammed Y. Ali",
+      "Georg Rümpker",
+      "Aisha Al‐suwaidi"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 6.0,
+    "score": 7.0,
     "matched": [
-      "heat wave"
+      "Antarctica",
+      "solid earth"
     ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Data Assimilation for Energy‐Aware Hybrid Models",
-    "journal": "JAMES",
-    "source": "rss:james",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025MS005484?af=R",
-    "doi": "10.1029/2025ms005484",
-    "abstract": "Journal of Advances in Modeling Earth Systems, Volume 18, Issue 12, December 2026.",
-    "authors": [
-      "Igor Shevchenko",
-      "Dan Crisan"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "data assimilation"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Long-term climate trends and glacier impacts in the Hindu Kush Himalaya region",
-    "journal": "Regional Sustainability",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1016/j.regsus.2026.100407",
-    "doi": "10.1016/j.regsus.2026.100407",
-    "abstract": "Abstrac The Hindu Kush Himalaya (HKH) region provides snow- and ice-fed runoff that supports water, food, and energy security for mountain communities and downstream populations. In recent decades, accelerated warming trends have hastened glacier mass loss and intensified cascading hazards such as glacial lake outburst floods. This study quantifies annual, seasonal, and decadal trends in surface temperature (T s ), rainfall, and snowfall across the five principal basins in the HKH region: Brahmaputra, Ganges, Indus, Irrawaddy, and Qinghai–Xizang. Using the modified Mann-Kendall test and Sen’s slope estimator on European Centre for Medium-Range Weather Forecasts (ECMWF) Reanalysis 5 (ERA5)-Land Reanalysis data (0.1°×0.1°) from 1951 to 2023, we reveal consistent warming trends across all basins. Warming rates have intensified since 2001, with minimum T s increasing by up to 0.19°C/decade, outpacing mean and maximum T s . Annual and monsoon rainfall have declined in the Irrawaddy, Brahmaputra, and Ganges basins, while slight increases in winter rainfall have been insufficient to offset these losses. Snowfall has decreased broadly across the HKH region, with a notable shift from snowfall to rainfall increasing vulnerability to glacial lake outburst floods and accelerating warming. Additionally, between 2011 and 2020, minimum T s was at least 0.25°C warmer than the 1971–2000 average in 77.27% of glacial areas within these major basins, while 6.33% of glacial areas experienced extreme warming of over 1.00°C. This multi-decadal climate trend analysis underscores the substantial stress that rising temperatures and changing precipitation exert on glacier stability and water security, alongside heightened disaster risk across the HKH region.",
-    "authors": [
-      "Arman BAJRACHARYA",
-      "Rinku ROY CHOWDHURY",
-      "Abby G. Frazier",
-      "Birendra Bajracharya"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "glacier",
-      "mass loss",
-      "reanalysis"
-    ],
-    "published": "2026-12-01",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Cosmogenic 26Al/10Be signatures in Chinese loess and their geochronological potential",
-    "journal": "Chemical Geology",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.chemgeo.2026.123852",
-    "doi": "10.1016/j.chemgeo.2026.123852",
-    "abstract": null,
-    "authors": [
-      "Jie Zhou",
-      "Weijian Zhou",
-      "Guoqing Zhao",
-      "Yunchong Fu",
-      "Feng Xian",
-      "Ling Tang",
-      "Xianghu Kong",
-      "Yajuan Du",
-      "Mengyu Zang"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "cosmogenic"
-    ],
-    "published": "2026-11-30",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Cave deposits reveal an unprecedented July 2021 Henan flood in a 7,200-y context",
-    "journal": "Proceedings of the National Academy of Sciences",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1073/pnas.2633835123",
-    "doi": "10.1073/pnas.2633835123",
-    "abstract": "The July 2021 Henan rainstorm produced one of the most severe flood disasters observed in central China during the instrumental era. Whether such an extreme event is exceptional over millennial timescales, however, remains difficult to assess from instrumental records alone. Here, we place the July 2021 Henan flood in a 7,200-y context using modern flood deposits, cave geometry, and a U-Th-dated stalagmite from Gaozhuang Cave. The event raised the cave water level by more than 3 m, inundated an elevated chamber, and deposited a ~7-cm layer of poorly sorted clayey silt directly over the stalagmite. The vertical uniformity of this deposit, together with field observations and its stratigraphic setting, indicates deposition during the 2021 inundation. U-Th dating indicates that the stalagmite formed approximately 7,200 y ago, while the elevation of the chamber provides a physical threshold for inundation. No comparable older flood deposits were identified on GZ4 or in the surrounding upper passage. These observations suggest that the 2021 event produced the largest preserved flood deposit documented in the cave over the past 7,200 y, although erosion or reworking of earlier deposits cannot be excluded. The findings provide a rare geological benchmark for placing an instrumental-era flood in a millennial-scale context and underscore the value of cave archives for assessing hydrological extremes.",
-    "authors": [
-      "Liangcheng Tan",
-      "Xiang Mi",
-      "Jianghu Lan",
-      "Ashish Sinha"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "millennial-scale",
-      "extreme event"
-    ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Modern pollen–vegetation relationships in tropical deciduous forests of Korba District, Chhattisgarh, central India: Implications for palaeovegetation and palaeoclimate reconstruction",
-    "journal": "Review of Palaeobotany and Palynology",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.revpalbo.2026.105777",
-    "doi": "10.1016/j.revpalbo.2026.105777",
-    "abstract": null,
-    "authors": [
-      "Nagendra Prasad",
-      "Md. Firoze Quamar",
-      "ET Maneesha Muraleedharan",
-      "Paulramasami Morthekai",
-      "Anand Rajoriya",
-      "Pooja Tiwari",
-      "Biswajeet Thakur",
-      "Anupam Sharma"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "paleoclimate"
-    ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
+    "published": "2026-12-13",
+    "first_seen": "2026-12-13"
   },
   {
     "title": "Effects of Inner‐Core Overshooting Tops on Tropical Cyclone Microphysics, Latent Heating, and Intensity Change: Evidence From a Decade of GPM Observations",
@@ -2555,63 +2076,6 @@
     ],
     "published": "2026-12-11",
     "first_seen": "2026-12-12"
-  },
-  {
-    "title": "On the quieting of glaciohydraulic tremor",
-    "journal": "Earth and Planetary Science Letters",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1016/j.epsl.2026.120499",
-    "doi": "10.1016/j.epsl.2026.120499",
-    "abstract": "Water flowing beneath glaciers modulates their motion, yet the links between water flow, basal water pressure, and short-lived drainage changes remain difficult to observe. Turbulent subglacial water flow generates continuous seismic emissions known as glaciohydraulic tremor (GHT). At Rhône Glacier, Switzerland, previous observations showed that this tremor weakens (hereafter GHT quieting) around episodes of stick-slip motion at the glacier base, when basal water pressure is elevated. The origin of the quieting remained unclear. Here, we combine seismic analysis with measurements of borehole water pressure, surface velocity, and runoff, and with estimates of likely drainage pathways. The quieting recurs across stick-slip episodes and is stronger at higher frequencies (10–20 Hz) than at lower frequencies (6–8 Hz). The seismically located GHT sources persist during quieting near an inferred subglacial drainage pathway, suggesting reduced seismic radiation rather than disappearance of the hydraulic source. Hydraulic calculations show that when broad conduits become nearly full, water touches the conduit roof and friction increases. The modeled local discharge decreases by ∼ 19–28%, corresponding to a ∼ 1.2–1.8 dB decrease in the power of the seismic emissions, comparable to the observed quieting. We interpret GHT quieting as a seismic signature of transient drainage reorganization during rising basal water pressure. Reduced flow through localized drainage elements may redistribute water across the wider subglacial system, influencing basal water pressure and glacier motion beyond the affected element. More broadly, tremor quieting offers a remote indicator of short-lived drainage changes that affect glacier motion.",
-    "authors": [
-      "Małgorzata Chmiel",
-      "Nicoletta Caldera",
-      "Florent Gimbert",
-      "Gerrit Olivier",
-      "Alberto Guadagnini",
-      "Dominik Gräff",
-      "Manuela Köpfli",
-      "Mauro Angelo Werder",
-      "Fabian Walter"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 5.0,
-    "matched": [
-      "subglacial",
-      "glacier"
-    ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Fractional snow area assimilation using a hybrid EnKPF filter in WRF-Hydro to improve snow water equivalent estimations",
-    "journal": "Hydrological Sciences Journal",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1080/02626667.2026.2772479",
-    "doi": "10.1080/02626667.2026.2772479",
-    "abstract": "Water availability in seasonal-snow regions is vital for socioecological management, and accurate snow water equivalent (SWE) estimates support water planning. Yet distributed hydrological models suffer from uncertain meteorological forcings, especially solid precipitation, and simplified snow physics. We propose a hybrid data-assimilation scheme based on the Ensemble Kalman–Particle Filter (EnKPF) to sequentially update states and parameters. Sentinel-2 fractional snow-covered area (fSCA) is assimilated into WRF-Hydro/Noah-MP at 100 m resolution. Two lognormally distributed parameters are treated as augmented states: a precipitation multiplier (βp) and an NY07 snow depletion factor (βm). The method was applied to four catchments in Southern Andes Chile (March–November 2022) and evaluated with independent in situ SWE. Compared with an open-loop run, the hybrid scheme reduced SWE bias by 49–81% and RMSE by 48–75%, improved spatial snow patterns, and avoided premature snow-cover saturation, with strongest gains during accumulation. However, the overestimation of solid precipitation in the WRF forcing exerts a first-order control on the simulated snowpack. Once snow cover approaches saturation, fSCA observations become less informative about snow mass, limiting the ability of assimilation to correct the resulting SWE.",
-    "authors": [
-      "Alberto Grao Cruces",
-      "Francisco Manquehual-Cheuque",
-      "Mario F Lillo",
-      "Alfonso Fernández",
-      "Marcelo A. Somos‐Valenzuela"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 5.0,
-    "matched": [
-      "snowpack",
-      "data assimilation",
-      "ensemble"
-    ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
   },
   {
     "title": "In Situ Stress Measurements in Contourite Drifts Reveal the Stress Field and Its Control of Subsurface Fluid Dynamics in the Eastern Fram Strait, High Arctic",
@@ -2864,186 +2328,6 @@
     ],
     "published": "2026-12-11",
     "first_seen": "2026-12-12"
-  },
-  {
-    "title": "Latitude-constrained low-18O magmatism links plate motion to Earth’s hydrosphere-lithosphere cycle",
-    "journal": "Science Advances",
-    "source": "rss:sciadv",
-    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg2420?af=R",
-    "doi": "10.1126/sciadv.aeg2420?af=r",
-    "abstract": "Science Advances, Volume 12, Issue 49, December 2026.",
-    "authors": [
-      "Yu Huang",
-      "Xiao-Lei Wang",
-      "Ilya N. Bindeman",
-      "Christopher J. Spencer",
-      "Ross N. Mitchell",
-      "Zhi-Qin Xu"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "lithosphere"
-    ],
-    "published": null,
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Neptune's Changing Bond Albedo and Radiant Energy Budget Over Seven Decades (1950–2024)",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124572?af=R",
-    "doi": "10.1029/2026gl124572",
-    "abstract": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-    "authors": [
-      "Xinyue Wang",
-      "Liming Li",
-      "Xun Jiang",
-      "Cheng Li",
-      "Patrick M. Fry",
-      "Xi Zhang",
-      "Michael T. Roman",
-      "Jiheng Hu",
-      "Agustin Sánchez‐Lavega",
-      "Amy A. Simon",
-      "Daniel D. Wenkert",
-      "Robert A. West",
-      "Isabel Li",
-      "Enyang Jiang",
-      "Abhinav Uppalapati"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "albedo"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Pathways of Dense Overflow Water From the Greenland Sea to Denmark Strait",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126183?af=R",
-    "doi": "10.1029/2026gl126183",
-    "abstract": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-    "authors": [
-      "Kjetil Våge",
-      "Stefanie Semper",
-      "Lisbeth Håvik",
-      "Ailin Brakstad",
-      "Anna‐Marie Strehl",
-      "Robert S. Pickart",
-      "Jie Huang",
-      "Peigen Lin",
-      "Jakob Dörr",
-      "Xabier Davila",
-      "Emil Jeansson"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "Greenland"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Cirques on the southern shore of Pangong Tso (north-western Tibetan Plateau): Morphology and implications for Quaternary environments",
-    "journal": "Palaeogeography Palaeoclimatology Palaeoecology",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1016/j.palaeo.2026.114397",
-    "doi": "10.1016/j.palaeo.2026.114397",
-    "abstract": null,
-    "authors": [
-      "Zhuyue Wang",
-      "Yangxinyuan Zhao",
-      "Han Meng",
-      "Chaolu Yi",
-      "Ninglian Wang",
-      "Qian Zhang"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "Quaternary"
-    ],
-    "published": "2026-12-01",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Assessing Snowpack Dynamics in the Spanish Sierra Nevada with Gradient Boosting and Multisource Data",
-    "journal": "Remote Sensing",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.3390/rs18234201",
-    "doi": "10.3390/rs18234201",
-    "abstract": "Snow in mountainous areas is a key resource for water management and associated ecosystems. In the context of climate change, marked by more frequent and intense droughts, it is necessary to quantify this resource to anticipate management strategies and support management measures. In Sierra Nevada (Spain), available snow depth (ds) data are limited and are mainly based on point measurements using few snow poles distributed across different locations. To expand this information base, we have implemented several strategies in recent years: (i) the collection of time-series data through sensors installed on poles, and (ii) citizen participation through the submission of images of these poles. Additionally, remote sensing techniques have been applied to cover larger regions. These include an airborne LiDAR, a tri-stereo image acquisition from Pleiades satellite, and drone-based Structure from Motion surveys in three sub-catchments. Until now, no monitoring campaign as extensive as this has been conducted in terms of the spatial distribution of the data. This study focused on designing a methodology to use these data for training a predictive ds and snow water equivalent (SWE) regional model. This model incorporates as explanatory variables spatially distributed topographic variables and the temporal variables temperature (T) and precipitation (P), while snow-covered area (SCA), derived from ERA5-Land with a cellular automaton model, is used to normalize the target variable and provide the spatiotemporal variability needed for the estimations. Our results demonstrate the model’s capacity to generate daily, spatially distributed ds estimations, facilitating a robust analysis of snow phenology and the evolving relationship between accumulation and ablation cycles and regional water availability.",
-    "authors": [
-      "Julio Miguel López-Calero",
-      "Antonio‐Juan Collados‐Lara",
-      "David Pulido‐Velazquez",
-      "José David Hidalgo Hidalgo",
-      "Steven R. Fassnacht",
-      "Carlos Lorenzo Carnicero",
-      "Juan Carlos García-Davalillo",
-      "José Pedro-Sánchez",
-      "Jesús Revuelto",
-      "C. Husillos",
-      "Arturo León-Fernández"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "snowpack",
-      "remote sensing",
-      "climate change"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "The late Quaternary history of Hyrcanian and Caucasian beeches",
-    "journal": "Quaternary Science Reviews",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.quascirev.2026.110335",
-    "doi": "10.1016/j.quascirev.2026.110335",
-    "abstract": null,
-    "authors": [
-      "Elias Ramezani",
-      "Soghra Ramzi",
-      "Laura Sadori",
-      "Willy Tinner",
-      "Jacqueline F. N. van Leeuwen",
-      "Naqinezhad Alireza",
-      "W.O. van der Knaap",
-      "Brigitta Ammann",
-      "Simon Connor"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "Quaternary"
-    ],
-    "published": "2026-12-03",
-    "first_seen": "2026-12-05"
   },
   {
     "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
@@ -3632,169 +2916,28 @@
     "first_seen": "2026-12-12"
   },
   {
-    "title": "Linear and Nonlinear Stability of Rate‐and‐State Faults",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB033847?af=R",
-    "doi": "10.1029/2026jb033847",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "title": "Differential El Niño Predictability in Analog‐Based Water Supply Forecasts",
+    "journal": "Geophysical Research Letters",
+    "source": "rss:grl",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126375?af=R",
+    "doi": "10.1029/2026gl126375",
+    "abstract": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
     "authors": [
-      "Robert C. Viesca",
-      "Dmitry I. Garagash"
+      "C. Alesse",
+      "T. Piechota",
+      "G. Tootle",
+      "V. Lakshmi"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 3.0,
+    "score": 4.0,
     "matched": [
-      "solid earth"
+      "predictability"
     ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Variations in Stress and Strain of Macroscopic Fractures During Wetting",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035300?af=R",
-    "doi": "10.1029/2026jb035300",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Ying Li",
-      "Kerry Leith",
-      "Paul A. Selvadurai",
-      "Rui Wu",
-      "Matthew A. Perras",
-      "Zirui Niu",
-      "Guowei Ma",
-      "Simon Loew"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Asymmetric Trans‐Crustal Magmatic‐Hydrothermal System Imaged With Magnetotellurics: Ubinas Volcano, Southern Peru",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035641?af=R",
-    "doi": "10.1029/2026jb035641",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Jose‐Luis Torres",
-      "Svetlana Byrdina",
-      "Hernando Tavera",
-      "Stéphane Garambois",
-      "Yanet Antayhua",
-      "Gonzalo Romero‐Beltran",
-      "Marco Milla",
-      "Volker Rath",
-      "Audrey Taillefer",
-      "Alain Burgisser",
-      "Rosa Anccasi",
-      "Yovana Alvarez",
-      "Li‐Yu Kan",
-      "Marco Rivera",
-      "Beto Ccallata",
-      "Adolfo Inza"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Cross‐Station Hypocentral Tracking of Tectonic Tremor Wavefields",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034975?af=R",
-    "doi": "10.1029/2026jb034975",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Michael Bostock",
-      "Charles Sammis",
-      "Nicolas Perez Estay"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Revealing the Oceanic‐to‐Continental Transition Beneath the Sunda–Banda Arc Using Finite‐Frequency P‐Wave Tomography",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JB033599?af=R",
-    "doi": "10.1029/2025jb033599",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Angga Setiyo Prayogo",
-      "Liang Zhao",
-      "Supriyanto Rohadi",
-      "Yuantong Mao",
-      "Xiaobing Xu",
-      "Lei Yang",
-      "Xin Wang",
-      "Rahmat Triyono",
-      "Nelly Florida Riama",
-      "Dina Asmaul Chusniyah",
-      "Huaiyu Yuan"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "title": "An Integrated Framework for Multi-Temporal Glacier Recession Mapping and Nonlinear Factor Analysis: A Case Study of the Aksu Region, China",
-    "journal": "Applied Sciences",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.3390/app162312074",
-    "doi": "10.3390/app162312074",
-    "abstract": "Glacier recession threatens water-resource security in arid high-mountain regions, yet reliable multi-temporal mapping and understanding of how its associated drivers change over time remain challenging. This study developed an integrated framework combining ResUNet-based glacier mapping with period-specific pseudo-Huber XGBoost and SHAP analysis for the Aksu Region, China. We first trained ResUNet using labels from the 2020 High Mountain Asia Glacier Inventory and the corresponding six-band annual Landsat composite. Glacier F1 was 0.68 (recall 0.65) on spatially held-out 2020 patches. At independent reference points, F1 was 0.86 (95% CI 0.76–0.93) in 2005 and 0.82 (95% CI 0.71–0.91) in 2010. Mapped glacier loss totaled 323.52 km2 (10.71%) over 2005–2020 and was greatest in 2010–2015. Under ±15 m boundary offsets, all three five-year recession-rate ranges included zero. Driver analysis ranked summer temperature and annual precipitation trends among the top three predictors in every period. Their response curves changed across periods, highlighting the importance of accounting for period-specific nonlinear relationships in glacier recession models. The strongest interaction paired distance to settlement with slope in 2005–2010, summer temperature trend in 2010–2015, and elevation in 2015–2020. These findings support the use of annual glacier mapping and period-specific analysis to track glacier-area change and guide repeat observations in arid high-mountain regions.",
-    "authors": [
-      "Jingyan Yang",
-      "Maochun Li",
-      "Fan Wang",
-      "Yuxi Duan",
-      "樊越甫"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "glacier"
-    ],
-    "published": "2026-12-04",
-    "first_seen": "2026-12-05"
+    "published": "2026-12-12",
+    "first_seen": "2026-12-13"
   },
   {
     "title": "Exploring the Geological Structures in the Aseismic Zone of Taiwan",
@@ -4130,6 +3273,88 @@
     ],
     "published": "2026-12-11",
     "first_seen": "2026-12-12"
+  },
+  {
+    "title": "Kinked Solidus in Hydrogen‐Unsaturated Iron Hydride and Its Implications for Terrestrial Core Solidification",
+    "journal": "JGR Solid Earth",
+    "source": "rss:jgr-solidearth",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034307?af=R",
+    "doi": "10.1029/2026jb034307",
+    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "authors": [
+      "Chaojia Lv",
+      "Jin Liu",
+      "Guoying Gao",
+      "Yongjun Tian"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "solid earth"
+    ],
+    "published": "2026-12-13",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "title": "Incorporation of Heavy Noble Gases Into Potassium‐Rich Silicate Under Lower Mantle Conditions",
+    "journal": "JGR Solid Earth",
+    "source": "rss:jgr-solidearth",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034867?af=R",
+    "doi": "10.1029/2026jb034867",
+    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "authors": [
+      "Riko Iizuka‐Oku",
+      "Rebecca A. Fischer",
+      "Jesse T. Gu",
+      "Junjie Dong",
+      "Jack Sheehan",
+      "Gabriel‐Darius Mardaru",
+      "Stella Chariton",
+      "Vitali Prakapenka",
+      "Hirochika Sumino",
+      "Yoshio Takahashi"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "solid earth"
+    ],
+    "published": "2026-12-12",
+    "first_seen": "2026-12-13"
+  },
+  {
+    "title": "Ice dam hydraulic fracturing evolution: Insights from laboratory experiments",
+    "journal": "Journal of Rock Mechanics and Geotechnical Engineering",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1016/j.jrmge.2026.07.044",
+    "doi": "10.1016/j.jrmge.2026.07.044",
+    "abstract": "Glacial lake outburst floods (GLOFs) induced by crevasse hydraulic fracturing constitute significant hazards. However, it remains challenging to precisely record the full evolution of the crevasse from propagation to penetration. To address this gap, we conducted a controlled laboratory simulation of an ice-dammed lake using acoustic emission (AE) monitoring and machine learning. For the first time, this approach was used to investigate the evolution of pre-existing cracks under hydraulic loading, from propagation and linkage to final penetration. We employed a self-organising map (SOM) neural network to identify AE events associated with main crack activity, which accounted for 3%–7% of the total events. These AE events carried 53%–72% of the total acoustic energy and were characterised by high energy, high amplitude, low frequency, long duration, and tensile-mode signatures. Further analysis of the distribution of SOM-filtered signals revealed several phase-specific characteristics: first, the main cracks rapidly propagated under dynamic head pressure and thermal erosion during the water-level rise phase. Under stable head conditions, periodic stress readjustments induced intermittent crack propagation. Lastly, peak SOM-filtered signal densities were observed just before through-crack connectivity formed, reflecting accelerated main-crack activity and penetration and offering a reliable precursor to crack-driven drainage. These findings not only deepen our understanding of hydraulic fracturing mechanisms in glacier ice but also provide a framework for developing early warning systems for glacial lake outburst floods.",
+    "authors": [
+      "Xiao Xian",
+      "Xuanmei Fan",
+      "Paul Anthony Carling",
+      "Wensong Wang",
+      "Lanxin Dai",
+      "Jie Tan"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "glacier",
+      "machine learning",
+      "neural network"
+    ],
+    "published": "2026-12-01",
+    "first_seen": "2026-12-13"
   },
   {
     "title": "ODEM v1.1: a standalone dust emission model with interchangeable emission schemes and reanalysis forcings",
