@@ -266,6 +266,39 @@
     "first_seen": "2026-12-13"
   },
   {
+    "title": "Centennial oscillations superimposed on millennial-scale Holocene hydroclimate trends: Multi-proxy evidence from Lakes Mogan and Eymir (Central Anatolia)",
+    "journal": "The Holocene",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1177/09596836261507041",
+    "doi": "10.1177/09596836261507041",
+    "abstract": "Mediterranean–Anatolian transition zones are highly sensitive to shifts in effective moisture, yet the hierarchical structure of Holocene hydroclimate variability in these semi-arid margins remains incompletely resolved. Here we present a high-resolution multi-proxy record from Lakes Mogan and Eymir (Central Anatolia) spanning the last ~8.2 ka. Radiocarbon chronology indicates that lacustrine sedimentation began shortly after the 8.2 ka climatic event, suggesting that climate-driven increases in sediment flux triggered alluvial damming and permanent lake formation. The shallow, pan-shaped morphology and short water-residence times of the lakes enhance their sensitivity to changes in the precipitation–evaporation balance, allowing hydroclimatic signals to be recorded with exceptional clarity. Stable oxygen and carbon isotopes, pollen, magnetic susceptibility, and sedimentological data reveal a distinct multi-scalar structure in which recurrent centennial-scale oscillations (60–250 years) are superimposed on prolonged millennial-scale trends expressed as near-linear shifts in carbonate δ 18 O values. Centennial variability reflects repeated fluctuations in effective moisture, whereas millennial trends indicate longer-lived reorganizations of regional hydroclimatic regimes. Comparison with eastern Mediterranean records suggests that these millennial trajectories are consistent with gradual shifts in Mediterranean moisture influence, while centennial oscillations likely reflect higher-frequency atmospheric variability operating within these background states. The Mogan–Eymir system thus provides a rare continental archive capable of resolving the hierarchical structure of Holocene hydroclimate variability in a semi-arid transition zone.",
+    "authors": [
+      "Faruk Ocakoğlu",
+      "Mehmet Serkan Akkiraz",
+      "Ahmet Apaydın",
+      "Çiler Çilingiroğlu",
+      "Muammer Tün",
+      "Alaettin Tuncer",
+      "Cemal Tünoğlu",
+      "Aydın Akbulut",
+      "Emel Oybak Dönmez",
+      "Tolga Görüm"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 23.0,
+    "matched": [
+      "millennial-scale",
+      "Holocene",
+      "proxy",
+      "radiocarbon"
+    ],
+    "published": "2026-12-13",
+    "first_seen": "2026-12-14"
+  },
+  {
     "title": "Temporal variability of glacier calving at Nordenskiöldbreen, Svalbard, revealed by a seismo‐acoustic seabed array",
     "journal": "Near Surface Geophysics",
     "source": "openalex:cryosphere",
@@ -771,6 +804,33 @@
     ],
     "published": "2026-12-08",
     "first_seen": "2026-12-08"
+  },
+  {
+    "title": "Towards accurate extreme event likelihoods from diffusion model climate emulators",
+    "journal": "Geoscientific Model Development",
+    "source": "rss:gmd",
+    "url": "https://doi.org/10.5194/gmd-19-11801-2026",
+    "doi": "10.5194/gmd-19-11801-2026",
+    "abstract": "We used a machine learning climate emulator which can quickly create realistic weather patterns to study rare and extreme storms. By steering the model toward such events and comparing how likely they are with and without this steering, we can better estimate their frequency. This approach improves accuracy while using fewer simulations. Our early results show promise for understanding and planning for extreme weather, and offer a starting point for more research on these methods.",
+    "authors": [
+      "Peter Manshausen",
+      "Noah Brenowitz",
+      "Julius Berner",
+      "Karthik Kashinath",
+      "Mike Pritchard"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 0.0,
+    "score": 14.0,
+    "matched": [
+      "emulator",
+      "machine learning",
+      "extreme event"
+    ],
+    "published": "2026-12-14",
+    "first_seen": "2026-12-14"
   },
   {
     "title": "A first 90 m resolution active layer moisture dataset across the Qinghai–Tibet Plateau permafrost region",
@@ -1565,6 +1625,30 @@
     "first_seen": "2026-12-11"
   },
   {
+    "title": "BR-DCS6: a multi-method ensemble of daily bias-adjusted CMIP6 climate scenarios for Brazil at 0.1°",
+    "journal": "Earth System Science Data",
+    "source": "rss:essd",
+    "url": "https://doi.org/10.5194/essd-2026-1009",
+    "doi": "10.5194/essd-2026-1009",
+    "abstract": "Preprint under review for ESSD (discussion: open, 0 comments) We processed a new daily climate dataset for Brazil based on 11 global climate models, covering the 1961–2100 period, for two future scenarios and six climate variables. We start by downscaling the fields to a 0.1° grid, followed by a bias-correction round using four different methods, one univariate and three multivariate; results assessment provides evidence of the data quality and its limitations.",
+    "authors": [
+      "Marco Antonio Laes",
+      "Pedro Miguel Matos Soares"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 9.0,
+    "matched": [
+      "CMIP",
+      "ensemble",
+      "downscaling"
+    ],
+    "published": "2026-12-14",
+    "first_seen": "2026-12-14"
+  },
+  {
     "title": "Mixing vs. stratification corresponds to opposing oxygenation trends in the Pacific water column during the last deglaciation",
     "journal": "Global and Planetary Change",
     "source": "openalex:paleoclimate",
@@ -2078,53 +2162,29 @@
     "first_seen": "2026-12-12"
   },
   {
-    "title": "In Situ Stress Measurements in Contourite Drifts Reveal the Stress Field and Its Control of Subsurface Fluid Dynamics in the Eastern Fram Strait, High Arctic",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034164?af=R",
-    "doi": "10.1029/2026jb034164",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "title": "Late Holocene piedmont oasis evolution and its responses to climate change and anthropogenic activities in the central Tianshan Mountains: Evidence from phytolith and charcoal",
+    "journal": "CATENA",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.catena.2026.110885",
+    "doi": "10.1016/j.catena.2026.110885",
+    "abstract": null,
     "authors": [
-      "Y. Sakai",
-      "A. Plaza‐Faverola",
-      "W. Lin",
-      "Y. Yamamoto",
-      "O. Libman‐Roshal",
-      "L. Monito",
-      "R. G. Lucchi",
-      "K. St. John",
-      "T. A. Ronge",
-      "B. Reilly",
-      "Y. Zhong",
-      "J. Gruetzner",
-      "Y. Rosenthal",
-      "K. Husum",
-      "M. A. Barcena",
-      "S. De Schepper",
-      "A. González‐Lanchas",
-      "Y. Suganuma",
-      "C. Gebhardt",
-      "A. R. Lam",
-      "A. V. Sijinkumar",
-      "G. Goss",
-      "N. Greco",
-      "A. K. I. U. Kapuge",
-      "Y. Liu",
-      "M. Iizuka",
-      "L. Duxbury",
-      "L. Haygood"
+      "Ao Yan",
+      "Jiangyong Wang",
+      "Dongmei Jie",
+      "高贵在"
     ],
     "is_editorial": false,
-    "abstract_missing": false,
+    "abstract_missing": true,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 5.0,
+    "score": 6.0,
     "matched": [
-      "Arctic",
-      "solid earth"
+      "Holocene",
+      "climate change"
     ],
-    "published": "2026-12-05",
-    "first_seen": "2026-12-06"
+    "published": "2026-12-12",
+    "first_seen": "2026-12-14"
   },
   {
     "title": "Global warming will weaken ocean currents — could this make Europe colder?",
@@ -2328,30 +2388,6 @@
     ],
     "published": "2026-12-11",
     "first_seen": "2026-12-12"
-  },
-  {
-    "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
-    "journal": "Nature Communications",
-    "source": "rss:ncomms",
-    "url": "https://www.nature.com/articles/s41467-026-80030-9",
-    "doi": "10.1038/s41467-026-80030-9",
-    "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80030-9 This data-driven study identifies global patterns of organic carbon content in continental margin sediments. Cold, low-oxygen and permafrost-fed margins hold more organic carbon, while warm, oxygen-rich and broad margins hold less organic carbon.",
-    "authors": [
-      "Sarah Paradis",
-      "Lisa Bröder",
-      "Nicolas Gruber",
-      "Timothy I. Eglinton"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "permafrost"
-    ],
-    "published": null,
-    "first_seen": "2026-12-06"
   },
   {
     "title": "Machine learning based glacier mapping using dual-orbit sentinel-1 SAR coherence and topographic context",
@@ -2940,58 +2976,54 @@
     "first_seen": "2026-12-13"
   },
   {
-    "title": "Exploring the Geological Structures in the Aseismic Zone of Taiwan",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034508?af=R",
-    "doi": "10.1029/2026jb034508",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "title": "A Dynamical Network Model for Melt Ponds on Arctic Sea Ice",
+    "journal": "JGR Oceans",
+    "source": "rss:jgr-oceans",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC023847?af=R",
+    "doi": "10.1029/2025jc023847",
+    "abstract": "Journal of Geophysical Research: Oceans, Volume 131, Issue 12, December 2026.",
     "authors": [
-      "Yutsung Lo",
-      "Hsin‐Hua Huang",
-      "Horng‐Yuan Yen",
-      "Chung‐Pai Chang"
+      "Michael J. Coughlan",
+      "Ian J. Hewitt",
+      "Andrew J. Wells",
+      "Sam D. Howison"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 3.0,
+    "score": 4.0,
     "matched": [
-      "solid earth"
+      "Arctic",
+      "sea ice"
     ],
-    "published": "2026-12-06",
-    "first_seen": "2026-12-06"
+    "published": "2026-12-14",
+    "first_seen": "2026-12-14"
   },
   {
-    "title": "Spatiotemporal Complexity of Megathrust Seismicity Controlled by Subducted‐Sediment Properties, Shear Heating, and Dehydration",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034888?af=R",
-    "doi": "10.1029/2026jb034888",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "title": "Holocene sedimentary evolution of Core QY2 on the continental slope offshore southwestern Taiwan: Multiproxy constraints on provenance and hydroclimatic variability",
+    "journal": "Palaeogeography Palaeoclimatology Palaeoecology",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.palaeo.2026.114422",
+    "doi": "10.1016/j.palaeo.2026.114422",
+    "abstract": null,
     "authors": [
-      "C. H. Lin",
-      "J. Q. Fang",
-      "W. Mao",
-      "E. Armstrong",
-      "Z. C. Zhuo",
-      "J. N. Hooker",
-      "D. M. Fisher",
-      "E. Tan",
-      "G. Hirth",
-      "J. T. Freymueller"
+      "Zhengyu Hou",
+      "Jiaye Zhang",
+      "Lingji Xu",
+      "Md Hafijur Rahaman Khan",
+      "Jianguo Liu"
     ],
     "is_editorial": false,
-    "abstract_missing": false,
+    "abstract_missing": true,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 3.0,
+    "score": 4.0,
     "matched": [
-      "solid earth"
+      "Holocene"
     ],
-    "published": "2026-12-06",
-    "first_seen": "2026-12-06"
+    "published": "2026-12-01",
+    "first_seen": "2026-12-14"
   },
   {
     "title": "Great Lakes Ice Phenology: A New Model to Examine Ice Cover Variability, Timing, and Extent",
@@ -3378,6 +3410,39 @@
     "first_seen": "2026-12-07"
   },
   {
+    "title": "Development of ECCO-downscaled Amundsen–Bellingshausen  Sea regional simulation using MITgcm (66j)",
+    "journal": "Geoscientific Model Development",
+    "source": "rss:gmd",
+    "url": "https://doi.org/10.5194/gmd-19-11819-2026",
+    "doi": "10.5194/gmd-19-11819-2026",
+    "abstract": "We develop a regional ocean model of the Amundsen and Bellingshausen Seas in Antarctica. Differences in model setups and parameter choices often limit usability and broader scientific application, especially for non-ocean modellers. We carefully evaluate the model outputs and establish a common control experiment that can be shared and applied across studies with tracer and particle applications. This effort aims to support wide community use and improve understanding of ice–ocean interactions.",
+    "authors": [
+      "Yoshihiro Nakayama",
+      "Shuntaro Hyogo",
+      "Yichen Lin",
+      "Taewook Park",
+      "Jinho Lee",
+      "Justine Caillet",
+      "Gobishankar Sathiyamohan",
+      "Mattia Poinelli",
+      "Pierre Dutrieux",
+      "Kazuki Nakata",
+      "Hong Zhang",
+      "Brice Loose",
+      "Lauren Kowalski"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 0.0,
+    "score": 2.0,
+    "matched": [
+      "Antarctica"
+    ],
+    "published": "2026-12-14",
+    "first_seen": "2026-12-14"
+  },
+  {
     "title": "MCSeg (v1.0): a deep learning framework for long-term  large-scale mesoscale convective systems identification and precipitation event analysis",
     "journal": "Geoscientific Model Development",
     "source": "rss:gmd",
@@ -3603,5 +3668,84 @@
     "matched": [],
     "published": "2026-12-11",
     "first_seen": "2026-12-11"
+  },
+  {
+    "title": "GCAM-China-v8: an integrated global-to-provincial framework for assessing China's energy and emission futures",
+    "journal": "Geoscientific Model Development",
+    "source": "rss:gmd",
+    "url": "https://doi.org/10.5194/gmd-19-11767-2026",
+    "doi": "10.5194/gmd-19-11767-2026",
+    "abstract": "This study introduces a new open-source model GCAM-China-v8, developed by the community to better understand China’s energy and emissions at both national and provincial levels. The model links detailed regional systems with global trends, allowing users to explore how economic growth, technology, and policy choices shape future pathways. It provides a transparent and flexible tool to support research and decision-making on energy and climate issues.",
+    "authors": [
+      "Shuling Xu",
+      "Yang Liu",
+      "Sha Yu",
+      "Weidong Jia",
+      "Yongye Jiang",
+      "Yuqin Li",
+      "Zeyuan Liu",
+      "Andy Miller",
+      "Muzhen Ren",
+      "Jianxiang Shen",
+      "Jingyang Song",
+      "Can Wang",
+      "Huaxuan Wang",
+      "Rui Wang",
+      "Fan Wu",
+      "Hongzhi Zhang",
+      "Mengting Zhu",
+      "Rongqi Zhu",
+      "Jenna Behrendt",
+      "Matthew Binsted",
+      "Jing Cheng",
+      "Robert Dahowski",
+      "Casie Davidson",
+      "Shiyu Deng",
+      "Jay Fuhrman",
+      "Matthew Gidden",
+      "Chaoyi Guo",
+      "Jill Horing",
+      "Hanwoong Kim",
+      "Chaojun Li",
+      "Bo Liu",
+      "Hassan Niazi",
+      "Xunzhang Pan",
+      "Pralit Patel",
+      "Meiyin Qian",
+      "Yang Qiu",
+      "Tianming Shao",
+      "Yisheng Sun",
+      "Lining Wang",
+      "Yuyao Yang",
+      "Brinda Yarlagadda",
+      "Zihua Yin",
+      "Jian Zang",
+      "Qianzhi Zhang",
+      "Wenjia Cai",
+      "Wenying Chen",
+      "Leon Clarke",
+      "Ryna Cui",
+      "Nathan Hultman",
+      "Bengang Li",
+      "Jiashuo Li",
+      "Xi Lu",
+      "Haewon McJeon",
+      "Bo Wang",
+      "Can Wang",
+      "Peng Wang",
+      "Shuxiao Wang",
+      "Zhaohua Wang",
+      "Lixiao Zhang",
+      "Qiang Zhang",
+      "Yang Ou"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 0.0,
+    "score": 0.0,
+    "matched": [],
+    "published": "2026-12-14",
+    "first_seen": "2026-12-14"
   }
 ]
