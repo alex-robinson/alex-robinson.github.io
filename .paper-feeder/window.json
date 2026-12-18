@@ -1,5 +1,38 @@
 [
   {
+    "title": "Mechanisms of the Mid-Pleistocene Transition: Ice-sheet-ocean-carbon-cycle feedbacks and the Barents Seaway hypothesis",
+    "journal": "Journal of the geological society of Korea",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.14770/jgsk.2026.050",
+    "doi": "10.14770/jgsk.2026.050",
+    "abstract": "The Mid-Pleistocene Transition (MPT; ~1.25-0.70 Ma) marks a major shift in Quaternary climate, during which glacial-interglacial variability recorded in benthic foraminiferal δ18O changed from dominant 41-kyr cycles to longer and more asymmetric quasi-100-kyr cycles. Because this shift occurred without a comparable change in orbital forcing, it is generally thought to reflect nonlinear responses within the climate system and changes in boundary conditions over longer timescales. Here, within the framework of ice-sheet hysteresis, we review the main hypotheses proposed to explain the onset and development of the MPT and evaluate evidence for the roles of regolith removal, lower glacial pCO₂, greater deep-ocean carbon storage, and ocean-circulation reorganization, as well as the interactions between these processes and long-term changes in boundary conditions. We then evaluate the recently proposed Barents Seaway hypothesis, which links glacial erosion-driven changes in Arctic topography to Arctic-North Atlantic exchange and ice-sheet-carbon-cycle feedbacks. Additional proxy records from multiple Arctic sites, together with coupled model experiments using different gateway conditions, may help test the role of the Barents Seaway and clarify its timing and interactions with other mechanisms proposed for the MPT.",
+    "authors": [
+      "Kwangchul Jang",
+      "Yeongcheol Han",
+      "Sang‐Yoon Jun"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 48.0,
+    "matched": [
+      "ice sheet",
+      "Arctic",
+      "hysteresis",
+      "ocean circulation",
+      "interglacial",
+      "Mid-Pleistocene transition",
+      "orbital forcing",
+      "Quaternary",
+      "proxy",
+      "d18O",
+      "carbon cycle"
+    ],
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
+  },
+  {
     "title": "Random forest parameterization of Antarctic subglacial hydrology for coupled ice-flow modelling",
     "journal": "The Cryosphere",
     "source": "rss:tc",
@@ -28,38 +61,6 @@
     ],
     "published": "2026-12-16",
     "first_seen": "2026-12-16"
-  },
-  {
-    "title": "Causal relationships between temperature and aerosol proxy records from Greenland and Antarctica during the last glacial period",
-    "journal": "Environmental Research Communications",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1088/2515-7620/aecca8",
-    "doi": "10.1088/2515-7620/aecca8",
-    "abstract": "The most remarkable abrupt climate changes over the last 120 000 years, known as the Dansgaard-Oeschger events, manifest as average temperature increases of 5 to 16 ◦C developed in the North Atlantic in just several decades, with a corresponding significant footprint in Antarctica. Recent proxy data highlight the existence of leads and lags between the temperatures recorded in ice cores, suggesting a north-south connection. However, the relative roles of the two hemispheres are still under debate, and the causal relationships between them are not yet clarified. In this study, we use two distinct methods to identify potential causal relationships between proxy time series from Greenland to Antarctica - Information Flow and Convergent Cross Mapping. The causality analyses between the isotopic temperature variations in the two hemispheres associated with Dansgaard-Oeschger events highlights a statistically significant directional dependence from Greenland → Antarctica throughout the entire analysed period, but with a statistically significant reverse influence only in the first part of the interval. It is also indicated that the isotopic temperature from Greenland is causal for that in Antarctica with a lead time in the range of 0 to 300 years. For the opposite relationship, the Antarctic series leads the Greenland time series with 0 to 500 years. The south → north dynamical relationship is confirmed with the same lag in the case of the Ca and Na concentration data series from the Greenland ice cores. These interhemispheric causal links, associated with positive and negative time lags, emphasize a dipolar oscillatory climate signal that marks Dansgaard-Oeschger events, likely mediated by changes in the Atlantic Meridional Overturning Circulation.",
-    "authors": [
-      "Irina Dubet",
-      "Denis R. Nichita",
-      "Mihai Dima",
-      "Constantin Aurel Istrate"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 37.0,
-    "matched": [
-      "Antarctic",
-      "Antarctica",
-      "Greenland",
-      "abrupt change",
-      "Atlantic meridional overturning circulation",
-      "overturning circulation",
-      "Dansgaard-Oeschger",
-      "ice core",
-      "proxy"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
   },
   {
     "title": "Limiting global warming can avoid tipping points for Antarctica’s two largest ice shelves",
@@ -97,21 +98,46 @@
     "first_seen": "2026-12-11"
   },
   {
-    "title": "Diatom-based reconstruction of unpinning at Ross Bank palaeo-ice rise",
-    "journal": "Antarctic Science",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1017/s0954102026100959",
-    "doi": "10.1017/s0954102026100959",
-    "abstract": "Several previous reconstructions show that the Ross Ice Shelf pinned on submarine banks when ice streams of the West Antarctic Ice Sheet retreated from deep-water troughs. The deglacial succession of the troughs is well studied, but the deglacial successions for bank crests have not yet been explored. Here, we compare the sedimentologic and diatom assemblage data at four sediment core stations from the shallow-water crest and proximal deeper-water flanks of Ross Bank in the central Ross Sea. On the proximal flanks of Ross Bank, a classic deglacial succession is present and records one-way unpinning of the ice shelf from the bank. In contrast, the deglacial succession on the bank crest is a sand-rich residual glacial marine deposit. The diatom assemblage contains high to moderate percentages of sea ice-associated, permanently open-ocean species and reworked valves. These relatively high abundances suggest that these actively winnowed products are the disturbed mixture of sediments that initially accumulated in the grounding-line distal sub-ice shelf and/or open marine settings. The downcore variations in diatom assemblage and abundance indicate that the intensity of winnowing and disturbance on the bank was variable. The mix of Marine Isotope Stage 3 and 1 radiocarbon ages from macrofauna show that both pre- and post-Last Glacial Maximum macrofauna are preserved on the bank crest. Understanding these processes is important as they can be used to constrain deglacial sequences and to identify reworked intervals in bank crest and bank flank cores. These results, when combined with other palaeo-proxy reconstructions of environmental change, can be used to examine the stratigraphic signature and timing of ice-shelf unpinning and provide a unique perspective as to how the local deglacial conditions evolved.",
+    "title": "Calibration of a coupled ice sheet-ocean model using observations of ice dynamics and basal melt in West Antarctica",
+    "journal": "The Cryosphere",
+    "source": "rss:tc",
+    "url": "https://doi.org/10.5194/tc-20-7639-2026",
+    "doi": "10.5194/tc-20-7639-2026",
+    "abstract": "Melting beneath Antarctic ice shelves drives ice loss and raises sea levels, but the computer models we use to predict this are poorly constrained. We improved how these models are set up by using multiple real-world observations of ice thinning and glacier speed, rather than melt rates alone. This better captures how the ice and ocean interact. Our projections show this approach adds 14 mm of extra sea-level rise by 2100, which is more than switching to a warmer climate scenario alone.",
     "authors": [
-      "Rachel Meyne",
-      "Molly O. Patterson",
-      "Amy R. Leventer",
-      "Ryan A. Venturelli",
-      "Lindsay O. Prothro",
-      "Matthew Danielson",
-      "Ben Lindsey",
-      "Philip J. Bart"
+      "Brad Reed",
+      "Jan De Rydt",
+      "Kaitlin A. Naughten",
+      "Daniel N. Goldberg"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 0.0,
+    "score": 34.0,
+    "matched": [
+      "ice sheet",
+      "ice shelf",
+      "ice dynamics",
+      "glacier",
+      "Antarctic",
+      "Antarctica",
+      "basal melt",
+      "sea level",
+      "sea-level rise"
+    ],
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Current status and future perspectives of glacier research: A focus on paleoclimate studies",
+    "journal": "Journal of the geological society of Korea",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.14770/jgsk.2026.064",
+    "doi": "10.14770/jgsk.2026.064",
+    "abstract": "Glaciers serve as geological archives of past climate and atmospheric composition and as key components of the climate system that influence Earth’s energy balance, sea level, and ocean circulation. This review examines major achievements and domestic and international trends in ice core research and discusses the geological significance and future directions of glacier research. Analyses of oxygen and hydrogen stable isotopes, air trapped in ice, and aerosols provide essential tools for reconstructing past temperatures, atmospheric composition, and environmental changes. These records have advanced our understanding of glacial-interglacial cycles, abrupt climate change, interhemispheric climate link, and interactions among greenhouse gases and ocean circulation, while demonstrating the exceptional nature of greenhouse gas increases since the Industrial Revolution. Recent efforts have focused on deep ice core drilling and blue ice investigations to recover ice older than one million years and elucidate changes in glacial periodicity and the role of the carbon cycle during the Mid-Pleistocene Transition. In South Korea, the expansion of polar research infrastructure has supported advances in stable isotope, trace element, and greenhouse gas analyses, alongside growing efforts in shallow ice core drilling, blue ice exploration, and preparations for deep drilling in the Antarctic interior. Recovering ancient ice, establishing precise chronologies and stratigraphic frameworks, and strengthening international collaboration will provide an important foundation for identifying the drivers and feedback mechanisms of climate change and assessing future climate and sea-level changes.",
+    "authors": [
+      "Jinho Ahn"
     ],
     "is_editorial": false,
     "abstract_missing": false,
@@ -119,21 +145,22 @@
     "score_boost": 0.0,
     "score": 34.0,
     "matched": [
-      "ice sheet",
-      "ice stream",
-      "ice shelf",
-      "grounding line",
+      "glacier",
       "Antarctic",
-      "West Antarctic",
-      "sea ice",
-      "last glacial maximum",
-      "marine isotope stage",
-      "proxy",
-      "sediment core",
-      "radiocarbon"
+      "polar",
+      "abrupt change",
+      "ocean circulation",
+      "paleoclimate",
+      "interglacial",
+      "Mid-Pleistocene transition",
+      "ice core",
+      "sea level",
+      "carbon cycle",
+      "greenhouse gas",
+      "climate change"
     ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "The recession of the Rhine Glacier in eastern Upper Swabia (southern Germany) after the events at the height of the Last Glacial Maximum – challenging the re-advance model using field-based constraints",
@@ -165,68 +192,6 @@
     ],
     "published": "2026-12-15",
     "first_seen": "2026-12-16"
-  },
-  {
-    "title": "Towards the Bayesian calibration of a glacier surface energy balance model for unmonitored glaciers",
-    "journal": "The Cryosphere",
-    "source": "rss:tc",
-    "url": "https://doi.org/10.5194/tc-20-7397-2026",
-    "doi": "10.5194/tc-20-7397-2026",
-    "abstract": "We developed a multi-objective Bayesian framework to calibrate a surface energy balance (SEB) model using only publicly available satellite data and climate simulations. The framework constrains model parameters well but also reveals biases in the forcing, affecting the SEB and the simulated mass balance and snowlines. The results indicate that an uncertainty-aware model chain can help identify model errors and provides a first step towards physical glacier modelling without in-situ data.",
-    "authors": [
-      "Jan Niklas Richter",
-      "Anselm Arndt",
-      "Nikolina Ban",
-      "Nicolas Gampierakis",
-      "Fabien Maussion",
-      "Rainer Prinz",
-      "Matthias Scheiter",
-      "Nikolaus Umlauf",
-      "Lindsey Nicholson"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": true,
-    "score_boost": 0.0,
-    "score": 27.0,
-    "matched": [
-      "glacier",
-      "surface energy balance",
-      "energy balance model",
-      "Bayesian"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Microwave radiometry improves modelling of surface melt processes of Antarctic firn",
-    "journal": "The Cryosphere",
-    "source": "rss:tc",
-    "url": "https://doi.org/10.5194/tc-20-7383-2026",
-    "doi": "10.5194/tc-20-7383-2026",
-    "abstract": "We studied how melting on an Antarctic ice shelf changes the snow and ice below the surface. By combining satellite microwave measurements with a detailed computer model, we show that meltwater can travel deeper and stay longer than models usually predict. This approach makes it possible to better track hidden melt and improve future estimates of ice loss and sea-level change.",
-    "authors": [
-      "Andreas Colliander",
-      "Nicole-Jeanne Schlegel",
-      "Alamgir Hossan",
-      "Catherine Walker",
-      "Joel Harper"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": true,
-    "score_boost": 0.0,
-    "score": 26.0,
-    "matched": [
-      "ice shelf",
-      "Antarctic",
-      "surface melt",
-      "meltwater",
-      "firn",
-      "sea level"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
   },
   {
     "title": "On a New Theory of Climate Interference for Marine Isotope Stages/Substages and Glacial Terminations from Antarctica Ice-Core Records—2: Internal Structure",
@@ -296,6 +261,109 @@
     "first_seen": "2026-12-13"
   },
   {
+    "title": "Surface icequakes and basal stick-slip events reveal tidally driven grounding line migration at a marine-terminating glacier in East Antarctica",
+    "journal": "The Cryosphere",
+    "source": "rss:tc",
+    "url": "https://doi.org/10.5194/tc-20-7703-2026",
+    "doi": "10.5194/tc-20-7703-2026",
+    "abstract": "When Antarctic glaciers meet the ocean, they shift from resting on the bedrock to floating, at a boundary called the grounding line. Using a dense array of seismic sensors deployed on the Astrolabe Glacier, East Antarctica, we investigate daily spatial and temporal variations of seismicity at this critical boundary. We show that ice deformation at the surface and the base of the glacier serves as an efficient proxy to track the grounding line position and its daily motion under tidal forcing.",
+    "authors": [
+      "Tifenn Le Bris",
+      "Guilhem Barruol",
+      "Florent Gimbert",
+      "Emmanuel Le Meur",
+      "Dimitri Zigone",
+      "Maxime Bès de Berc",
+      "Armelle Bernard"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 0.0,
+    "score": 24.0,
+    "matched": [
+      "grounding line",
+      "glacier",
+      "Antarctic",
+      "Antarctica",
+      "proxy"
+    ],
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Large volcanic eruption at the onset of the Younger Dryas constrained by Greenland ice cores",
+    "journal": "Nature Communications",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1038/s41467-026-79916-5",
+    "doi": "10.1038/s41467-026-79916-5",
+    "abstract": "The Younger Dryas (YD; ~12,900‒11,700 years before A.D. 2000, b2k) is widely interpreted as the most recent stadial phase of Dansgaard-Oeschger climate variability; however, external perturbations may have influenced the timing of the YD transition. Here we present isotopic and geochemical data from Greenland ice cores to test whether volcanic eruption(s), including the Laacher See eruption (LSE, Germany), and/or an extraterrestrial impact influenced the YD onset. Ice-core evidence reveals a rapid decrease in δ18O within ~4 years of a major tropical volcanic eruption (~12,917 b2k) that injected sulfate into the stratosphere, indicating substantial multi-year radiative forcing. Systematic post-eruption increases in deuterium excess, Na+, and Ca2+ are consistent with sea-ice expansion and atmospheric reorganization over the North Atlantic. These results suggest that volcanically induced cooling may have initiated sea ice-ocean feedbacks and thereby influenced the timing of the YD transition. In contrast, we find no evidence for LSE or impact signals near the YD onset.",
+    "authors": [
+      "Seokhyun Ro",
+      "Ahhyung Lee",
+      "Changhee Han",
+      "Ji-Hye Seo",
+      "Mukul M. Sharma",
+      "Jørgen Peder Steffensen",
+      "Erich C. Osterberg",
+      "Lonnie G. Thompson",
+      "Anders M. Svensson",
+      "Andrea Burke",
+      "Michael Sigl",
+      "Yeongcheol Han",
+      "Chul‐Un Ro",
+      "Yoojin Lee",
+      "Hanjin Yoo",
+      "Gaheun Mun",
+      "Sungmin Hong"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 24.0,
+    "matched": [
+      "Greenland",
+      "sea ice",
+      "Dansgaard-Oeschger",
+      "ice core",
+      "d18O",
+      "radiative forcing"
+    ],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Trends and perspectives in Quaternary climate and environmental change research",
+    "journal": "Journal of the geological society of Korea",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.14770/jgsk.2026.061",
+    "doi": "10.14770/jgsk.2026.061",
+    "abstract": "Quaternary climate and environmental changes have been regulated by interactions among orbital forcing, ice-sheet dynamics, atmospheric-oceanic circulation, and terrestrial processes, as revealed by various geological archives and proxies. The Korean Peninsula, located between the Eurasian continent and the northwestern Pacific Ocean, provides a key setting for investigating regional responses to long term-scale climate variability associated with the East Asian monsoon, mid-latitude westerlies, and ocean circulation. This review summarizes the major mechanisms, research methods, achievements, and limitations of Quaternary climate and environmental studies based on terrestrial and marine sediments and speleothem records from Korea. Biological proxies, including pollen, diatoms, and dinoflagellate cysts, together with stable isotopes and organic and elemental geochemical data, have provided insights into vegetation succession, hydrological conditions, sea-level changes, and ocean circulation from glacial-interglacial periods to historical times. In particular, precisely dated speleothem growth records and stable isotope analyses have contributed to assessing long-term hydroclimatic variability and understanding links between the East Asian monsoon and long term-scale climate variability in both hemispheres. Recent advances in high-resolution multiproxy analyses and quantitative paleoclimate reconstruction have improved our understanding of ecosystem responses to climate variability and human activities. However, the scarcity of long-term terrestrial records, chronological uncertainties, uncertainties in interpreting environmental changes from individual proxies, and the relative contributions of climatic forcings remain major challenges. Future research should emphasize improved chronological frameworks, quantitative reconstructions, and integration of terrestrial-marine records with regional paleoclimate datasets and climate models. Such approaches will advance our understanding of long-term climate and environmental changes and human-environment interactions on the Korean Peninsula.",
+    "authors": [
+      "Sangheon Yi",
+      "Lim Hyoun Soo",
+      "Kyung-Sik Woo"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 24.0,
+    "matched": [
+      "ice sheet",
+      "ocean circulation",
+      "paleoclimate",
+      "interglacial",
+      "orbital forcing",
+      "Quaternary",
+      "proxy",
+      "sea level"
+    ],
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
+  },
+  {
     "title": "Centennial oscillations superimposed on millennial-scale Holocene hydroclimate trends: Multi-proxy evidence from Lakes Mogan and Eymir (Central Anatolia)",
     "journal": "The Holocene",
     "source": "openalex:paleoclimate",
@@ -329,35 +397,34 @@
     "first_seen": "2026-12-14"
   },
   {
-    "title": "Antarctic contribution to future sea-level rise: a standardised database from the ISMIP6-2300 ensemble",
-    "journal": "Earth System Science Data",
-    "source": "rss:essd",
-    "url": "https://doi.org/10.5194/essd-2026-810",
-    "doi": "10.5194/essd-2026-810",
-    "abstract": "Preprint under review for ESSD (discussion: open, 0 comments) Melting Antarctic ice raises seas unevenly worldwide, yet maps of this pattern are rarely shared. We turned almost 500 computer simulations of Antarctica's future into yearly global maps of spatially varying sea-level change to 2300, freely available to all. With very high emissions, Antarctica could add over a metre to average sea level by 2300, over 15 times as much as with low emissions.",
+    "title": "Evaluation of MARv3.14 over the Greenland Ice Sheet",
+    "journal": "The Cryosphere",
+    "source": "rss:tc",
+    "url": "https://doi.org/10.5194/tc-20-7721-2026",
+    "doi": "10.5194/tc-20-7721-2026",
+    "abstract": "We assess how well a regional climate model reproduces changes in the mass of the Greenland Ice Sheet due to surface processes, an important driver of sea level rise. By comparing model results with observations, we show that high-resolution simulations closely match reality. Coarser simulations are less detailed near the edges but remain reliable overall. A resolution of 10 kilometers provides a good balance between accuracy and computing cost for long-term projections.",
     "authors": [
-      "Yucheng Lin",
-      "Hélène Seroussi",
-      "Robert E. Kopp",
-      "Xuebin Zhang",
-      "Yi Jin",
-      "Jinping Wang",
-      "Yu Wang"
+      "Guillaume Timmermans",
+      "Brice Noël",
+      "Christoph Kittel",
+      "Thomas Dethinne",
+      "Nicolas Ghilain",
+      "Xavier Fettweis"
     ],
     "is_editorial": false,
     "abstract_missing": false,
-    "always_include": false,
+    "always_include": true,
     "score_boost": 0.0,
-    "score": 22.0,
+    "score": 23.0,
     "matched": [
-      "Antarctic",
-      "Antarctica",
+      "ice sheet",
+      "Greenland",
       "sea level",
       "sea-level rise",
-      "ensemble"
+      "regional climate model"
     ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
+    "published": "2026-12-18",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Radiometric characterization of Antarctic subglacial lake floor reflections",
@@ -493,30 +560,6 @@
     "first_seen": "2026-12-12"
   },
   {
-    "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
-    "journal": "Nature",
-    "source": "rss:nature",
-    "url": "https://www.nature.com/articles/s41586-026-11361-2",
-    "doi": "10.1038/s41586-026-11361-2",
-    "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11361-2 End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening.",
-    "authors": [
-      "Eduardo Alastrué de Asenjo",
-      "Felix Schaumann"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 19.0,
-    "matched": [
-      "Atlantic meridional overturning circulation",
-      "AMOC",
-      "overturning circulation"
-    ],
-    "published": null,
-    "first_seen": "2026-12-09"
-  },
-  {
     "title": "Anchoring the late Quaternary chronostratigraphy of Western Arctic Ocean sedimentary archives",
     "journal": "Quaternary Science Reviews",
     "source": "openalex:paleoclimate",
@@ -543,6 +586,83 @@
     ],
     "published": "2026-12-12",
     "first_seen": "2026-12-13"
+  },
+  {
+    "title": "Projected AMOC weakening linked to numerical rather than physical mixing",
+    "journal": "Nature",
+    "source": "rss:nature",
+    "url": "https://www.nature.com/articles/s41586-026-11446-y",
+    "doi": "10.1038/s41586-026-11446-y",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11446-y Simulations show that most of the projected weakening of the Atlantic Meridional Overturning Circulation is associated with numerical mixing rather than physical mixing, suggesting that numerical mixing is a critical source of uncertainty.",
+    "authors": [
+      "Dmitry Sidorenko",
+      "Sebastian Beyer",
+      "Suvarchal K. Cheedela",
+      "Jiao Chen",
+      "Rohit Ghosh",
+      "Helge F. Goessling",
+      "Thomas Jung",
+      "Aleksei Koldunov",
+      "Nikolay Koldunov",
+      "Xinyue Li",
+      "Martin Losch",
+      "Svetlana N. Loza",
+      "Vasco Müller",
+      "Thomas Rackow",
+      "Patrick Scholz",
+      "Dmitry V. Sein",
+      "Vera Sidorenko",
+      "Jan Streffing",
+      "Qiang Wang",
+      "Sergey Danilov"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 19.0,
+    "matched": [
+      "Atlantic meridional overturning circulation",
+      "AMOC",
+      "overturning circulation"
+    ],
+    "published": null,
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Potential of repeat mobile LiDAR acquisitions to quantify subglacial ice volume changes.",
+    "journal": "Journal of Glaciology",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1017/jog.2026.10242",
+    "doi": "10.1017/jog.2026.10242",
+    "abstract": "Glacier mass balance measurements traditionally focus on surface accumulation and ablation, generally neglecting englacial and subglacial processes. Here, we investigate the use of a mobile mapping Light Detection And Ranging (LiDAR) system to quantify internal volume changes in ice caves. We conducted repeat LiDAR surveys during the 2025 melt season inside a 100m-long ice cave at Vadret da Morteratsch, Switzerland, processed them using a Simultaneous Localization And Mapping (SLAM) workflow and aligned them with contemporaneous Uncrewed Aerial Vehicle (UAV) photogrammetry surveys outside the cave. The mobile LiDAR point clouds have a 10-30 cm registration uncertainty and uniquely enable observations in dark, confined subglacial environments. The cave volume increased by 73 ± 15 % between April and September, enhancing the glacier mass loss at the cave location by 36 ± 7% (3.0 ± 0.6 m). We estimate that subglacial ice melt accounts for 15 ± 10 % of this increase, the dominant contribution (85 ± 10 %) coming from structural collapses of ice lamellae and roof elements, while creep closure is negligible. This study demonstrates that mobile mapping LiDAR is a useful tool for monitoring internal glacier geometry and highlights the local influence of ice caves on glacier mass balance.",
+    "authors": [
+      "Antoine Sevenier",
+      "Marin Kneib",
+      "Max Polzin",
+      "Ian Delaney",
+      "Lander Van Tricht",
+      "Leo Hösli",
+      "Annelies Voordendag",
+      "Giulia Mazzotti",
+      "Josie Hughes",
+      "Matthias Huss",
+      "Ciril Humbel",
+      "Daniel Farinotti"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 19.0,
+    "matched": [
+      "subglacial",
+      "englacial",
+      "glacier",
+      "mass loss"
+    ],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "A sub‑decadal geochemical paleothermometer strengthens the Holocene temperature conundrum in continental Asia",
@@ -635,6 +755,40 @@
     "first_seen": "2026-12-16"
   },
   {
+    "title": "Spatiotemporal patterns of Holocene global temperature and precipitation based on multi-algorithm quantitative reconstruction",
+    "journal": "Science China Earth Sciences",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1360/s11430-025-2088-x",
+    "doi": "10.1360/s11430-025-2088-x",
+    "abstract": "Global warming has significantly altered global temperature and precipitation patterns. Using multi-algorithm quantitative reconstruction and paleoclimate data assimilation, which combine model simulations with proxy data, this study reconstructs the Holocene evolution of temperature and precipitation, and further clarifies regional disparities in hydrothermal patterns and their underlying drivers. Based on instrumental observations, climate proxy data, and model simulations, we systematically applied four quantitative reconstruction algorithms: Composite Plus Scaling, Kalman Filtering, Particle Filter Markov Chain Monte Carlo, and the Regularized Expectation Maximization Algorithm. Our results indicate that all the algorithms perform well in reconstructing temperature but poorly in reconstructing precipitation. The nonlinear changes in indicators and the conditional assumptions followed by the algorithm are important factors that affect the reliability of reconstruction results. The evolutionary results of global hydrothermal patterns indicate that, since the Holocene, temperature and precipitation in the Northern Hemisphere have exhibited synchronous trends, while in the Southern Hemisphere, such synchronicity is observed only in the Westerlies. This study employs multiple algorithms to reconstruct regional climate evolution sequences, evaluates the reconstruction performance and errors of different methods, and reveals the spatiotemporal characteristics and driving mechanisms of global hydrothermal pattern evolution during the Holocene, as well as the synergistic effect between orbital forcing and regional feedback. The findings provide support for understanding the internal synergistic mechanisms of the climate system and improving future climate prediction capabilities.",
+    "authors": [
+      "Yu Li",
+      "Wangting Ye",
+      "Tingting Xi",
+      "Mingjun Gao",
+      "Jiarui Zhao",
+      "Zhansen Zhang",
+      "Hao Shang",
+      "Shiyu Liu",
+      "Wanchen Sun"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 18.0,
+    "matched": [
+      "paleoclimate",
+      "orbital forcing",
+      "Holocene",
+      "proxy",
+      "data assimilation",
+      "global warming"
+    ],
+    "published": "2026-12-11",
+    "first_seen": "2026-12-18"
+  },
+  {
     "title": "Glacier Evolution on the Hurd Peninsula, Livingston Island, Antarctica, from 1957 to 2025: Integrating Geomatic Methods and GNSS-R Data for Intermediate Glacier Surface Estimation",
     "journal": "Remote Sensing",
     "source": "openalex:cryosphere",
@@ -665,6 +819,33 @@
     ],
     "published": "2026-12-13",
     "first_seen": "2026-12-16"
+  },
+  {
+    "title": "Reversed East–West Contrast in Greenland Ice Sheet Mass-Change Acceleration After 2019: Enhanced Precipitation",
+    "journal": "Remote Sensing",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.3390/rs18244352",
+    "doi": "10.3390/rs18244352",
+    "abstract": "Mass loss of the Greenland Ice Sheet (GrIS) has decelerated over recent years; however, the spatiotemporal pattern of this slowdown is not fully documented. Here we investigate the GrIS mass variations from April 2002 to December 2023, based on satellite gravimetry data and model outputs. The results show that the GrIS mass loss rate decreased from −230.8 ± 0.3 Gt yr−1 during 2002–2019 to −146.4 ± 1.3 Gt yr−1 during 2020–2023, approximately reducing by 37%. The most pronounced decrease occurred in western GrIS, with localized mass loss aggravated in its south and north parts. Notably, ice-mass-change acceleration exhibited an obvious contrast between the east and west parts in 2002–2019, with its sign reversed in both the east and west parts in 2020–2023. We report that the slowdown was associated with enhanced precipitation across both western and eastern GrIS during 2020–2023. The annual precipitation increases over western GrIS exceeded three times that in eastern GrIS. The shift for a pronounced increase in precipitation over western GrIS occurred around October 2019. Atmospheric circulation variability over Greenland facilitated the convergence of warm and moist air over the western part, enhancing precipitation under westerly wind anomalies during 2020–2023.",
+    "authors": [
+      "Peisi Shang",
+      "Xiaoli Su",
+      "Lin Liu",
+      "C. K. Shum",
+      "Zhicai Luo"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 17.0,
+    "matched": [
+      "ice sheet",
+      "Greenland",
+      "mass loss"
+    ],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Reaction-transport modelling of biogenic methane cycling beneath the Greenland Ice Sheet",
@@ -721,67 +902,6 @@
     ],
     "published": "2026-12-14",
     "first_seen": "2026-12-16"
-  },
-  {
-    "title": "Unlocking the unparalleled paleoclimate record of Antarctic blue ice areas",
-    "journal": "PNAS",
-    "source": "rss:pnas",
-    "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2603650123?af=R",
-    "doi": "10.1073/pnas.2603650123?af=r",
-    "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. Ice uniquely provides direct samples of ancient atmosphere, enabling measurements of greenhouse gases contemporaneous to temperature reconstructions. Blue ice areas (covering 1% of the surface of Antarctica) hold a largely underexplored paleoclimate ...",
-    "authors": [
-      "Veronica TollenaarEtienne Legrainahttps://ror.org/006e5kg04Department of Water",
-      "Climate",
-      "Vrije Universiteit Brussel",
-      "Brussels 1050",
-      "Belgiumbhttps://ror.org/01r9htc13Laboratoire de Glaciologie",
-      "Department of Geosciences",
-      "Environment",
-      "Society",
-      "Université libre de Bruxelles",
-      "Brussels 1050",
-      "Belgium"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 15.0,
-    "matched": [
-      "Antarctic",
-      "Antarctica",
-      "paleoclimate"
-    ],
-    "published": null,
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Climate Change Impacts on Snowmelt Regimes in Northeastern Türkiye: Evidence from MODIS LST and CMIP6-Driven WaterGAP2-2e Simulations",
-    "journal": "Hydrology",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.3390/hydrology13120331",
-    "doi": "10.3390/hydrology13120331",
-    "abstract": "Snowmelt processes play a critical role in regulating seasonal water availability in mountainous regions where snowpack acts as a natural water reservoir. This study investigates changes in land surface temperature (LST) and snowmelt dynamics in Northeastern Türkiye by integrating MODIS LST observations (2000–2024) with snowmelt simulated by the WaterGAP2-2e global hydrological model (ISIMIP3b), driven by bias-adjusted forcing from two CMIP6 climate models (GFDL-ESM4 and IPSL-CM6A-LR). Snowmelt trends were analysed for the historical period (1850–2014) and future climate scenarios SSP1-2.6 and SSP5-8.5 (2015–2100). Temporal trends in LST and snowmelt were examined using the Mann–Kendall (MK) test and Sen’s slope estimator. MODIS LST trends were evaluated over 2000–2024. Results show that nighttime LST exhibits stronger increasing trends than daytime LST in several months, with Sen’s slope values for the statistically significant months ranging between 0.048 and 0.228 °C year−1. The WaterGAP2-2e simulation driven by GFDL-ESM4 shows relatively weak long-term trends, whereas the simulation driven by IPSL-CM6A-LR indicates stronger decreases in snowmelt. Because both simulations use the same hydrological model, this divergence reflects the atmospheric forcing, consistent with the higher climate sensitivity of IPSL-CM6A-LR; it is largest under SSP1-2.6, whereas under SSP5-8.5 both simulations show significant decreases in the main melt months (April–July) and in annual snowmelt totals, while mid-winter melt does not decrease significantly. These findings indicate that changes in land surface temperature and simulated snowmelt follow distinct seasonal patterns in Northeastern Türkiye. The significant nighttime warming occurs mainly in largely snow-free months (June and August) and in December, and is therefore not interpreted as evidence of altered snowmelt processes. Changes in snowmelt may also have implications for the seasonal availability of water in the headwaters of the Aras and Kura basins, although streamflow responses were beyond the scope of this analysis. Consequently, the combined use of satellite observations and climate model projections provides a valuable analytical framework for assessing future changes in snowmelt-dependent water resources and developing climate change adaptation strategies.",
-    "authors": [
-      "Mehmet Ali Çelik",
-      "Yasin Paşa",
-      "Dragan Dolinaj",
-      "Nikola M. Milentijević"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 15.0,
-    "matched": [
-      "snowpack",
-      "CMIP",
-      "climate sensitivity",
-      "climate change",
-      "SSP"
-    ],
-    "published": "2026-12-08",
-    "first_seen": "2026-12-09"
   },
   {
     "title": "Accelerating retreat and projected land-termination of tidewater glaciers on Svalbard",
@@ -859,6 +979,90 @@
     "first_seen": "2026-12-16"
   },
   {
+    "title": "Remote sensing-based estimation of Gangotri Glacier dynamics using fully distributed inversion approach: Evidence of accelerated mass loss and ice thinning",
+    "journal": "Remote Sensing Applications: Society and Environment",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1016/j.rsase.2026.102389",
+    "doi": "10.1016/j.rsase.2026.102389",
+    "abstract": "The Gangotri Glacier remains a subject of scientific debate due to limited field data on its dynamics, ice thickness and mass balance, leading to uncertainties in understanding its behaviour and changes. The ice thickness and mass balance of Gangotri Glacier during 2016-2023 were analyzed using a velocity- and shear stress-based framework. A laminar flow-based approach is applied to determine the ice thickness, while glacier surface velocity is estimated from Sentinel-2 multispectral imagery using single-pair and multi-pair feature-tracking methods. Glacier ice surface elevation changes based on Advanced Space-borne Thermal Emission and Reflection Radiometer (ASTER) based global glacier surface elevation change datasets and Ice, Cloud and land Elevation Satellite-2 (ICESat-2) datasets were subsequently used to estimate glacier surface mass balance. The results indicate a mean glacier ice thickness of 147.32 m, with pronounced spatial variability characterized by rapid flow and higher ice thickness in the lower accumulation and upper ablation zones, gradually decreasing towards the glacier terminus. The investigation of intra-annual (seasonal) glacier velocity using the single-pair feature-tracking approach applied to Sentinel-2 data revealed significant seasonal acceleration relative to winter velocities (acceleration of 75.8% during the pre-monsoon season and 102% during the monsoon season). The glacier exhibited a specific mass balance of –0.595m w.e. a -1 (meters of water equivalent per annum) (2015-2019), which is equivalent to –0.081 Gt a -1 (Gigatonnes per annum). An increased mass wastage of –0.085 m w.e. a -1 is observed between 2019-2023 at an elevation of 4500-5000 m using the ASTER and ICESat-2 based datasets, indicating sustained glacier mass loss. A complementary investigation with climatic parameters identified an increasing trend of Apparent Thermal Inertia (ATI) over the last two decades, showing significant debris accumulation in the ablation zone.",
+    "authors": [
+      "Anikul Islam",
+      "Divyesh M. Varade",
+      "Aliva Nanda",
+      "Somil Swarnkar",
+      "Rajiv Sinha"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 15.0,
+    "matched": [
+      "glacier",
+      "surface mass balance",
+      "mass loss",
+      "remote sensing"
+    ],
+    "published": "2026-12-14",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Subglacial dynamics recorded in an Alpine flute field revealed by recent glacier recession",
+    "journal": "Geomorphology",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1016/j.geomorph.2026.110692",
+    "doi": "10.1016/j.geomorph.2026.110692",
+    "abstract": "Recently exposed glacier forefields offer the opportunity to examine subglacial landforms and the processes that produce them. In the forefield of the Vernagtferner glacier in the Austrian Alps, retreat over the last four decades has exposed a well-preserved Alpine flute field that provides new evidence for links between basal thermal regime, topographic controls, and sediment transfer. Through forefield mapping in 2023 and 2024 based on UAV-data and sedimentological observations, we document marked contrasts between the eastern and western sectors of the forefield. The eastern sector preserves a dense assemblage of flutes, streamlined till, and larger streamlined ridges, whereas the western sector is more strongly overprinted by supraglacial debris input and glaciofluvial reworking. We infer that flute formation in the eastern sector occurred under basal sliding and a deforming bed, initially under warm-based ice, and that flute length was determined by the expansion of cavities into cold-based ice zones. A bedrock ridge and reverse slope promoted variable thermal conditions and potentially also provided mechanisms for the documented surge-like behaviour of the glacier. More broadly, this study shows how newly exposed Alpine forefields can preserve process-rich records of glacier-bed interactions and can be used to link contemporary retreat with reconstructions of past subglacial dynamics.",
+    "authors": [
+      "Paulina Mejías Osorio",
+      "Bethan J. Davies",
+      "Sara Karbacher",
+      "Harold Lovell",
+      "Thomas Matthew Vandyk",
+      "Stefan S. Winkler",
+      "Ricarda Wohlschlägl",
+      "Daniel Paul Le Heron"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 15.0,
+    "matched": [
+      "subglacial",
+      "glacier"
+    ],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "The Holocene Human–Earth Coalescent: cultural compression and the global perfect storm",
+    "journal": "Frontiers in Sustainable Resource Management",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.3389/fsrma.2026.1948619",
+    "doi": "10.3389/fsrma.2026.1948619",
+    "abstract": "The Holocene when compared to earlier interglacials is commonly interpreted as an interval of unusual mixed conditions that enabled agriculture, urbanization, and complex societies. We argue that this interpretation is incomplete. Drawing on research on the human ecological niche and long-term Earth-system reconstructions, we introduce three related author-proposed constructs and suggest that a Middle Holocene Earth-System Transition (ca. 7000–5200 BP) produced exceptional environmental reliability through enhanced Northern Hemisphere summer insolation, ocean equilibration, sea-level stabilization, and expanded monsoonal systems. These enabling, multivariable conditions favored demographic expansion, domestication, and purposive investments in agriculture, settlement, and institutions. The accumulated effects produced Cultural Compression: the progressive replacement of diverse adaptive pathways by increasingly efficient but less redundant social–ecological organization. We evaluate the resulting Human–Earth Coalescent (HEC) hypothesis with a harmonized 8000-year database and separately standardized principal component analyses of 8000–300 BP and 5000–300 BP. Moving-block bootstrap resampling confirms exceptional stability of PC1 in both windows. While we have accomplished some supportive probability results reported in the Supplemental materials, we are for the most part exploring hypotheses that account for these correlations, not claiming supported causal relations. PC1 gives qualified support to a distinct Late Holocene suggesting a growing human influence on the Earth environment, while the Mid–Late Holocene PC2 remains exploratory. Historical interpretation focuses on two unequal stress tests: First Dark Age (4500–3500 BP) reorganization within the pre-industrial system, and the contemporary fossil-fuel departure beyond the Late Holocene ecological envelope. The results support a durable long-term coalescent mode of Human–Earth interaction, while identifying uncertainty in its subsidiary biogeophysical pathways. During the twentieth century, excessive fossil-fuel use moved the Earth system away from this durable, mixed variable mode and toward a non-sustainable human dominance trajectory characterized here as the Global Perfect Storm.",
+    "authors": [
+      "Joel D. Gunn",
+      "John W. Day",
+      "Chi Xu"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 15.0,
+    "matched": [
+      "interglacial",
+      "insolation",
+      "Holocene",
+      "sea level",
+      "Earth system"
+    ],
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
+  },
+  {
     "title": "Towards accurate extreme event likelihoods from diffusion model climate emulators",
     "journal": "Geoscientific Model Development",
     "source": "rss:gmd",
@@ -912,31 +1116,36 @@
     "first_seen": "2026-12-16"
   },
   {
-    "title": "Biochar-driven SOC-mediated soil property changes may reduce temperature and precipitation extremes: Insights from earth system model experiments",
-    "journal": "Earth System Dynamics",
-    "source": "rss:esd",
-    "url": "https://doi.org/10.5194/esd-17-1929-2026",
-    "doi": "10.5194/esd-17-1929-2026",
-    "abstract": "Biochar can store carbon in soils and also change how soils hold water and heat. We used a global climate model to test whether these soil changes could affect future climate. Global average effects were small, but changes over land often exceeded the model's usual climate variability, especially for temperature and climate extremes. The results suggest that biochar may influence regional climate as well as store carbon, although the strength of the response varies by place.",
+    "title": "Undulating Ice Base Geometry Controls Basal Melting and Hydrographic Structure Near the Grounding Line",
+    "journal": "Geophysical Research Letters",
+    "source": "rss:grl",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124635?af=R",
+    "doi": "10.1029/2026gl124635",
+    "abstract": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
     "authors": [
-      "Lin Yu",
-      "Thomas Kleinen",
-      "Min Jung Kwon",
-      "Christian Knoblauch",
-      "Christian Beer"
+      "Ji Sung Na",
+      "Pierre Dutrieux",
+      "Peter E. D. Davis",
+      "Keith Makinson",
+      "Choon‐Ki Lee",
+      "Byeong‐Hoon Kim",
+      "Donald D. Blankenship",
+      "Scott Polfrey",
+      "Ji‐woong Chung",
+      "Jinsuk Kim",
+      "Won Sang Lee"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 13.0,
+    "score": 14.0,
     "matched": [
-      "Earth system model",
-      "Earth system",
-      "climate extreme"
+      "grounding line",
+      "basal melt"
     ],
-    "published": "2026-12-10",
-    "first_seen": "2026-12-10"
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Comparative analysis of mass balance estimates since 1959 at Mittivakkat Gletsjer (SE Greenland)",
@@ -972,76 +1181,46 @@
     "first_seen": "2026-12-16"
   },
   {
-    "title": "Apparent bistability masks resilience in the boreal forest",
-    "journal": "PNAS",
-    "source": "rss:pnas",
-    "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2621377123?af=R",
-    "doi": "10.1073/pnas.2621377123?af=r",
-    "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceBistable ecosystems can shift abruptly and persistently to a different state once a tipping point is crossed. Identifying such ecosystems is critical for conservation and climate policy, but relies on mathematical models whose assumptions are ...",
-    "authors": [
-      "Lucia S. LayritzCarl BoettigerIlya PavlyukevichChristian KuehnAnja Rammigahttps://ror.org/02kkvpp62School of Life Sciences",
-      "Technical University of Munich",
-      "Freising 85354",
-      "Germanybhttps://ror.org/01an7q238Eric",
-      "Wendy Schmidt Center for Data Science",
-      "Environment",
-      "Department of Environmental Science",
-      "Policy & Management",
-      "University of California Berkeley",
-      "Berkeley",
-      "CA CA-94720chttps://ror.org/05qpz1x62Department of Stochastics",
-      "Institute of Mathematics",
-      "Friedrich Schiller University Jena",
-      "Jena 07743",
-      "Germanydhttps://ror.org/02kkvpp62Department of Mathematics",
-      "School of Computation Information",
-      "Technology",
-      "Technical University of Munich",
-      "Garching 85748",
-      "Germanyehttps://ror.org/023dz9m50Complexity Science Hub Vienna",
-      "Vienna 1030",
-      "Austriafhttps://ror.org/02kkvpp62Munich Data Science Institute",
-      "Technical University of Munich",
-      "Garching 85748",
-      "Germany"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 12.0,
-    "matched": [
-      "tipping point",
-      "boreal forest"
-    ],
-    "published": null,
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Giant Ice Blankets: a Journey Into Arctic Ice Sheets",
-    "journal": "Frontiers for Young Minds",
+    "title": "Assessing the potential of thermoluminescence in planktonic foraminiferal calcite as a sea surface temperature proxy",
+    "journal": "Quaternary Research",
     "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.3389/frym.2026.1792620",
-    "doi": "10.3389/frym.2026.1792620",
-    "abstract": "Did you know that thousands of years ago most of the Arctic was covered by enormous ice sheets? Those giant layers of ice shaped the land we see today. Although many of these ice sheets have melted, they left behind important clues on the surface of the Earth and on the seafloor. By studying the atoms trapped in rocks and the bumps on the ocean floor, scientists can learn when and how these ice sheets moved and disappeared. In our research, we use cosmic particles that hit rocks and underwater sonar that maps the seafloor to track the retreat of a Canadian ice sheet after the last Ice Age. Our work helps us understand how ice sheets respond to rising temperatures, which is extremely important as our climate changes. Even though the ancient ice has melted, it still has a lot to teach us—the key to the future lies in the past!",
+    "url": "https://doi.org/10.1017/qua.2026.10131",
+    "doi": "10.1017/qua.2026.10131",
+    "abstract": "Thermoluminescence (TL) signals in calcite originate from charge traps associated with crystal lattice defects, whose type and amount can be influenced by environmental conditions prevailing during calcification, suggesting their potential application as paleoenvironmental proxies. Here, we investigate the potential of blue band calcite TL signals emitted by the planktonic foraminifera Globigerinoides ruber white, sensu stricto, as paleoenvironmental proxies. We analyzed samples from three marine sediment cores collected in the western South Atlantic spanning contrasting climatic periods and oceanographic settings: the penultimate glacial–interglacial transition (143–122 ka) from core CDH-89 (equatorial Atlantic) and recent conditions from cores MD23-3669MC (equatorial Atlantic) and GeoB6211-1 (subtropical Atlantic). Our results reveal two consistent TL emissions correlated with independent paleoenvironmental proxies: a high-temperature signal at ~400°C (TL 400) and a low-temperature signal at ~65°C (TL 65). Comparisons with geochemical data (i.e., Mg/Ca, Mn/Ca, Fe/Ca, stable carbon and oxygen isotopic composition, measured on G. ruber) show that TL 400 has a strong relationship with Mg/Ca-based sea surface temperature (SST), suggesting that this emission may reflect temperature-dependent crystal lattice defects formed during calcification and highlighting its potential as a proxy of SST. In contrast, TL 65 appears to record other environmental influences, potentially related to continental inputs of dissolved compounds, although its controlling factors remain less constrained.",
     "authors": [
-      "Alexis P. Belko",
-      "Myriam Thériault",
-      "Kerstin Brembach",
-      "Pierre‐Olivier Couette",
-      "Patrick Lajeunesse"
+      "Tatiana L. Campese",
+      "Marília de Carvalho Campos",
+      "Carlos Ortiz",
+      "Bruna Borba Dias",
+      "Cristiano Mazur Chiessi",
+      "Breno S. Marques",
+      "Laura Kraft",
+      "Viviane Q.P. Turman",
+      "Gelvam A. Hartmann",
+      "Svetlana Radionovskaya",
+      "Luke Cameron Skinner",
+      "Aline Govin",
+      "Vinícius Ribau Mendes",
+      "Thays Desirée Mineli",
+      "Paul A. Baker",
+      "André Bahr",
+      "Stefan Mulitza",
+      "André Oliveira Sawakuchi"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 12.0,
+    "score": 13.0,
     "matched": [
-      "ice sheet",
-      "Arctic"
+      "sea surface temperature",
+      "interglacial",
+      "proxy",
+      "sediment core",
+      "foraminifera"
     ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Early and Middle Holocene high stands at Lake Hongjiannao on the Chinese Loess Plateau",
@@ -1105,121 +1284,32 @@
     "first_seen": "2026-12-12"
   },
   {
-    "title": "Interannual variability of the winter sea ice edge in the Southern Ocean modulated by topography and oceanic currents",
-    "journal": "The Cryosphere",
-    "source": "rss:tc",
-    "url": "https://doi.org/10.5194/tc-20-7365-2026",
-    "doi": "10.5194/tc-20-7365-2026",
-    "abstract": "The variability of the winter Antarctic sea ice edge is much higher in regions close to the main topographic features of the Southern Ocean than over the smoother abyssal plain. The responsible oceanic processes vary regionally but it appears that the oceanic bathymetry influences mesoscale eddy activity and oceanic currents, modifying both oceanic heat transport and sea ice velocity and subsequently sea ice variability.",
+    "title": "Sources of the Arctic Atlantic Water Biases in the Community Earth System Model",
+    "journal": "JAMES",
+    "source": "rss:james",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026MS005780?af=R",
+    "doi": "10.1029/2026ms005780",
+    "abstract": "Journal of Advances in Modeling Earth Systems, Volume 18, Issue 12, December 2026.",
     "authors": [
-      "Hugues Goosse",
-      "Cécile Davrinche",
-      "Benjamin Richaud",
-      "Dániel Topál",
-      "Stephy Libera",
-      "Alberto C. Naveira Garabato",
-      "Alessandro Silvano",
-      "Martin Vancoppenolle",
-      "Pablo Ortega"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": true,
-    "score_boost": 0.0,
-    "score": 11.0,
-    "matched": [
-      "Antarctic",
-      "sea ice",
-      "Southern Ocean"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "The Pleistocene of western Poland: petrographic and stratigraphic evidence from glacial and fluvial horizons",
-    "journal": "Acta Geologica Polonica",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.24425/agp.2026.158213",
-    "doi": "10.24425/agp.2026.158213",
-    "abstract": "The article presents the results of petrographic studies of horizons of glacial tills in western Poland. Petrographic analysis of tills was separately carried out in three morphogenetically different areas ‒ in the south, in the Sudeten Mountains and their foreland, in the centre, in the Central Polish Lowlands (Silesian and Greater Poland Lowland) and in the north, in the Pomeranian Lakeland. Scandinavian erratics, Baltic Palaeozoic rocks and local clasts of various age have been distinguished. The petrographic content allowed the stratigraphic levels of tills to be distinguished. In the Sudetes, the Sudetic Foreland, and the Silesian Lowland, three till horizons have been found: Elsterian (Sanian 1 and 2) and Early Saalian (Odranian). Within the Silesian Rampart, 3–5 deformed tills were recognized (Elsterian and Saalian). Within the Last Glacial Maximum (LGM) area, in Central Greater Poland, 7–9 till horizons were distinguished. To the north, in the Pomeranian Lakeland, there were 10–11 till horizons (locally up to 13 horizons ). The major glaciations in western Poland are characterized by highly oscillatory ice sheet advances, with three or four ice advances during the Elsterian, up to five in the Saalian and probably three or four in the Late Weichselian.",
-    "authors": [
-      "Dariusz Krzyszkowski",
-      "Lucyna Wachecka‐Kotkowska",
-      "David R. Bridgland",
-      "Peter Allen"
+      "W. M. Kim",
+      "G. Danabasoglu",
+      "Y.‐O. Kwon",
+      "S. G. Yeager",
+      "C. Frankignoul",
+      "D. Oldenburg"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 11.0,
-    "matched": [
-      "ice sheet",
-      "last glacial maximum",
-      "LGM"
-    ],
-    "published": "2026-12-08",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Recent rapid increase in Barents–Kara Sea marine heatwaves amplified by the positive feedback between the high-latitude Ural blocking and sea-ice decline",
-    "journal": "Journal of Climate",
-    "source": "openalex:0894-8755",
-    "url": "https://doi.org/10.1175/jcli-d-26-0610.1",
-    "doi": "10.1175/jcli-d-26-0610.1",
-    "abstract": "Arctic marine heatwaves (MHWs) have posed significant threats to ecosystems and coastal communities. However, how Arctic sea-ice retreat and internal atmospheric variability contribute to the increasing trend in MHWs over the Barents-Kara Seas (BKS) after the 2000s remains unclear. Here, based on the contribution decomposition method, we show that during summer season the sub-seasonal high-latitude Ural blocking (UB) events, which act as a mode of internal atmospheric variability, contribute ∼18% of the increasing trend in the MHW frequency over the BKS during 2003–2023, whereas the summer mean sea-ice decline accounts for ∼61% of the MHW trend. The summer mean sea-ice decline in the BKS during 2003–2023 tends to promote more frequent, more persistent, larger and slower eastward-moving high-latitude UB events by weakening the meridional potential vorticity gradient due to enhanced mean warming in the BKS. These high-latitude UB events lead to more persistent, intense and widespread positive sea surface temperature anomalies by allowing more shortwave radiation to reach the sea surface, which exacerbates the increasing trend in BKS MHWs. Our results offer new insights into the important role of high-latitude UB events in amplifying the recent rapid increase in summer Arctic marine heatwaves.",
-    "authors": [
-      "Jiaqi Shi",
-      "Binhe Luo",
-      "Deliang Chen",
-      "Kunhui Ye",
-      "Wenqi Zhang",
-      "Wansuo Duan",
-      "Yina Diao",
-      "Zhina Jiang",
-      "Tingting Gong",
-      "Yimin Liu",
-      "Dehai Luo"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 11.0,
+    "score": 12.0,
     "matched": [
       "Arctic",
-      "sea surface temperature",
-      "heat wave"
+      "Earth system model",
+      "Earth system"
     ],
-    "published": "2026-12-08",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Kilometer-scale distributed temperature sensing reveals heterogeneous permafrost warming near Arctic infrastructure",
-    "journal": "The Cryosphere",
-    "source": "rss:tc",
-    "url": "https://doi.org/10.5194/tc-20-7431-2026",
-    "doi": "10.5194/tc-20-7431-2026",
-    "abstract": "We studied how frozen ground near Arctic buildings and roads is changing by measuring temperatures continuously along a two-kilometer cable buried in the ground. We found that ground near infrastructure stays warmer than nearby tundra, and that temperatures also vary greatly over short distances. Using these measurements, we built a model to fill missing data and project future warming. The results help improve prediction of ground instability in a warming Arctic.",
-    "authors": [
-      "Xiaohang Ji",
-      "Eileen R. Martin",
-      "Ming Xiao",
-      "Ahmad Tourei",
-      "Dmitry Nicolsky",
-      "Anne Jensen"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": true,
-    "score_boost": 0.0,
-    "score": 11.0,
-    "matched": [
-      "Arctic",
-      "permafrost"
-    ],
-    "published": "2026-12-10",
-    "first_seen": "2026-12-10"
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Easter Island (Rapa Nui) Corals Reveal Shifts in Pacific Decadal Variability and ENSO Since 1863 CE Through Bayesian Inferencing",
@@ -1321,107 +1411,6 @@
     "first_seen": "2026-12-12"
   },
   {
-    "title": "Long-term glacier energy partitioning and mass balance heterogeneity across the major Himalayan glaciers using Geoinformatics",
-    "journal": "ATMOSPHERE-OCEAN",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1080/07055900.2026.2751186",
-    "doi": "10.1080/07055900.2026.2751186",
-    "abstract": "The Himalayan glaciers are sensitive climate change indicators and freshwater reservoirs, but long-term mass balance estimation is still unclear because of the region's complicated topography and scant field observations. In this study, representative glaciers from various climatic regimes, viz. Batura (Karakoram), Bara Shigri and Chhota Shigri (Western Himalaya), and Gangotri (Central Himalaya) are examined for two decades (2000–2020) of spatiotemporal variability in glacier surface energy balance (SEB) components and associated mass balance. The ERA5 and NCEP/NCAR reanalysis datasets provided meteorological forcing factors, while surface temperature was estimated using MODIS land surface temperature products. To estimate melt and glacier mass balance, the surface energy fluxes used are net radiation (QN), latent heat flux (QL), and sensible heat flux (QS), which were calculated for the peak ablation period (mid-July to early September) and integrated. The mass balance results were compared to independent AAR-based estimates, and validation over Chhota Shigri demonstrates strong agreement with published SEB values. The findings show that elevation-dependent temperature fluctuation results in spatial variations in energy partitioning across glacier surfaces, whereas atmospheric warming largely influences glacier melt through increased net radiation and enhanced turbulent heat exchange. In comparison to higher accumulation areas, lower-elevation ablation zones showed higher melt energy and a more negative seasonal mass balance. This suggests that radiative forcing, in conjunction with elevation-controlled atmospheric warming, is the main mechanism controlling glacier melt during the peak ablation season. Strong regional heterogeneity and energy partitioning restrictions on glacier response are highlighted by the mean mass balance, which shows the greatest loss over Gangotri (−0.638 ± 0.47 m w.e.) and a relatively smaller loss over Batura (−0.274 ± 0.16 m w.e.).",
-    "authors": [
-      "Munizzah Salim",
-      "Rahul Dev Garg"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "glacier",
-      "surface energy balance",
-      "radiative forcing",
-      "reanalysis",
-      "climate change"
-    ],
-    "published": "2026-12-08",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Performance of Landsat 9 Operational Land Imager-2 (OLI-2) for mapping glacier velocity",
-    "journal": "International Journal of Digital Earth",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1080/17538947.2026.2768717",
-    "doi": "10.1080/17538947.2026.2768717",
-    "abstract": "Monitoring glacier surface velocity is critical for studies on glacier dynamics and ice sheet mass balance. Landsat 8 Operational Land Imager-1 (OLI-1) has been operating in tandem with Landsat 9 OLI-2, reducing the nominal revisit interval from 16 to 8 days. Maintaining this operational consistency is important for long-term monitoring. Using simultaneous underfly imagery, simulated displacement fields, controlled bit-depth experiments, and glacier velocity retrievals over the Kangerlussuaq (Greenland) and Mawson (Antarctica) glaciers, this study compares the OLI-1 and OLI-2 sensors. The simulated experiments showed highly consistent displacement retrievals between the root mean square errors of Landsat 8 and Landsat 9 (4.158 and 4.243 m). Landsat 9 accuracy slightly exceeded that of Landsat 8 over glacier, snow, shadowed, and bedrock surfaces, with bit-depth experiments showing that the accuracy largely stabilized at approximately 12–16 bits. Stable-terrain assessments observed a lower co-registration uncertainty in Landsat 9 in this study, while derived velocities closely agreed with ITS_LIVE. Overall, the results support the joint use of Landsat 8 and Landsat 9 for long-term glacier velocity monitoring.",
-    "authors": [
-      "Yirong Gao",
-      "Teng Li",
-      "Gang Li",
-      "Qi Liang",
-      "Lei Zheng",
-      "Whyjay Zheng",
-      "Xiangbin Cui",
-      "Xiao Cheng"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "ice sheet",
-      "glacier",
-      "Antarctica",
-      "Greenland"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
-  },
-  {
-    "title": "Radiocarbon evidence for the onset of mire development in the Sudetes (SW Poland and N Czechia)",
-    "journal": "Radiocarbon",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1017/rdc.2026.10241",
-    "doi": "10.1017/rdc.2026.10241",
-    "abstract": "The creation of large datasets of radiocarbon (14 C) dates from selected areas opens new possibilities for analysing these data and drawing general conclusions, e.g. regarding environmental and climatic changes. In this paper, we present such an analysis based on a large set of radiocarbon dates from mountain mires in the Sudetes, which constitute important natural archives, often containing continuous records of Holocene environmental and climatic changes. We compiled a dataset of 225 radiocarbon dates obtained from 60 mires. Our analysis focused on dates originating from the basal layers of the mires. These dates were calibrated and analyzed using a summed probability density function (PDF) to model the age distribution of mire initiation. The results reveal differences in timing of mire formation related to elevation above sea level. The onset of peat accumulation generally followed major climate changes during the Late Glacial and the Holocene, with several distinct periods characterized by interruption in mire formation. Independently of elevation, mire initiation was favored during 9.4 and 8.2 ka climatic events. In mires located below 1000 m a.s.l., enhanced initiation also coincided with the end of the Allerød, the onset of the Holocene, and the 11.8 ka event. In contrast, the 4.2 ka event is marked by a pronounced hiatus in the formation of new peatlands, independent of elevation. Additional periods unfavorable for the initiation of new mires occurred at 11–10.2, 7.8–7.2, and 4.8–3.8 cal kBP.",
-    "authors": [
-      "Adam Michczyński",
-      "Ryszard K. Borówka",
-      "Krzysztof Stefaniak",
-      "Anna Cedro",
-      "Bernard Cedro",
-      "Wojciech Drzewicki",
-      "Lydie Dudová",
-      "Petra Hájková",
-      "Anna Hrynowiecka",
-      "Martin Jiroušek",
-      "Marek Kasprzak",
-      "Małgorzata Malkiewicz",
-      "Danuta Joanna Michczyńska",
-      "Monika Niska",
-      "Daniel Okupny",
-      "Vítězslav Plášek",
-      "Urszula Ratajczak‐Skrzatek",
-      "Jarosław Sikorski",
-      "Sylwia Skoczylas–Śniaz",
-      "Artur Sobczyk",
-      "Renata Stachowicz‐Rybka",
-      "Bronisław Wojtuń"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "Holocene",
-      "radiocarbon",
-      "sea level"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
-  },
-  {
     "title": "Turbulent Transport Dissimilarity Modulates the Relationship Between CO2 Flux and Surface Energy Balance Closure",
     "journal": "JGR Atmospheres",
     "source": "rss:jgr-atmospheres",
@@ -1502,84 +1491,29 @@
     "first_seen": "2026-12-16"
   },
   {
-    "title": "Dynamics of subtropical buoyancy anomalies and heatwave-like circulation responses in the intermediate-complexity atmospheric model Aeolus 2.0",
-    "journal": "Geoscientific Model Development",
-    "source": "rss:gmd",
-    "url": "https://doi.org/10.5194/gmd-19-11651-2026",
-    "doi": "10.5194/gmd-19-11651-2026",
-    "abstract": "This study uses the Aeolus 2.0 intermediate-complexity model to investigate long-lasting subtropical and midlatitude heatwave-like circulations, including background winds, temperature contrasts, topography, and Earth’s rotation. By linking moist convection, wave dynamics, and large-scale circulation, it bridges theory and climate models, improving understanding of heatwave persistence and amplification in a warming climate.",
-    "authors": [
-      "Sullyandro O. Guimarães",
-      "Masoud Rostami",
-      "Stefan Petri"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": true,
-    "score_boost": 0.0,
-    "score": 9.0,
-    "matched": [
-      "heat wave"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Paleoceanographic and planktonic foraminifera paleoecological changes in the Caribbean Sea in the context of the Isthmus of Panama's uplift (5.9–1.8 Ma)",
-    "journal": "Palaeogeography Palaeoclimatology Palaeoecology",
+    "title": "Typhoon-driven variations of sedimentary organic matter in the Beibu Gulf during the middle Holocene",
+    "journal": "The Holocene",
     "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.palaeo.2026.114405",
-    "doi": "10.1016/j.palaeo.2026.114405",
-    "abstract": "The formation of the Isthmus of Panama was a tectonic event that strongly affected ocean circulation, particularly in the tropical Americas, and climate in the late Neogene. The closure of the connection between the Caribbean Sea and the Eastern Equatorial Pacific reorganized ocean circulation globally, from surface waters to the deep ocean. This work documents the variations in paleoceanographic and paleoecological conditions at ODP Site 999A, in Caribbean Sea, between 5.9 and 1.8 million years ago. We used an integrated approach combining planktonic foraminiferal ecology, ecological indices (foraminiferal density, species richness, Shannon index, equitability, and ecogroups), and geochemical (carbonate δ 13 C, δ 18 O and Mg/Ca) and sedimentological proxies (grain size, Ti/Ca, and calcite content). The results indicate that the Caribbean Basin was a meso- to eutrophic environment with oxygen-depleted, corrosive bottom waters, mainly dominated by Antarctic Intermediate Water and the Equatorial Undercurrent, up to 4.8 million years ago. After this interval, the fossil record shows a sudden reversal marked by the appearance of Globigerinoides ruber , the disappearance of several other species (including Globigerinoides obliquus, Dentoglobigerina altispira , and Neogloboquadrina pachyderma ), and increased faunal diversity. This transition records the development of the Western Atlantic Warm Pool and the intensification of North Atlantic Deep Water following the isolation of the Caribbean Sea.",
+    "url": "https://doi.org/10.1177/09596836261515041",
+    "doi": "10.1177/09596836261515041",
+    "abstract": "Typhoons are among the most destructive geological hazards, exerting profound impacts on marine biogeochemical cycles. Although modern typhoon impacts have been widely documented, centennial-scale responses of sedimentary organic matter (SOM) to typhoon variations remain poorly constrained. Here, we carried out multiproxy analyses on core S14-3 in the Beibu Gulf (northwestern South China Sea), a region frequently affected by typhoons. Our dataset includes radiocarbon dating, grain size, total organic carbon (TOC), total nitrogen (TN), and stable isotopes (δ 13 C and δ 15 N). The sediment core spans 5.4–7.4 cal. ka BP and is analyzed to reconstruct SOM variations in response to centennial-scale typhoon fluctuations. Our results reveal that δ 15 N decreases by ~0.7‰, sand/clay ratios increase by ~4, and TOC accumulation rates increase by ~0.02 g/cm 2 ka during 5.4–5.7 and 6.4–7.0 cal. ka BP. These two intervals are broadly consistent with independently documented active typhoon phases in regional sediment records. Organic source analysis constrained by δ 13 C and TOC/TN atomic data indicates that core S14-3 SOM was predominantly marine-derived throughout the studied interval. Furthermore, we speculate that intense typhoons strengthen vertical seawater mixing and nutrient upwelling, triggering phytoplankton blooms and the deposition of fresh δ 15 N-depleted marine organic matter. Such processes modify sediment geochemical signatures and substantially promote organic carbon burial on the shelf. By contrast, weakened typhoon activity reduces primary productivity and suppresses SOM burial efficiency. This study suggests that typhoon activity serves as an overlooked driver of continental shelf organic carbon burial over centennial scales, offering insights into typhoon role in the carbon cycle.",
     "authors": [
-      "Murilo Barros Saibro",
-      "Maria Virgínia Alves Martins",
-      "Emília Salgueiro",
-      "Orangel Antonio Aguilera Socorro",
-      "Rubens César Lopes Figueira",
-      "Emilly Bastos da Silva",
-      "Fabrizio Frontalini",
-      "Wellen Fernanda Louzada Castelo",
-      "Cristina Sequeira",
-      "Fernando Rocha"
+      "Hua Feng",
+      "Hongchao Zhao"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 9.0,
+    "score": 10.0,
     "matched": [
-      "Antarctic",
-      "ocean circulation",
-      "proxy",
-      "foraminifera"
+      "Holocene",
+      "sediment core",
+      "radiocarbon",
+      "carbon cycle"
     ],
-    "published": "2026-12-01",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Global Warming Caused by the Bond Effect",
-    "journal": "Current research in environmental science and ecology letters.",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.33140/cresel.03.01.03",
-    "doi": "10.33140/cresel.03.01.03",
-    "abstract": "I asserted that Earth was at a tipping point for climate change, thought to be caused by CO2 and Methane. In truth, it is a natural cycle of the Earth that has 300-year drought every 4200 years. (314 years every 4.118 years) It would have begun in 1918. It will run until 2232 AD -another 206 years. Humanity must plan for mass migration, drought, city abandonment, and starvation. Global Warming that we are experiencing now is not due to CO2; it is a natural cycle of the Earth dependent upon North Atlantic Ocean Temperatures. The archaeological record shows that there is a severe drought that lasts about 300 years that occurs every 4.2 kiloyears. It causes the climate to change every 4200 years; the last one began in 2200 BCE. It depends on the temperature of the North Atlantic Ocean, which has a 1500-year cycle. We are due a drought starting in 2000 AD. The drought that began around 2000 will last 314 years. People will starve; there will be mass migration and extreme flooding",
-    "authors": [
-      "Paul T E Cusack"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 9.0,
-    "matched": [
-      "tipping point",
-      "CO2",
-      "climate change",
-      "global warming"
-    ],
-    "published": "2026-11-30",
-    "first_seen": "2026-12-10"
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Capacitive hysteresis in (Bi<sub>0.5</sub>Na<sub>0.5</sub>)TiO<sub>3</sub>-based relaxor ferroelectric ceramics",
@@ -1717,53 +1651,6 @@
     "first_seen": "2026-12-16"
   },
   {
-    "title": "Planet Earth: Global Warming or Yet Another Warming Megacycle?",
-    "journal": "Izvestiya Atmospheric and Oceanic Physics",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1134/s0001433826700623",
-    "doi": "10.1134/s0001433826700623",
-    "abstract": "Global warming as a anthropogenic process has been widely discussed since the late 1900s. At the same time, assessments of the Earth’s atmospheric conditions, compared to the so-called preindustrial (?) era, provide a sufficient basis for a large community of researchers to conclude that the Earth’s air masses are overloaded with greenhouse gases resulting from intensive human activity. It is believed that this increases air temperature on a global scale and has extremely adverse consequences, including the mass melting of polar ice caps, the degradation of permafrost, the rise of sea levels, the flooding of large and densely populated areas, and the aridization of the climate, among others. As an alternative to these views, this article examines the processes that have shaped the Earth’s internal structure and ensured the existence and equilibrium of its outer spheres since the beginning of its formation as a planet in the Solar System. Based on an analysis of the results of numerous scientific studies, evidence is provided that suggests multiple periods of warming of the Earth’s outer parts due to a powerful source of deep heat and the corresponding consequences for the geosphere, hydrosphere, and atmosphere. Based on the available information about tectono-magmatic epochs, it has been suggested that the Earth is entering a new phase of warming.",
-    "authors": [
-      "G. S. Vartanyan"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 8.0,
-    "matched": [
-      "polar",
-      "permafrost",
-      "global warming"
-    ],
-    "published": "2026-12-01",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Hydrological responses of the glacierised Tarim River headwaters, northwest China, to the low-emission CMIP6 pathways SSP1–1.9 and SSP1–2.6",
-    "journal": "Journal of Hydrology Regional Studies",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1016/j.ejrh.2026.104305",
-    "doi": "10.1016/j.ejrh.2026.104305",
-    "abstract": null,
-    "authors": [
-      "Xiaolei Wang",
-      "Lin Sun",
-      "Yi Luo"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 8.0,
-    "matched": [
-      "CMIP",
-      "SSP"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
-  },
-  {
     "title": "Attributing and Detecting Changes in Tropical Cyclone Activity to Global Warming using a Hybrid Machine Learning General Circulation Model",
     "journal": "Journal of Climate",
     "source": "openalex:0894-8755",
@@ -1791,34 +1678,87 @@
     "first_seen": "2026-12-16"
   },
   {
-    "title": "Increased Variability in the Frequency of Landfalling Tropical Cyclones in Northeast Asia",
-    "journal": "Journal of Climate",
-    "source": "openalex:0894-8755",
-    "url": "https://doi.org/10.1175/jcli-d-26-0141.1",
-    "doi": "10.1175/jcli-d-26-0141.1",
-    "abstract": "Northeast Asia (NEA) faces escalating exposure to tropical cyclone (TC) hazards. During 1970–2024, the annual frequency of landfalling TCs in the western North Pacific (WNP) north of 30°N exhibited no linear trend, yet its interannual variability increased significantly, with extremes exceeding two standard deviations (2σ) in 2004 and 2018. Fuzzy c-means clustering and empirical orthogonal function analyses identify northwestward-moving TCs that captures both extremes and the increased composite difference. Reynolds decomposition links this increased variability primarily to northwestward-moving TC genesis frequency, which contributes substantially more than changes in landfall probability. Enhanced northwestward-moving TC activity is associated with mid- and lower-tropospheric cyclonic anomalies and a locally weakened WNP subtropical high, favoring TC genesis and northwestward movement. The increased northwestward-moving TC variability is linked to the more frequent occurrence since the 1990s of El Niño events with onset in Niño4 preceding that in Niño3, an onset evolution that favors northwestward-moving TCs. Meridional-mode sea surface temperature structures have been shown to contribute to the onset and subsequent evolution of central Pacific (CP) El Niño. Further partial correlation analyses show that the spring Pacific Meridional Mode (PMM) remains associated with northwestward-moving TC activity after accounting for an index of CP El Niño. These findings suggest that the positive phase of the spring PMM, coinciding with this onset evolution, may have contributed to the two extreme landfall years. Community Earth System Model version 2 Large Ensemble historical outputs support the relationships of both onset evolution and spring PMM variability with northwestward-moving TC variability.",
+    "title": "A Winter Recurving Cyclone Pathway in the Southern Ocean Linked to East Antarctic Blocking‐Like Ridge",
+    "journal": "Geophysical Research Letters",
+    "source": "rss:grl",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126835?af=R",
+    "doi": "10.1029/2026gl126835",
+    "abstract": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
     "authors": [
-      "Dehao Wang",
-      "Cong Zhou",
-      "Haikun Zhao",
-      "Liguang Wu",
-      "Jun Gao",
-      "Kai Zhao",
-      "Chao Wang"
+      "Wenjuan Gao",
+      "Runzhuo Fang",
+      "Juncheng Wang",
+      "Qizhen Sun",
+      "Haijin Dai",
+      "Xiaoqiao Wang",
+      "Lei Liu",
+      "Jinfeng Ding"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 7.0,
+    "score": 8.0,
     "matched": [
-      "sea surface temperature",
-      "Earth system model",
-      "Earth system",
-      "ensemble"
+      "Antarctic",
+      "Southern Ocean"
     ],
-    "published": "2026-12-08",
-    "first_seen": "2026-12-09"
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Distribution‐Based Representation of InSAR Permafrost Deformation Preserves Subgrid Variability and Reveals Landscape Patterns",
+    "journal": "Geophysical Research Letters",
+    "source": "rss:grl",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL120645?af=R",
+    "doi": "10.1029/2025gl120645",
+    "abstract": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "authors": [
+      "Zhijun Liu",
+      "Barbara Widhalm",
+      "Annett Bartsch",
+      "Thomas Kleinen",
+      "Victor Brovkin"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 8.0,
+    "matched": [
+      "permafrost"
+    ],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Snow-cover evolution on Livingston and Deception islands, Antarctica, and its implications for ground thermal regimes (2006–2023)",
+    "journal": "Antarctic Science",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1017/s0954102026100984",
+    "doi": "10.1017/s0954102026100984",
+    "abstract": "Snow cover is a major control on ground thermal regimes in Maritime Antarctica, yet its long-term evolution has rarely been analysed in a consistent manner across multiple monitoring sites. This study reconstructs and analyses the spatiotemporal evolution of snow cover at 12 stations of the PERMATHERMAL network on Livingston and Deception islands between 2006 and 2023 using vertical temperature profiles recorded at different heights above the ground. The stations are distributed along an altitudinal gradient from 10 to 274 m above sea level (a.s.l.) on Livingston Island, together with five stations located on the same gently sloping plain at ~85 m a.s.l. on Deception Island. Snow depth was inferred from the attenuation of thermal variability within these profiles, and annual metrics describing snow timing, persistence, amount and fragmentation were derived. The results reveal strong spatial heterogeneity in all dimensions of snow-cover behaviour. Median snow onset ranged from mid-April to late June, snow-season duration ranged from 150 to 257 days, snow days ranged from 157 to 272 days, mean snow depth ranged from 19.5 to 74.3 cm and Snow Index ranged from 3012.5 to 19 365.0 cm·day. Contrasts were especially marked on Deception Island, where stations separated by less than 150 m displayed different snow regimes. Fragmentation was generally limited relative to the main persistent snow season, but some station-years reached up to 124 extra snow days and 9 snow events. At the network scale, snow cover was highly variable through time: median snow-season duration ranged from 156 days in 2020 to 257 days in 2013, mean snow depth ranged from 19.0 cm in 2009 to 58.2 cm in 2018 and Snow Index ranged from 3427.5 to 12 740.6 cm·day, indicating a succession of contrasting snow seasons rather than a monotonic evolution. The marked differences in snow-cover timing, persistence and depth, even between nearby stations, highlight spatially variable snow-insulation conditions that must be considered when interpreting ground thermal regimes and active-layer dynamics in Maritime Antarctica.",
+    "authors": [
+      "Miguel Ángel de Pablo Hernández",
+      "Ariadna Sánchez",
+      "Diego García-Maroto",
+      "Luis Durán",
+      "Antonio J. Molina",
+      "Cristina Luna",
+      "Gabriel Alejandro Goyanes",
+      "Clara Bermejo"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 8.0,
+    "matched": [
+      "Antarctica",
+      "sea level"
+    ],
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Continent‐Scale Receiver‐Function Imaging of Mantle Transition Zone Topography Beneath Antarctica",
@@ -1877,174 +1817,93 @@
     "first_seen": "2026-12-16"
   },
   {
-    "title": "Effects of Inner‐Core Overshooting Tops on Tropical Cyclone Microphysics, Latent Heating, and Intensity Change: Evidence From a Decade of GPM Observations",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124978?af=R",
-    "doi": "10.1029/2026gl124978",
-    "abstract": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
-    "authors": [
-      "Liangxiao Sun",
-      "Xiaoyong Zhuge",
-      "Xin Hang",
-      "Meng Xu",
-      "Gang Chen",
-      "Shaofeng Hua",
-      "Yachun Li",
-      "Xiaoping Xie",
-      "Shihua Zhu"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "overshoot"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "New Noble Gas‐Derived Parameterizations of Arctic Air‐Sea‐Ice Gas Exchange Processes",
-    "journal": "JGR Oceans",
-    "source": "rss:jgr-oceans",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC023940?af=R",
-    "doi": "10.1029/2025jc023940",
-    "abstract": "Journal of Geophysical Research: Oceans, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Chiara‐Marlen Hubner",
-      "Stanley Scott",
-      "Yannis Arck",
-      "Lea Michel",
-      "Edith Engelhardt",
-      "Werner Aeschbach"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "Arctic",
-      "parameterization"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "UKCM2-LL: a new low-resolution GC5 configuration with constrained climate sensitivity – methodology and development",
-    "journal": "Geoscientific Model Development",
-    "source": "rss:gmd",
-    "url": "https://doi.org/10.5194/gmd-19-11697-2026",
-    "doi": "10.5194/gmd-19-11697-2026",
-    "abstract": "The Met Office's latest weather and climate model warms very strongly in response to increases in carbon dioxide. We created a modified version of the model with a more moderate warming response by adjusting key model parameters, using both automated methods and expert judgement. The new model matches historical temperatures more closely and is better suited for studies of long‑term climate, but has reduced overall accuracy when simulating the baseline climate.",
-    "authors": [
-      "John W. Rostron",
-      "Alejandro Bodas-Salcedo",
-      "David M. H. Sexton",
-      "Colin G. Jones",
-      "Edward W. Blockley",
-      "Till Kuhlbrodt",
-      "Jane P. Mulcahy",
-      "Tamzin E. Palmer",
-      "Saloua Peatier",
-      "Mark A. Ringer",
-      "Steven T. Rumbold",
-      "Benjamin M. Sanderson",
-      "Yongming Tang",
-      "Martin R. Willett"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": true,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "climate sensitivity"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "High-latitude glacier response to climate change: Reconstruction since the 1950s and future projections for Scandinavia",
-    "journal": "npj Climate and Atmospheric Science",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1038/s41612-026-01606-2",
-    "doi": "10.1038/s41612-026-01606-2",
-    "abstract": "Changes in high-latitude glaciers are an important indicator of global climate change and play a crucial role in local water supply. Linking glacier change with climate change over high-latitude areas such as Scandinavia requires continuous records of mass balance that can be cross-compared. However, observed glacier mass balance records from Scandinavia vary in their continuity since the 1950s. This study combines these discontinuous mass balance records with gridded climate-driven modelling to generate a synthetic continuous glacier mass balance series from the 1950s. The results show that ablation-season temperature in glacier regions of the Scandinavian Peninsula has shown a marked increase since the 1970s, increasing by >+2.1 °C by 2024 compared to the 1991–2020 baseline. Accumulation-season total precipitation has shown a slight decreasing trend since the 1990s, though the precipitation levels from 1991 to 2020 have remained relatively stable compared to 1971–2000. Coastal glaciers are significantly influenced by both ablation-season temperature and accumulation-season precipitation while inland glaciers are mainly related to ablation-season temperature. Furthermore, the North Atlantic Oscillation (NAO) significantly modulates coastal temperature and precipitation variability, especially around the southwestern glaciers. The northern Scandinavian glaciers experienced a faster rate of mass balance decline than southern glaciers in 2023–2024, reaching −3.28 m ± 0.63 w.e. yr −1. Additionally, northern glaciers have been more considerably affected by climate change compared to southern glaciers over the last decade (2015–2024). In the future, all the Scandinavian glaciers are expected to face greater survival challenges.",
-    "authors": [
-      "Bingdian Wang",
-      "Philip David Hughes"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "glacier",
-      "climate change"
-    ],
-    "published": "2026-12-08",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "HiRO‐ACE: Fast and Skillful AI Emulation and Downscaling Trained on a 3 km Global Storm‐Resolving Model",
-    "journal": "JAMES",
-    "source": "rss:james",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026MS005870?af=R",
-    "doi": "10.1029/2026ms005870",
-    "abstract": "Journal of Advances in Modeling Earth Systems, Volume 18, Issue 12, December 2026.",
-    "authors": [
-      "W. Andre Perkins",
-      "Anna Kwa",
-      "Jeremy McGibbon",
-      "Troy Arcomano",
-      "Spencer K. Clark",
-      "Oliver Watt‐Meyer",
-      "Christopher S. Bretherton",
-      "Lucas M. Harris"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "downscaling"
-    ],
-    "published": "2026-12-10",
-    "first_seen": "2026-12-10"
-  },
-  {
-    "title": "Progress and challenges in CORDEX-Central Asia domain",
+    "title": "Detection of glacier change and attribution to anthropogenic forcing: A review",
     "journal": "PLOS Climate",
     "source": "rss:plos-climate",
-    "url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0001105",
-    "doi": "10.1371/journal.pclm.0001105",
-    "abstract": "by Shaukat Ali, Michelle Simões Reboita, Xue Wang, Stefan Rahimi, Muhammad Arif Goheer, Ravshanov Ravshanov, Subkhon Abbaso, Ai Likun The Coordinated Regional Climate Downscaling Experiment (CORDEX) Central Asia (CAS) domain presents unique yet crucial challenges for regional climate modelling due to its complex topography, diverse climatic zones, limited observational data, a shortage of local modelling expertise and political, cultural, and language barriers. This paper reviews the efforts of CORDEX activities in the region, focusing on researcher networking, capacity building, research funding, collaborative research and regional climate model simulations. Based on a literature review and analysis of recent workshops, we present the progress and challenges in the CORDEX-CAS domain. The findings show progress in regional collaboration and modelling capacity, but gaps in expertise, data, funding and political and language barriers remain. Continued capacity building and institutional support are essential to strengthen climate modelling in CAS.",
+    "url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0001116",
+    "doi": "10.1371/journal.pclm.0001116",
+    "abstract": "by Lauren J. Vargo, Regine Hock, Ben Marzeion, Andrew D. King, Andrew N. Mackintosh, Brian M. Anderson, Ruzica Dadic Glaciers are highly sensitive indicators of climate change, yet distinguishing changes driven by anthropogenic forcing from natural variability remains a key challenge. We synthesize studies that assess whether observed mass loss or retreat exceeds what can be expected from internal variability (detection) and the extent to which these changes can be attributed to a specific radiative forcing of the climate system (attribution). These studies employ a diverse set of approaches, ranging from process-based glacier modeling to statistical analyses, and across spatial scales from individual glaciers to global assessments and timescales from single events to centennial trends. Across studies, there is strong agreement that glacier change in recent decades (since at least 1980) is inconsistent with natural variability alone and that anthropogenic forcing is a dominant driver of recent mass loss and retreat at regional to global scales. However, attribution magnitudes vary widely, reflecting differences in study design, glacier change indicators, incorporation of uncertainties, and spatial and time scales considered. We identify key methodological challenges and outline priorities for advancing glacier attribution, including reducing uncertainties, improving reconstructions of past glacier extents, and facilitating future comparisons via consistency in how attribution results are reported. Strengthening these approaches will improve understanding of glacier change due to anthropogenic forcing, while also providing tools for climate change communication, assessments, and policy.",
     "authors": [
-      "Shaukat Ali",
-      "Michelle Simões Reboita",
-      "Xue Wang",
-      "Stefan Rahimi",
-      "Muhammad Arif Goheer",
-      "Ravshanov Ravshanov",
-      "Subkhon Abbaso",
-      "Ai Likun"
+      "Lauren J. Vargo",
+      "Regine Hock",
+      "Ben Marzeion",
+      "Andrew D. King",
+      "Andrew N. Mackintosh",
+      "Brian M. Anderson",
+      "Ruzica Dadic"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 6.0,
+    "score": 7.0,
     "matched": [
-      "regional climate model",
-      "downscaling"
+      "glacier",
+      "mass loss",
+      "radiative forcing",
+      "climate change"
     ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Late Holocene ecological change in northwest Australia and connections to ENSO variability",
+    "journal": "The Holocene",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1177/09596836261507208",
+    "doi": "10.1177/09596836261507208",
+    "abstract": "The vast Kimberley region of northwest Australia has limited palaeoenvironmental records due to its remote location and scarcity of well-preserved sediment archives. However, understanding the palaeoenvironment of this region is crucial for understanding the causes of hydroclimate variability, including those associated with the Indonesian–Australian Summer Monsoon (IASM), for the numerical modelling of past climate, and to provide environmental context for the region’s rich archaeological history. Monsoon rainforest patches found in the Kimberley provide excellent conditions for the preservation of palaeoenvironmental records due to their ability to retain moisture during regionally dry periods. Here we present multi-proxy results from the analyses of two sediment cores collected from monsoon rainforest patches representing the most northerly terrestrial palaeoenvironmental records for the Kimberley. Our records span the past ~2600 years, providing reconstructions of changes in vegetation dynamics and fire regimes. Results show that conditions were similar to present between 2600 and 2300 years BP, were much drier than present between 1500 and 1000 years BP and show a return to near-modern conditions ~1000 years BP. Changes in the regional moisture balance over the period contained in the records likely reflect monsoon activity, linked to changes in ENSO events.",
+    "authors": [
+      "Emma Henry",
+      "Rachel Rudd",
+      "Teresa Dixon",
+      "Patricia Gadd",
+      "Geraldine Jacobsen",
+      "Sabika Maizma",
+      "Hamish A. McGowan"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 7.0,
+    "matched": [
+      "Holocene",
+      "proxy",
+      "sediment core"
+    ],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Climate shifts on the Chinese Loess Plateau modulate Yellow River sediment load",
+    "journal": "Science Advances",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1126/sciadv.aei3367",
+    "doi": "10.1126/sciadv.aei3367",
+    "abstract": "The Chinese Loess Plateau is one of the world's great sediment factories and the main sediment source to the Yellow River. Its exceptionally rapid erosion rates are usually attributed to deforestation since ∼2.5 thousand years B.P. Here, we argue that natural erosion processes are more important than commonly thought. We document sediment-filled paleo valleys along the plateau's arid margin and estimate that fluvial re-excavation of stored sediments, paced by orbitally driven precipitation changes, has yielded a modeled sediment flux of 1.22 ± 0.09 gigatons per year averaged since the Last Glacial Maximum (∼21 to 19 thousand years B.P.). This natural erosion rate accounts for ∼91% of the historical sediment fluxes before human mitigation and matches their spatial pattern, suggesting that anthropogenic impacts like deforestation may be secondary in setting the high sediment load of the Yellow River. Our findings demonstrate that drylands can act as climate-regulated \"sediment batteries\" that are \"charged\" with sediment during drier glacial episodes and \"discharged\" during interglacials.",
+    "authors": [
+      "Yuezhi Zhong",
+      "Jens Martin Turowski",
+      "Taylor F. Schildgen",
+      "Aaron Bufe",
+      "Jianguo Xiong",
+      "Yan Zhan",
+      "Lingqiang Zhao",
+      "Huiping Zhang",
+      "Niels Hovius"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 7.0,
+    "matched": [
+      "last glacial maximum",
+      "interglacial"
+    ],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Marine Heatwaves in Macrotidal Coastal Seas: Insights From the East Yellow Sea",
@@ -2291,26 +2150,85 @@
     "first_seen": "2026-12-16"
   },
   {
-    "title": "Global warming will weaken ocean currents — could this make Europe colder?",
+    "title": "A shortcut in Atlantic overturning",
     "journal": "Nature",
     "source": "rss:nature",
-    "url": "https://www.nature.com/articles/d41586-026-03617-8",
-    "doi": "10.1038/d41586-026-03617-8",
-    "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.",
+    "url": "https://www.nature.com/articles/s41586-026-11426-2",
+    "doi": "10.1038/s41586-026-11426-2",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11426-2 Long-term tracer observations from the Brazil Basin Tracer Release Experiment show deep Antarctic waters rising more than 2,000 m through a mid-Atlantic fracture zone, revealing a shortcut in the Atlantic overturning circulation.",
     "authors": [
-      "Oliver Mehling"
+      "Marie-José Messias",
+      "Herlé Mercier"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 5.0,
+    "score": 6.0,
     "matched": [
-      "ocean circulation",
-      "global warming"
+      "Antarctic",
+      "overturning circulation"
     ],
     "published": null,
-    "first_seen": "2026-12-09"
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "TOAD v1.0: A Python framework for detecting abrupt shifts and coherent spatial domains in Earth-system data",
+    "journal": "Geoscientific Model Development",
+    "source": "rss:gmd",
+    "url": "https://doi.org/10.5194/gmd-19-12029-2026",
+    "doi": "10.5194/gmd-19-12029-2026",
+    "abstract": "Parts of the Earth system can undergo abrupt, potentially irreversible changes with major impacts on ecosystems and societies, yet consistent tools to detect these transitions are lacking. We present an open-source software package that systematically detects where and when such changes occur in Earth-system simulations and identifies changes that appear consistently across a set of simulations, including how well their timing agrees. This contributes to assessing Earth-system tipping risks.",
+    "authors": [
+      "Jakob Harteg",
+      "Lukas Röhrich",
+      "Kobe De Maeyer",
+      "Julius Garbe",
+      "Boris Sakschewski",
+      "Ann Kristin Klose",
+      "Jonathan F. Donges",
+      "Ricarda Winkelmann",
+      "Sina Loriani"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": true,
+    "score_boost": 1.0,
+    "score": 6.0,
+    "matched": [
+      "irreversible",
+      "Earth system"
+    ],
+    "published": "2026-12-17",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Thirteen winters (2012–2025) of depth-aware Arctic sea-ice emissivity and emission temperature from AMSR2",
+    "journal": "Earth System Science Data",
+    "source": "rss:essd",
+    "url": "https://doi.org/10.5194/essd-18-9715-2026",
+    "doi": "10.5194/essd-18-9715-2026",
+    "abstract": "Satellite microwave instruments measure radiation emitted by sea ice, but in winter part of it comes from beneath the snowy surface, an effect most products neglect. Using neural networks trained on physics-based simulations, we estimate how efficiently the emitting snow and ice layers radiate (emissivity) and how warm they are. Signals recomputed from this 13-winter Arctic record (2012–2025) closely match the measurements and support remote sensing and climate studies.",
+    "authors": [
+      "Eui-Jong Kang",
+      "Byung-Ju Sohn",
+      "Hwan-Jin Song",
+      "Wonho Kim",
+      "Chao Liu"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 6.0,
+    "matched": [
+      "Arctic",
+      "sea ice",
+      "neural network",
+      "remote sensing"
+    ],
+    "published": "2026-12-18",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Expanding and fluctuating northern margin of the Western Pacific Warm Pool since the mid-19th century",
@@ -2550,318 +2468,30 @@
     "first_seen": "2026-12-16"
   },
   {
-    "title": "Data-driven, non-Markovian modeling of weather in the presence of nonstationary, non-Gaussian, and heteroskedastic climate dynamics",
-    "journal": "PNAS",
-    "source": "rss:pnas",
-    "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2608142123?af=R",
-    "doi": "10.1073/pnas.2608142123?af=r",
-    "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceWhile formal mathematical frameworks for dimensionality reduction in complex many-body systems can enable numerical modeling of physical observables, these approaches become unaffordable, even intractable, when external forces drive the ...",
+    "title": "Ouranos Reconstruction – RDPS–CaPA v1.0: A high-resolution meteorological reconstruction to extend the Canadian Surface Reanalysis (CaSR)",
+    "journal": "Earth System Science Data",
+    "source": "rss:essd",
+    "url": "https://doi.org/10.5194/essd-2026-899",
+    "doi": "10.5194/essd-2026-899",
+    "abstract": "Preprint under review for ESSD (discussion: open, 0 comments) Researchers and planners use detailed weather records for tasks from managing water to planning for future climate, but a widely used one for North America ends in 2024. We extended it to within a week of the present by combining weather forecasts and precipitation estimates, then corrected the result to closely match the earlier record. This lets users track recent events such as heatwaves, heavy rain and droughts against more than fifty years of data, and link past, present and future climate.",
     "authors": [
-      "Thomas SayerAndrés Montoya-Castilloahttps://ror.org/01v29qb04Department of Chemistry",
-      "Durham University",
-      "Durham DH1 3LE",
-      "United Kingdombhttps://ror.org/02ttsq026Department of Chemistry",
-      "University of Colorado Boulder",
-      "Boulder",
-      "CO 80309"
+      "Asli Bese",
+      "Travis Logan",
+      "Nicolas Gasset",
+      "Milena Dimitrijevic",
+      "Dikraa Khedhaouiria"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 4.0,
+    "score": 5.0,
     "matched": [
-      "climate dynamics"
+      "reanalysis",
+      "heat wave"
     ],
-    "published": null,
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Correction for Neves et al., Cranial modularity drives phenotypic diversification and adaptive radiation of Antarctic icefishes",
-    "journal": "PNAS",
-    "source": "rss:pnas",
-    "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2640142123?af=R",
-    "doi": "10.1073/pnas.2640142123?af=r",
-    "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026.",
-    "authors": [],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "Antarctic"
-    ],
-    "published": null,
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Reply to Tasistro-Hart et al.: Snowball limit cycles are common in carbon cycle models and a viable explanation for the Sturtian",
-    "journal": "PNAS",
-    "source": "rss:pnas",
-    "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2636029123?af=R",
-    "doi": "10.1073/pnas.2636029123?af=r",
-    "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026.",
-    "authors": [
-      "Charlotte MinskyRobin WordsworthDavid T. JohnstonAndrew H. Knollahttps://ror.org/03vek6s52Department of Earth",
-      "Planetary Sciences",
-      "Harvard University",
-      "Cambridge",
-      "MA 02138bhttps://ror.org/03vek6s52School of Engineering",
-      "Applied Sciences",
-      "Harvard University",
-      "Cambridge",
-      "MA 02138chttps://ror.org/03vek6s52Department of Organismic",
-      "Evolutionary Biology",
-      "Harvard University",
-      "Cambridge",
-      "MA 02138"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "carbon cycle"
-    ],
-    "published": null,
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Wind‐Driven Antarctic Circumpolar Current‐Subpolar Gyre Interactions and Their Impact on Poleward Heat Transport Pathways",
-    "journal": "JGR Oceans",
-    "source": "rss:jgr-oceans",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024801?af=R",
-    "doi": "10.1029/2026jc024801",
-    "abstract": "Journal of Geophysical Research: Oceans, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "N. B. Coffey",
-      "E. A. Wilson",
-      "C. J. Prend"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "Antarctic"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Precipitation From Atmospheric Rivers Over the Southern Ocean as Observed at Macquarie Island",
-    "journal": "JGR Atmospheres",
-    "source": "rss:jgr-atmospheres",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD047969?af=R",
-    "doi": "10.1029/2026jd047969",
-    "abstract": "Journal of Geophysical Research: Atmospheres, Volume 131, Issue 23, 16 December 2026.",
-    "authors": [
-      "Abhishek Kumar",
-      "Andrew T. Prata",
-      "Peter T. May",
-      "Steven T. Siems"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "Southern Ocean"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Atmospheric Drivers of a Rare Liquid Precipitation Event over Bharati East Antarctica",
-    "journal": "Polar Science",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1016/j.polar.2026.101457",
-    "doi": "10.1016/j.polar.2026.101457",
-    "abstract": null,
-    "authors": [
-      "Vivek Kumar",
-      "Rahul Kumar",
-      "Anikender Kumar",
-      "Anand Kumar Singh",
-      "Vijay Kumar Soni"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "Antarctica"
-    ],
-    "published": "2026-12-01",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Late Holocene Monsoon Oscillation: Insights from End-Member Modelling of sediments and Benthic Foraminiferal Assemblages from the Bay of Bengal, Indian Ocean",
-    "journal": "Deep Sea Research Part II Topical Studies in Oceanography",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.dsr2.2026.105734",
-    "doi": "10.1016/j.dsr2.2026.105734",
-    "abstract": null,
-    "authors": [
-      "Satabdi Mohanty",
-      "Ajoy Kumar Bhaumik",
-      "Nishant Vats",
-      "Moumita Das"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "Holocene"
-    ],
-    "published": "2026-12-01",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Evolution of the Atlantic ITCZ and its interaction with tropical SST beyond 2100",
-    "journal": "Journal of Climate",
-    "source": "openalex:0894-8755",
-    "url": "https://doi.org/10.1175/jcli-d-26-0314.1",
-    "doi": "10.1175/jcli-d-26-0314.1",
-    "abstract": "The intensity and position of the Atlantic Intertropical Convergence Zone (ITCZ) play a crucial role in regulating regional climate and ecosystems. Although previous studies have examined Atlantic ITCZ migration during the 21 st century, its long-term response to sustained global warming beyond 2100 remains poorly understood. Using simulations from 15 CMIP5/6 models, this study investigates the evolution of the Atlantic ITCZ and its interaction with tropical sea surface temperature (SST) from the 21 st to 23 rd centuries. The results show a persistent southward shift of the ITCZ over the three centuries, accompanied by a marked intensification during the 21 st and 22 nd centuries and stabilization in the 23 rd century. The maximum southward shift is seasonally-dependent, which peaks in boreal winter during the 21 st century, but transitions to boreal summer during the 22 nd and 23 rd centuries. These changes are associated with two distinct SST warming patterns: enhanced equatorial warming (EEW) during the 21 st –22 nd centuries, and an inter-hemispheric SST gradient during the 23 rd century. Sensitivity experiments using an atmospheric model with prescribed SST warming patterns confirm that both SST patterns induce a southward ITCZ shift. In turn, the southward displacement of the ITCZ reduces the amplitude of the equatorial Atlantic SST seasonal cycle, mainly through enhanced warming during June-November by weakening cross-equatorial southerlies. These findings highlight the close interaction between ITCZ and tropical SST, and underscore their role in shaping multi-centennial evolution in the Atlantic seasonal cycle under continued global warming.",
-    "authors": [
-      "Jiarui Wu",
-      "Lu Dong",
-      "Fengfei Song",
-      "耿玉繁",
-      "Ziwen Han",
-      "Zheng Wang",
-      "Di Sun",
-      "Qun Wang",
-      "Lixin Wu"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "sea surface temperature",
-      "CMIP",
-      "global warming"
-    ],
-    "published": "2026-12-08",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
-    "journal": "Science",
-    "source": "rss:science",
-    "url": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R",
-    "doi": "10.1126/science.aei0873?af=r",
-    "abstract": "Science, Volume 394, Issue 6829, December 2026.",
-    "authors": [
-      "Lena Appel",
-      "Anuj Kumar",
-      "Davide Tamborrini",
-      "Tomas C. Pascoa",
-      "Kanwal Kayastha",
-      "Ulrich Ermler",
-      "Tim Kettler",
-      "Stefan Bohn",
-      "Tristan Reif-Trauttmansdorff",
-      "Benjamin D. Engel",
-      "Jan M. Schuller",
-      "Matthias Boll"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "bifurcation"
-    ],
-    "published": null,
-    "first_seen": "2026-12-10"
-  },
-  {
-    "title": "Refined Parameterization of Source Currents in the Direct‐Current Global Electric Circuit",
-    "journal": "JGR Atmospheres",
-    "source": "rss:jgr-atmospheres",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD048310?af=R",
-    "doi": "10.1029/2026jd048310",
-    "abstract": "Journal of Geophysical Research: Atmospheres, Volume 131, Issue 23, 16 December 2026.",
-    "authors": [
-      "Fedor G. Sarafanov",
-      "Nikolay N. Slyunyaev",
-      "Nikolay V. Ilin",
-      "Evgeny A. Mareev"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "parameterization"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
-  },
-  {
-    "title": "Polar region geoengineering concepts should be assessed through objective criteria",
-    "journal": "PLOS Climate",
-    "source": "rss:plos-climate",
-    "url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0001117",
-    "doi": "10.1371/journal.pclm.0001117",
-    "abstract": "by Martin Siegert, Marie Cavitte, Ali Mashayek Some have argued that artificial interventions to natural climate systems, often termed ‘geoengineering’, are necessary to reduce global warming from fossil fuel burning because decarbonising is not progressing fast enough. Several geoengineering concepts have been proposed for the polar regions but contemplating successful implementation in such pristine and fragile places requires a careful objective assessment to ensure environmental protection, avoid false promises and retain focus on reducing fossil fuel emissions. Such assessment reinforces the need to decarbonise.",
-    "authors": [
-      "Martin Siegert",
-      "Marie Cavitte",
-      "Ali Mashayek"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "polar",
-      "global warming"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
-  },
-  {
-    "title": "Hydrologic implications of light-absorbing particle deposition on snow in High Mountain Asia rivers",
-    "journal": "Hydrology and earth system sciences",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.5194/hess-30-7719-2026",
-    "doi": "10.5194/hess-30-7719-2026",
-    "abstract": "The deposition of light-absorbing particles (LAPs) on snowpack is known to accelerate snowmelt. However, the resulting hydrological impacts, particularly on streamflow, remain underexplored. This study uses paired offline land-surface and river-routing simulations to assess the sensitivity of hydrology in High Mountain Asia (HMA) to the direct snowpack effect of LAPs under prescribed meteorological forcing. We use the Community Land Model with a detailed LAP-snowpack radiation module and the mizuRoute river model, driven by a 12 km aerosol-meteorology reanalysis dataset – the Model for Atmospheric Transport and Chemistry (MATCHA) – generated by the Weather Research and Forecasting model coupled with Chemistry that assimilates satellite aerosol optical depth every 3 h. The simulations differ only in LAP deposition in snowpack: CLM-LAP uses LAP-deposition fluxes from MATCHA, whereas CLM-clean is an idealized no-deposition clean-snow reference. The results show that LAPs can advance seasonal snow-cover disappearance by more than a month compared to the clean snow scenario. This shift alters both runoff and evapotranspiration (ET). Earlier meltwater from LAP-deposited snow initially increase runoff and ET, but runoff declines rapidly after LAP-deposited snowpack is depleted. ET declines gradually but can remain elevated even after LAP-deposited snow disappears. Consequently, the annual runoff is reduced by up to 40 mm yr −1 under the LAP-deposited snow condition while annual ET increases over most seasonal snow-cover areas. Accordingly, annual mean streamflow decreases in river reaches receiving reduced runoff and this reduction propagates downstream. However, the dominant streamflow response is seasonal redistribution rather than a large annual volume change. The shift in the annual hydrograph centroid is related to the upstream snowmelt contribution to rainfall plus snowmelt. The semi-arid basins in the western HMA (e.g., Amu Darya and Indus) show greater sensitivity to LAP deposition than the monsoon-dominated eastern HMA (e.g., Brahmaputra and Ganges), reflecting differences in the snowmelt fraction of land-surface water input. In western HMA regions, where perennial snow cover is more extensive, LAP-enhanced snowmelt persists into summer and fall, leading to greater streamflow during these seasons compared to the clean snow scenario. Because the meteorological forcing is identical in both simulations, these results should be interpreted as sensitivity to LAP-induced snow darkening in the land surface, not as the total hydrologic effect of atmospheric aerosols.",
-    "authors": [
-      "Naoki Mizukami",
-      "Samar Minallah",
-      "Cenlin He",
-      "Chayan Roychoudhury",
-      "William Y. Y. Cheng",
-      "Rajesh Kumar"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "meltwater",
-      "snowpack",
-      "reanalysis"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
+    "published": "2026-12-18",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Probabilistic assessment should complement scenarios for IPCC projections",
@@ -3210,160 +2840,49 @@
     "first_seen": "2026-12-16"
   },
   {
-    "title": "Fast-warming Arctic sets record for greenness in 2026",
-    "journal": "Nature",
-    "source": "rss:nature",
-    "url": "https://www.nature.com/articles/d41586-026-04018-7",
-    "doi": "10.1038/d41586-026-04018-7",
-    "abstract": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04018-7 The Arctic Report Card, which lost US government support this year, also describes the first acidified ocean basin.",
+    "title": "Southern Ocean nears shell-dissolving threshold",
+    "journal": "Science",
+    "source": "rss:science",
+    "url": "https://www.science.org/doi/abs/10.1126/science.aep1007?af=R",
+    "doi": "10.1126/science.aep1007?af=r",
+    "abstract": "Science, Volume 394, Issue 6830, Page 1280-1281, December 2026.",
     "authors": [
-      "James Dinneen"
+      "Paul Voosen"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 3.0,
+    "score": 4.0,
     "matched": [
-      "Arctic"
+      "Southern Ocean"
     ],
     "published": null,
-    "first_seen": "2026-12-09"
+    "first_seen": "2026-12-18"
   },
   {
-    "title": "Synergizing strength and ductility via graded interfaces in machine-learning-selected eutectic alloys",
-    "journal": "Nature Communications",
-    "source": "rss:ncomms",
-    "url": "https://www.nature.com/articles/s41467-026-80769-1",
-    "doi": "10.1038/s41467-026-80769-1",
-    "abstract": "Nature Communications, Published online: 09 December 2026; doi:10.1038/s41467-026-80769-1 The work reports a machine-learning-guided strategy to create unique graded interfaces in eutectic alloys. This architecture enables simultaneous dislocation hardening and stress alleviation, successfully yielding both high strength and exceptional plasticity in a Cr-based eutectic alloy at room temperature.",
+    "title": "Investigation of the Predictability in Data‐Driven Models With Relaxation Experiments",
+    "journal": "Geophysical Research Letters",
+    "source": "rss:grl",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL117219?af=R",
+    "doi": "10.1029/2025gl117219",
+    "abstract": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
     "authors": [
-      "Z. Q. Chen",
-      "X. T. Li",
-      "S. Zhang",
-      "H. B. Lou",
-      "S. J. Hu",
-      "Z. X. Li",
-      "X. D. Liu",
-      "Q. S. Zeng",
-      "Y. Fan",
-      "P. F. Guan",
-      "Y. Yang"
+      "Guokun Dai",
+      "Frederic Vitart",
+      "Magdalena Alonso Balmaseda",
+      "Mu Mu"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 3.0,
+    "score": 4.0,
     "matched": [
-      "machine learning"
+      "predictability"
     ],
-    "published": null,
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Magmatic Differentiation Controls on the Magnetic Mineralogy of Basalts From Louisville Seamount Trail",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035804?af=R",
-    "doi": "10.1029/2026jb035804",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Yuying Chen",
-      "Zhaoxia Jiang",
-      "Sangzhong Li",
-      "Jie Xu",
-      "Xiyao Li",
-      "Long Chen",
-      "Qingsong Liu"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-12-08",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Evolution of snowpack magnitude and timing across spatially heterogeneous mountain sub-basins under multiscale climate variability",
-    "journal": "Journal of Hydrology Regional Studies",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.1016/j.ejrh.2026.104310",
-    "doi": "10.1016/j.ejrh.2026.104310",
-    "abstract": "Study region The Nechako River Basin (47,256 km 2 ), northern British Columbia, Canada, is a snow-dominated mountainous watershed. Study focus Integrated assessments of snow water equivalent (SWE) magnitude, timing, and climate forcing remain limited. This study examines long-term SWE variability across its 16 sub-basins using ERA5-Land reanalysis (1950–2024). Annual peak SWE, peak timing, center-of-mass timing ( t 0 ), and seasonality concentration ( R ) were derived, and ERA5-Land SWE evaluated against in-situ observations. Trends were assessed using Sen’s slope and the Modified Mann-Kendall test, and teleconnections with the Pacific Decadal Oscillation (PDO) and El Niño-Southern Oscillation (ENSO) using correlation, composite, and wavelet coherence analyses. New hydrological insights for the region Higher-elevation western and northern sub-basins show larger peak SWE and later timing than interior regions. Peak SWE trends are generally weak and spatially heterogeneous, whereas timing metrics indicate earlier and more concentrated snow seasons. ERA5-Land captures SWE seasonal evolution and interannual variability, although station-dependent biases warrant caution for absolute values. Both indices are associated with peak SWE variability at interannual (2–8 years) and, more tentatively, decadal (8–16 years) timescales; the PDO association is more widespread, near anti-phase at interannual scales, and largely persists when ENSO is controlled for, whereas ENSO-related coherence is mostly shared with the PDO. Long-term warming is associated with a shifting baseline snow regime, around which Pacific climate variability modulates interannual-to-decadal SWE fluctuations.",
-    "authors": [
-      "Hadi Sanikhani",
-      "Stephen J. Déry"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "snowpack",
-      "reanalysis"
-    ],
-    "published": "2026-12-08",
-    "first_seen": "2026-12-09"
-  },
-  {
-    "title": "Dynamic Triggering of Earthquakes at Coso and Ridgecrest, California",
-    "journal": "JGR Solid Earth",
-    "source": "rss:jgr-solidearth",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034702?af=R",
-    "doi": "10.1029/2026jb034702",
-    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
-    "authors": [
-      "Yu‐Fang Hsu",
-      "Xiaofeng Meng",
-      "Yehuda Ben‐Zion"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "solid earth"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-10"
-  },
-  {
-    "title": "A new glacier inventory for the Karakoram (and adjacent high-mountain regions) from ZY-3 and Sentinel-2: mapping challenges and analysis of glacier morphology and debris patterns",
-    "journal": "The Cryosphere",
-    "source": "rss:tc",
-    "url": "https://doi.org/10.5194/tc-20-7447-2026",
-    "doi": "10.5194/tc-20-7447-2026",
-    "abstract": "We created a detailed map of glaciers across the Karakoram and nearby high mountains because existing maps differ in how they show small glaciers, seasonal snow and rock-covered ice. Using recent satellite images, height data and manual checks, we mapped 15 111 glacier areas covering about 19 612 km2. Most glacier area and rock-covered ice are found on a relatively small number of large glaciers in mountain valleys. The map provides a clearer baseline for tracking future change.",
-    "authors": [
-      "Xin Yang",
-      "Shiyin Liu",
-      "Fuming Xie",
-      "Jinyue Wei",
-      "Jun Zhou",
-      "Yunpeng Duan",
-      "Yiyuan Shen",
-      "Yu Zhu",
-      "Qiao Liu",
-      "Muhammad Mannan Afzal",
-      "Muhammad Saifullah"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": true,
-    "score_boost": 0.0,
-    "score": 3.0,
-    "matched": [
-      "glacier"
-    ],
-    "published": "2026-12-10",
-    "first_seen": "2026-12-10"
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
   },
   {
     "title": "Cryopolitics Meets Glacier Justice—Next Steps? Follow the Money",
@@ -3774,6 +3293,87 @@
     "first_seen": "2026-12-16"
   },
   {
+    "title": "Conformational ensemble prediction for multidomain proteins and complexes",
+    "journal": "Nature",
+    "source": "rss:nature",
+    "url": "https://www.nature.com/articles/s41586-026-11440-4",
+    "doi": "10.1038/s41586-026-11440-4",
+    "abstract": "Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11440-4 IDPFold2 accurately predicts conformational ensembles for folded domains, intrinsically disordered regions and multidomain proteins.",
+    "authors": [
+      "Junjie Zhu",
+      "Sören von Bülow",
+      "Hongyi Liu",
+      "Kresten Lindorff-Larsen",
+      "Hai-Feng Chen"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "ensemble"
+    ],
+    "published": null,
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Along‐Strike Variations in Lithospheric Structure of the Southern‐Central Andes From Rayleigh‐Wave Phase Velocity Tomography and Shear‐Wave Velocity Inversion",
+    "journal": "JGR Solid Earth",
+    "source": "rss:jgr-solidearth",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034926?af=R",
+    "doi": "10.1029/2026jb034926",
+    "abstract": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "authors": [
+      "S. Tauber",
+      "R. C. Porter",
+      "S. L. Beck",
+      "E. D. Kiser",
+      "J. M. Bradford",
+      "S. S. Mahanti",
+      "D. M. Pearson",
+      "M. Fernández",
+      "M. Sáez",
+      "G. Ortiz",
+      "S. Trad"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "solid earth"
+    ],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Carbon and oxygen isotopic variability in land snail shells from temperate Central Europe: Insights from modern biocenoses and palaeoecology reconstruction potential for fossil taphocenoses",
+    "journal": "The Holocene",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1177/09596836261507217",
+    "doi": "10.1177/09596836261507217",
+    "abstract": "Stable isotope analysis is one of the principal tools for palaeoenvironmental reconstruction. However, palaeoenvironmental interpretation of δ 18 O and δ 13 C values preserved in land snail shells still requires further verification and refinement. This study evaluated their potential to reconstruct Late Pleistocene and Holocene climatic and environmental changes. Isotopic niche analysis was also applied to characterise species’ ecological preferences and compare fossil and modern records. The study was carried out at Shelter in Smoleń III (Kraków–Częstochowa Upland), a unique cave site preserving an almost 2-metre-thick sediment sequence. Five land snail species were analysed: Laciniaria plicata, Isognomostoma isognomostomos, Gonyodiscus rotundatus, Discus ruderatus and Vallonia tenuilabris. The δ 18 O values mainly reflected the relative humidity of the local microenvironment, whereas δ 13 C values were mainly controlled by vegetation structure, plant water stress and the snails’ diet. The isotopic results were consistent with palaeoenvironmental reconstructions based on malacological analyses, providing an independent line of evidence that strengthens the interpretation of climatic and environmental changes recorded in the sediment sequence. The isotopic niche analysis revealed species-specific differences in temporal changes in ellipse position and SEAc. These findings demonstrate that stable isotope values preserved in land snail shells provide valuable information on local environmental conditions; however, their interpretation requires integration with other palaeoenvironmental proxies.",
+    "authors": [
+      "Izabela Cabała",
+      "Maciej Tomasz Krajcarz",
+      "Marcin Szymanek",
+      "Magdalena Radzikowska"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "Holocene",
+      "proxy"
+    ],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
+  },
+  {
     "title": "Development of ECCO-downscaled Amundsen–Bellingshausen  Sea regional simulation using MITgcm (66j)",
     "journal": "Geoscientific Model Development",
     "source": "rss:gmd",
@@ -3805,32 +3405,6 @@
     ],
     "published": "2026-12-14",
     "first_seen": "2026-12-14"
-  },
-  {
-    "title": "MCSeg (v1.0): a deep learning framework for long-term  large-scale mesoscale convective systems identification and precipitation event analysis",
-    "journal": "Geoscientific Model Development",
-    "source": "rss:gmd",
-    "url": "https://doi.org/10.5194/gmd-19-11673-2026",
-    "doi": "10.5194/gmd-19-11673-2026",
-    "abstract": "Large thunderstorm clusters cause floods and hail, yet mapping them worldwide for years is slow, because standard software checks every satellite pixel. We trained a machine-learning model to find them in infrared images, cutting a month of global processing from nearly three hours to two minutes. Over ten years results stayed stable and closely matched the standard method, enabling fast building of long storm records. Each image is labelled separately, so storms are not tracked in time.",
-    "authors": [
-      "Peng Li",
-      "Zhanao Huang",
-      "Yongqiang Yu",
-      "Xi Wu",
-      "Xiaomeng Huang",
-      "Xiaojie Li"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": true,
-    "score_boost": 0.0,
-    "score": 1.0,
-    "matched": [
-      "machine learning"
-    ],
-    "published": "2026-12-09",
-    "first_seen": "2026-12-09"
   },
   {
     "title": "A longitudinal perspective is needed in climate adaptation assessment science",
@@ -4112,5 +3686,29 @@
     "matched": [],
     "published": "2026-12-16",
     "first_seen": "2026-12-16"
+  },
+  {
+    "title": "Exploring the Heterogeneity of Urban–Rural Transition Zones in China: New Insight From a Structural Permeability Perspective",
+    "journal": "Earth's Future",
+    "source": "rss:earths-future",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF009639?af=R",
+    "doi": "10.1029/2026ef009639",
+    "abstract": "Earth's Future, Volume 14, Issue 12, December 2026.",
+    "authors": [
+      "Xia Chen",
+      "Li Peng",
+      "Jingyi Xu",
+      "Juntao Sun",
+      "Tiantian Chen",
+      "Fei Liu"
+    ],
+    "is_editorial": true,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 0.0,
+    "matched": [],
+    "published": "2026-12-16",
+    "first_seen": "2026-12-18"
   }
 ]
