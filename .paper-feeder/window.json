@@ -1445,6 +1445,55 @@
     "first_seen": "2026-12-23"
   },
   {
+    "title": "Transient Mechanisms of the Interhemispheric Thermal Contrast in an Earth System Model",
+    "journal": "Geophysical Research Letters",
+    "source": "rss:grl",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126260?af=R",
+    "doi": "10.1029/2026gl126260",
+    "abstract": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "authors": [
+      "Feiyu Huang",
+      "Chengfei He",
+      "Yishuai Jin"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 10.0,
+    "matched": [
+      "Earth system model",
+      "Earth system"
+    ],
+    "published": "2026-12-24",
+    "first_seen": "2026-12-25"
+  },
+  {
+    "title": "Significant ecological reorganization of planktonic diatom communities across the Mid-Pleistocene transition in the Okhotsk sea",
+    "journal": "Quaternary Science Reviews",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.quascirev.2026.110449",
+    "doi": "10.1016/j.quascirev.2026.110449",
+    "abstract": null,
+    "authors": [
+      "Li Lo",
+      "Chih-Lin Wei",
+      "Liang‐Chi Wang",
+      "Yusuke Okazaki",
+      "Tien-Hsi Fang"
+    ],
+    "is_editorial": false,
+    "abstract_missing": true,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 10.0,
+    "matched": [
+      "Mid-Pleistocene transition"
+    ],
+    "published": "2026-12-24",
+    "first_seen": "2026-12-25"
+  },
+  {
     "title": "SIBERICE-1C: a chronometric dataset for reconstructing Quaternary glaciations in Siberia",
     "journal": "Earth System Science Data",
     "source": "rss:essd",
@@ -2005,6 +2054,37 @@
     "first_seen": "2026-12-24"
   },
   {
+    "title": "Varved sediments constrain the seasonal timing and atmospheric dispersal of an early Holocene eruption",
+    "journal": "Communications Earth & Environment",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1038/s43247-026-04255-8",
+    "doi": "10.1038/s43247-026-04255-8",
+    "abstract": "Fine layers of volcanic glass (tephra) preserved in annually-varved sediments reveals past eruption frequency and provides seasonally-resolved chronological frameworks, which can refine our understanding of past atmospheric circulation. Here we identify the S1 tephra from Erciyes (Central Anatolian Volcanic Province, Türkiye) as a microtephra within a winter layer of the Dead Sea sediment record, providing direct evidence for the seasonal timing of the eruption. Geochemical fingerprinting links the Dead Sea to other Eastern Mediterranean S1 tephra sites. Preliminary Ash3D modelling, constrained by a network of distal sites, tested a range of winter atmospheric circulation patterns and plume heights. Combined with palaeoclimatic evidence, our results suggest that conditions equivalent to the modern Mediterranean Cyclone were dominant at the time of the eruption and ash dispersal, reproducing the observed southwards dispersal of the S1 tephra. These findings show how seasonal-scale tephra records and atmospheric modelling can constrain regional volcanic hazards.",
+    "authors": [
+      "Rebecca J. Kearney",
+      "Cécile L. Blanchet",
+      "Katherina Pflug",
+      "Emmanuel Guillerm",
+      "Ina Neugebauer",
+      "Markus Julius Schwab",
+      "Valby van Schijndel",
+      "Oona Appelt",
+      "Rik Tjallingii",
+      "Achim Brauer"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 7.0,
+    "matched": [
+      "paleoclimate",
+      "Holocene"
+    ],
+    "published": "2026-12-24",
+    "first_seen": "2026-12-25"
+  },
+  {
     "title": "A shortcut in Atlantic overturning",
     "journal": "Nature",
     "source": "rss:nature",
@@ -2201,6 +2281,105 @@
     ],
     "published": "2026-12-22",
     "first_seen": "2026-12-23"
+  },
+  {
+    "title": "The cryosphere beyond a planetary safe operating space",
+    "journal": "Science",
+    "source": "rss:science",
+    "url": "https://www.science.org/doi/abs/10.1126/science.aef5636?af=R",
+    "doi": "10.1126/science.aef5636?af=r",
+    "abstract": "Science, Volume 394, Issue 6831, Page 1467-1474, December 2026.",
+    "authors": [
+      "Bo Su",
+      "Johan Rockström",
+      "Deliang Chen",
+      "Ingo Fetzer",
+      "Haipeng Feng",
+      "Gustaf Hugelius",
+      "Ricarda Winkelmann",
+      "Albert V. Norström",
+      "Cunde Xiao",
+      "Edward Hanna",
+      "Keith Alverson",
+      "Jason E. Box",
+      "Dahe Qin",
+      "Martin Sommerkorn",
+      "Liss M. Andreassen",
+      "Petra Heil",
+      "Tandong Yao",
+      "Katherine Richardson",
+      "Steven J. Lade",
+      "Xuemei Bai",
+      "Joyeeta Gupta",
+      "Ben Stewart-Koster",
+      "Zhihan Zheng",
+      "John Pomeroy",
+      "Andrew Mackintosh",
+      "Taikan Oki",
+      "Aditi Mukherji",
+      "Miriam Jackson",
+      "Juan C. Rocha",
+      "Jonathan F. Donges",
+      "Lan Wang-Erlandsson"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 6.0,
+    "matched": [
+      "cryosphere"
+    ],
+    "published": null,
+    "first_seen": "2026-12-25"
+  },
+  {
+    "title": "Climate Change and GLOF Risk in Tajikistan: Glacier Retreat, Glacial Lake Expansion, and Emerging Hazards",
+    "journal": "Climate",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.3390/cli0004754474",
+    "doi": "10.3390/cli0004754474",
+    "abstract": "Glacial lake outburst floods (GLOFs) pose a significant hazard in high-mountain regions, where climate warming and glacier change are modifying glacial-lake conditions. Tajikistan is particularly exposed because of its extensive glacier systems and the importance of mountain water resources for downstream communities, ecosystems, and infrastructure. This review synthesizes scientific and institutional evidence on climate change, glacier dynamics, glacial-lake development, and GLOF risk in Tajikistan. The 2024 Tajikistan Glacier Inventory identified 12,325 glaciers covering 7720.26 km2, while the 2025 Atlas of Glacial Lakes of Tajikistan mapped 1436 glacial lakes, including 397 larger than 0.01 km2. Documented events, including the 2002 Dasht outburst and repeated outburst-related events in the Lakhsh District, demonstrate the potential for fatalities, road damage, and disruption of downstream infrastructure. The review also examines glacier-related triggering processes, climate projections, monitoring initiatives, early-warning activities, and infrastructure measures. The findings show that glacier retreat and lake expansion may modify potential GLOF sources but do not independently establish outburst probability or increasing event frequency. Important gaps remain in lake-depth and dam-stability data, site-specific flood modelling, downstream exposure assessment, and evidence of operational early-warning effectiveness. Strengthening GLOF risk reduction in Tajikistan requires integrated glacier and lake monitoring, targeted field investigations, site-specific hazard assessment, and improved preparedness and institutional coordination.",
+    "authors": [
+      "Zafarjon Sultonov",
+      "Hari K. Pant"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 6.0,
+    "matched": [
+      "glacier",
+      "climate change"
+    ],
+    "published": "2026-12-23",
+    "first_seen": "2026-12-25"
+  },
+  {
+    "title": "Warm-season temperature over the last glacial–interglacial cycle (∼130 ka): a pollen-based climate reconstruction from Füramoos, Central Europe",
+    "journal": "Quaternary Science Reviews",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.quascirev.2026.110436",
+    "doi": "10.1016/j.quascirev.2026.110436",
+    "abstract": null,
+    "authors": [
+      "Chenao Lu",
+      "Oliver A. Kern",
+      "Jon Camuera",
+      "Niina Kuosmanen",
+      "Heikki Seppä"
+    ],
+    "is_editorial": false,
+    "abstract_missing": true,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 6.0,
+    "matched": [
+      "interglacial"
+    ],
+    "published": "2026-12-24",
+    "first_seen": "2026-12-25"
   },
   {
     "title": "Ouranos Reconstruction – RDPS–CaPA v1.0: A high-resolution meteorological reconstruction to extend the Canadian Surface Reanalysis (CaSR)",
@@ -2633,6 +2812,29 @@
     ],
     "published": "2026-12-23",
     "first_seen": "2026-12-24"
+  },
+  {
+    "title": "Evolución geomorfológica e hídrica en la cabecera del río Putaendo (32° S), Andes semiáridos subtropicales",
+    "journal": "Revista de geografía Norte Grande",
+    "source": "openalex:cryosphere",
+    "url": "https://revistanortegrande.uc.cl/index.php/RGNG/article/view/102710",
+    "doi": null,
+    "abstract": "La reconstrucción de la evolución del paisaje de alta montaña en los Andes subtropicales constituye un registro clave para comprender la respuesta de la geocriósfera a las variaciones climáticas. Este trabajo establece la geomorfología de la Quebrada del Chilón, en la cabecera del río Putaendo, mediante análisis de fotografías aéreas, imágenes satelitales y trabajos de campo. El mapeo identificó un mosaico de geoformas de origen glacial, periglacial y paraglacial. En la geomorfología glacial destacan circos, un valle en U y cinco cinturones morrénicos que evidencian la presencia pasada de glaciares de valle. Las geoformas periglaciales incluyen glaciares rocosos y lóbulos de gelifluxión asociados a permafrost de montaña, mientras que los procesos paraglaciales se expresan en abanicos aluviales y conos de escombros. Los resultados sugieren que la última glaciación condicionó la topografía para el desarrollo postglacial del permafrost de montaña, el cual actualmente ejerce control sobre la hidrología de la cuenca.",
+    "authors": [
+      "Hans Fernández-Navarro",
+      "Juan‐Luis García",
+      "Javiera Carraha"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 4.0,
+    "matched": [
+      "permafrost"
+    ],
+    "published": "2026-12-23",
+    "first_seen": "2026-12-25"
   },
   {
     "title": "Conformational ensemble prediction for multidomain proteins and complexes",
@@ -3180,6 +3382,33 @@
     ],
     "published": "2026-12-23",
     "first_seen": "2026-12-24"
+  },
+  {
+    "title": "Seasonal Snow-Cover Bias in Landsat-Derived Glacier Areas: Implications for Assessing Associations of Glacier Retreat with Climate and Black Carbon in Central Chile (2000–2025)",
+    "journal": "Remote Sensing",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.3390/rs0004696219",
+    "doi": "10.3390/rs0004696219",
+    "abstract": "Neighboring glaciers in the central Chilean Andes can exhibit contrasting changes in area despite experiencing similar regional climatic conditions. We reconstructed the annual areas of the Paloma Oeste Glacier (POG), located near open-pit copper mines, and the Bello Glacier (BG) using Landsat imagery for the hydrological years 2000–2025. We summarized climatic indicators using principal component analysis and a Seasonal Snow-Cover Index (SSCI) and modeled near-surface black carbon (BC) concentrations from MERRA-2 (BCSMASS). The SSCI represents the percentage of snow-covered pixels surrounding each glacier in the Landsat scene used for mapping. The analysis included first-difference regressions with relative-importance (LMG) decomposition, a comparative panel regression, uncertainty analyses, and out-of-sample checks. Between 2000 and 2025, POG and BG lost 61.7% and 45.2% of their initial areas, respectively. April–September precipitation declined by approximately 42% at both sites after 2010. The SSCI accounted for 63.2% and 62.3% of the variance explained by the first-difference models for POG and BG, respectively, while a precipitation–Pacific Decadal Oscillation component was statistically significant only at BG. Although mean BCSMASS concentrations were 3.6 times higher at POG than at BG, their interannual changes showed no statistically significant association with changes in glacier area at either glacier. Lagged and cumulative BC terms were also not statistically significant, although they accounted for 15–22% of the variance explained by the POG model. Over the study period, the normalized POG area was approximately 15 percentage points lower than that of BG on average. By 2025, POG and BG retained 38.3% and 54.8% of their initial areas, respectively. No individual covariate was significantly associated with the difference between glaciers. These findings indicate that interpreting annual glacier-area changes from optical imagery requires explicit statistical control for residual seasonal snow. Multiyear measurements of light-absorbing impurities in snow and ice at both glaciers are needed to evaluate the potential effects of persistent BC exposure.",
+    "authors": [
+      "Lina Mabel Castro",
+      "Felipe McCracken",
+      "Tomás Rafael Bolaño-Ortiz",
+      "Álvaro Ossandón",
+      "Mauricio Osses",
+      "Raúl P. Flores",
+      "Karina Vallejos"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "glacier"
+    ],
+    "published": "2026-12-24",
+    "first_seen": "2026-12-25"
   },
   {
     "title": "Historical Nor’Easter Intensity Trends in Reanalysis and Regional Climate Simulations: A Cross‐Data Set Perspective",
