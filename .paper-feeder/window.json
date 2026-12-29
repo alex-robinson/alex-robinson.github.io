@@ -146,6 +146,40 @@
     "first_seen": "2026-12-23"
   },
   {
+    "title": "Dynamics of the Mackinac Lobe of the Laurentide Ice Sheet (ca. 40–17 ka) in the Houghton Lake Basin, Michigan, USA",
+    "journal": "Quaternary Research",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1017/qua.2026.10125",
+    "doi": "10.1017/qua.2026.10125",
+    "abstract": "We present the first investigation of the geomorphology, sedimentology, and chronology of the Mackinac Lobe, and its interactions with the Saginaw and Lake Michigan Lobes of the Laurentide Ice Sheet in northern Lower Michigan. The Mackinac Lobe entered the preexisting Houghton Lake Basin at ca. 40 ka, forming a sandy/gravelly, ice-marginal ridge. As the ice continued to periodically advance over the next 22 ka (i.e., through the last glacial maximum), it produced six additional ridges. The ice overrode each ridge in turn, modifying them and forming a highly palimpsest landscape. The margin of the Mackinac Lobe was often grounded in Glacial Lake Roscommon, a large proglacial lake. Thus, many of the ice-marginal ridges resemble “delta moraines” and have well-formed kame deltas on their distal margins. The deltas both confirm the lake’s presence/absence and help establish its various elevations. Many of the 37 OSL ages we report were determined from well-sorted samples of deltaic or outwash sands. We also describe a previously undocumented advance (the Barryton Advance) of the Lake Michigan Lobe into the Houghton Lake Basin, from the west. By closing off the Muskegon River outlet to the Basin, the Barryton Advance established a high level of Glacial Lake Roscommon during the waning phases of the Mackinac Lobe event, forcing water to flow over the West Branch Moraine and onto nearby landscapes, forming deltas in an early phase of Glacial Lake Saginaw.",
+    "authors": [
+      "Randall J. Schaetzl",
+      "Kenneth Lepper",
+      "Kevin A. Kincare",
+      "David P. Lusch",
+      "Christopher J. Baish",
+      "Thomas V. Lowell",
+      "John M. Esch",
+      "B. Brandon Curry",
+      "Alanna Post",
+      "Riley Gugel",
+      "Thomas Marcouiller",
+      "Annalie Peterson"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 28.0,
+    "matched": [
+      "ice sheet",
+      "Laurentide",
+      "last glacial maximum"
+    ],
+    "published": "2026-12-28",
+    "first_seen": "2026-12-29"
+  },
+  {
     "title": "Late Quaternary southern South Atlantic environmental changes inferred from marine sediment core",
     "journal": "Review of Palaeobotany and Palynology",
     "source": "openalex:paleoclimate",
@@ -211,6 +245,30 @@
     ],
     "published": "2026-12-21",
     "first_seen": "2026-12-22"
+  },
+  {
+    "title": "Early warning signals of bifurcation-induced tipping points: A deep learning approach to direction and timing",
+    "journal": "PLOS Climate",
+    "source": "rss:plos-climate",
+    "url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0001055",
+    "doi": "10.1371/journal.pclm.0001055",
+    "abstract": "by Chris A. Boulton, Muhammed Fadera The crossing of climate tipping points poses serious risk to life on Earth due to the impacts they cause, and their irreversibility. These systems generally exhibit critical slowing down on their approach to tipping point, or bifurcation, which can be detected by looking for changes in statistical properties of a time series from the system, such as an increasing lag-1 autocorrelation or variance. Recently, there has been interest in the use of deep learning in tipping point detection. However, there has been a strong focus on predicting the movement towards tipping only. Here, we present results from a CNN-GRU architecture, trained on 3 normal forms of bifurcation, linearly forced either towards or away from the bifurcation point, or remaining a constant distance away. Predicting these 3 categories yields an overall accuracy of 67%, increasing to 78% for the longest time series, outperforming traditional early warning signals in a number of ROC tests. A complementary model predicts the time to tipping should the linear forcing be extrapolated towards the tipping point, with a mean absolute error of 241 time steps which decreases as the time series lengthens. Using AMOC collapse output from a GCM, the categorical model is able to correctly identify which run is forced towards tipping, and which is the control, unforced run, with the time-to-tip model able to predict a decrease in the time to tip for the forced run, and a relatively stable distance in the control run. Although it overestimates the time to tipping, we attribute this to struggles the model has with the saddle-node bifurcation type of which the collapse is likely to be. Attention weight analysis of the DL model shows clear, interpretable behaviour; the categorical model searches for signals at the beginning and end of the series to determine direction, whereas the time-to-tip model uses the beginning to ascertain distance from tipping. Testing with red noise data suggests there is a ceiling to improvements due to some reliance on critical slowing down indicators. Our work presents a novel framework that adds considerations of time series moving away from tipping as part of the analysis. Although this makes our model more general than those in the literature in dealing with false positives, it also highlights the limitation of classification-based DL models – a rich set of null-cases are needed to help them capture more features of tipping trajectories that distinguish it from non-tipping trajectories. Together with our complementary time to tip model, these new additions have policy relevancy regarding monitoring such as intervention or planning strategies. We hope this framework can be built upon, by exploring training sets that could reduce false positives, and use output from more complex climate models to aid in the prediction of real-world climate systems.",
+    "authors": [
+      "Chris A. Boulton",
+      "Muhammed Fadera"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 23.0,
+    "matched": [
+      "tipping point",
+      "bifurcation",
+      "AMOC"
+    ],
+    "published": "2026-12-28",
+    "first_seen": "2026-12-29"
   },
   {
     "title": "Testing Closed‐System Assumptions in Late Pleistocene Carbon Cycle Change",
@@ -825,6 +883,66 @@
     "first_seen": "2026-12-24"
   },
   {
+    "title": "Mesoscale Structure and Ocean Impacts of a Powerful May 2025 Storm at the West Antarctic Sea Ice Margin",
+    "journal": "JGR Atmospheres",
+    "source": "rss:jgr-atmospheres",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD048414?af=R",
+    "doi": "10.1029/2026jd048414",
+    "abstract": "Journal of Geophysical Research: Atmospheres, Volume 132, Issue 1, 16 January 2027.",
+    "authors": [
+      "Michelle L. Maclennan",
+      "Michael Haigh",
+      "Siddharth Gumber",
+      "Andrew Orr",
+      "Grant LaChat",
+      "Rebecca Baiman",
+      "Haosu Tang",
+      "Thirza N. Feenstra",
+      "Paul R. Holland",
+      "Tony Phillips",
+      "Sihan Li",
+      "Julie M. Jones"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 12.0,
+    "matched": [
+      "Antarctic",
+      "West Antarctic",
+      "sea ice"
+    ],
+    "published": "2026-12-29",
+    "first_seen": "2026-12-29"
+  },
+  {
+    "title": "Diatom Proliferation and Zooplankton Suppression Under Prolonged Pliocene Warming in Western Tropical Pacific",
+    "journal": "Paleoceanography and Paleoclimatology",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1029/2026pa005757",
+    "doi": "10.1029/2026pa005757",
+    "abstract": "The Pliocene provides a testbed for ecological forecasts under warming climate conditions. Using lipid biomarkers and isotope proxies from South China Sea sediments, we reconstructed plankton dynamics from the early Pliocene to the early Pleistocene between 5.3 and 1.8 Ma. Our records indicate elevated sea surface temperatures and salinities, particularly during the 4.5–3.8 Ma warm climax. Crucially, this increase in salinity counteracted thermal expansion, producing a surface‐water density increase consistent with weakened stratification and enhanced delivery of thermocline nutrients. This alleviation of nutrient limitation coincided with a decline in prokaryotic cyanobacteria and a proliferation of diatoms, while the zooplankton‐to‐phytoplankton ratio remained low, as expected where temperature strongly constrains grazers. We accordingly interpret the Pliocene biological pump as having operated, at least partly, via a “grazer‐bypass” mode, in which export was likely dominated by the direct sinking of ungrazed algal cells and aggregates. Conversely, cooler and fresher Holocene conditions exhibited an inverted, grazer‐tilted food‐web with elevated export that we interpret as mediated by zooplankton “packaging” and fecal pellet sinking. Our findings indicate that Pliocene increases in surface salinity and density, together with temperature‐sensitive grazer dynamics, can fundamentally decouple marine carbon export from traditional food‐web structures, offering process‐level empirical constraints on how marine food webs and carbon export reorganize under sustained warmth.",
+    "authors": [
+      "Zhongyuan Luo",
+      "Man Zhao",
+      "Mingxia Sun",
+      "Guodong Jia"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 12.0,
+    "matched": [
+      "Holocene",
+      "Pliocene",
+      "proxy"
+    ],
+    "published": "2026-12-28",
+    "first_seen": "2026-12-29"
+  },
+  {
     "title": "North American forest dieback simulated in response to mid-Holocene spring and summer drying",
     "journal": "PNAS",
     "source": "rss:pnas",
@@ -916,29 +1034,30 @@
     "first_seen": "2026-12-27"
   },
   {
-    "title": "Record‐Breaking 2026 Early‐Winter Antarctic Peninsula Heatwave Amplified by Eastward‐Shifting Tropical Convection",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126574?af=R",
-    "doi": "10.1029/2026gl126574",
-    "abstract": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "title": "Evaluation of CMIP6 models against observed near-surface air temperature in South Africa",
+    "journal": "PLOS Climate",
+    "source": "rss:plos-climate",
+    "url": "https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0001113",
+    "doi": "10.1371/journal.pclm.0001113",
+    "abstract": "by Philip Aondona, Oludolapo Olanrewaju, Felix Mora-Camino Climate change is a global challenge driving many nations to intensify monitoring and mitigating efforts in line with the 13th goal of the United Nations sustainable development goals (Climate Action). Climate models are principal in understanding and projecting climate variability yet the suitability of Coupled Model Intercomparison Project Phase 6 (CMIP6) models for South Africa has not been fully assessed. This study presents the first comprehensive, multi-temporal scale evaluation of CMIP6 models for South African temperature simulation using an integrated Analytic Hierarchy Process (AHP) - Technique for Order of Preference by Similarity to Ideal Solution (TOPSIS) framework. Forty models (39 GCMs and a multi-model ensemble of the 39 GCMs) were evaluated across six performance metrics at monthly, annual, and seasonal timescales for 1940–2014 using observational data. The results revealed significant variation in performance of the climate models across different time scales. For monthly evaluations, the best performing models are CESM2-WACCM, CESM2, ACCESS-ESM1–5, KIOST-ESM and BCC-CSM2-MR while for annual evaluation, KIOST-ESM, CESM2-WACCM and CESM2 are the best models. The seasonal analysis identified CESM2-WACCM as the best overall performer, with ACCESS-ESM1–5 and CESM2 serving as strong complementary options. 5 models showed consistently poor performance across all temporal scales including MPI-ESM-1–2-HAM, BCC-ESM1, NorCPM1, MIROC6 and GISS-E2-1-H. The 39-model ensemble showed moderate, seasonally stable performance reflecting an inherent variance-accuracy trade-off. These rankings were further supported by physically grounded analysis linking model performance to topographic and coastal representation, and by independent robustness testing against AHP weighting choices, observational reference datasets, and internal atmospheric variability. This study provides hierarchical model selection guidance for historical near-surface temperature, seasonal studies, annual climatology and stable baseline applications in South African climate studies and impact assessment.",
     "authors": [
-      "Peiqiang Xu",
-      "Hongjie Fang",
-      "Zizhen Dong",
-      "Lin Wang"
+      "Philip Aondona",
+      "Oludolapo Olanrewaju",
+      "Felix Mora-Camino"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 10.0,
+    "score": 11.0,
     "matched": [
-      "Antarctic",
-      "heat wave"
+      "model intercomparison",
+      "CMIP",
+      "ensemble",
+      "climate change"
     ],
-    "published": "2026-12-21",
-    "first_seen": "2026-12-21"
+    "published": "2026-12-28",
+    "first_seen": "2026-12-29"
   },
   {
     "title": "Contrasting warm-season temperature responses to AMOC weakening during Heinrich Stadial 1 and the Younger Dryas in Northeast China",
@@ -1040,6 +1159,37 @@
     ],
     "published": "2026-12-24",
     "first_seen": "2026-12-25"
+  },
+  {
+    "title": "A sub decadal-resolution reconstruction of Late-Holocene hydroclimate variability from lacustrine geochemical and grain-size records in the central Northwest Territories, Canada",
+    "journal": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.palaeo.2026.114458",
+    "doi": "10.1016/j.palaeo.2026.114458",
+    "abstract": "Several climate cycles operate at hemispheric to global scales, significantly influencing regional climates and driving changes in temperatures and precipitation of a region. How has hydroclimatic variability over the past millennium influenced sediment delivery and geochemical composition in Walsh Lake, near Yellowknife, Northwest Territories (NWT), Canada, and what recurring periodicities are preserved in these records? To address this question, a 65-cm sediment freeze-core was sampled from Debauchery Bay in Walsh Lake that preserves ~1000 years of deposition at near annual-resolution. Millimeter-scale subsampling enabled high-resolution ITRAX-XRF and grain-size analysis producing a high-resolution late-Holocene lacustrine paleoclimate record for the NWT. End-member modeling analysis of sediment grain size measurements, coupled with selected ITRAX-XRF derived elemental proxies (K, Ti, Fe, S, Fe/Ca, Ba/Ti, Br/Ti, and Ca/Ti) resulted in the identification of seven CONISS stratigraphic zones. Changes in terrigenous runoff and lacustrine Ca-rich and organic rich sediment correspond to major late-Holocene climate intervals, including the wet Medieval Climate Anomaly (950–1250 CE), the dry Little Ice Age (~1400–1700 CE), and modern warming (~1962 CE - present). Time series analysis revealed cycles overlapping with Pacific Decadal Oscillation, El Niño-Southern Oscillation, and solar variability. These results demonstrate that Walsh Lake sediments preserve evidence of complex hydroclimatic variability and provide a high-resolution sedimentological and geochemical record for investigating environmental change in the subarctic NWT.",
+    "authors": [
+      "Natasha Mary Daykin Cavanaugh",
+      "Duanlu Shi",
+      "Carling Ruth Walsh",
+      "Nawaf A. Nasser",
+      "Eduard G. Reinhardt",
+      "Jennifer M. Galloway",
+      "Hendrik Falck",
+      "Helen M. Roe",
+      "R. Timothy Patterson"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 10.0,
+    "matched": [
+      "paleoclimate",
+      "Holocene",
+      "proxy"
+    ],
+    "published": "2026-12-26",
+    "first_seen": "2026-12-29"
   },
   {
     "title": "PROMICE: Greenland ice velocity maps v2026",
@@ -1293,59 +1443,30 @@
     "first_seen": "2026-12-26"
   },
   {
-    "title": "Antarctic sea-ice freeboard from Envisat and CryoSat-2: attributing inter-product spread to snow and radar-retrieval contributions",
-    "journal": "The Cryosphere",
-    "source": "rss:tc",
-    "url": "https://doi.org/10.5194/tc-20-7749-2026",
-    "doi": "10.5194/tc-20-7749-2026",
-    "abstract": "Satellites estimate how thick Antarctic sea ice is by measuring how high it floats above the ocean, but datasets disagree by several centimetres, more than the changes between seasons and years. We compared four datasets over 2003–2018 and tested whether giving them all the same snow information would reconcile them. It removed only 7–21% of the disagreement. Most of the rest comes from how each dataset processes the radar signal, so better snow data alone will not make them consistent.",
+    "title": "Multi-method dating of the shorelines at 1100 m altitude of the Jilantai-Hetao Megalake: Constraints on the highstands during the MIS 12–11 transition",
+    "journal": "Quaternary Science Reviews",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1016/j.quascirev.2026.110452",
+    "doi": "10.1016/j.quascirev.2026.110452",
+    "abstract": null,
     "authors": [
-      "Xinlong Liu",
-      "Rachel L. Tilling",
-      "Stuart P. Corney",
-      "Alexander D. Fraser",
-      "Petra Heil"
+      "Yuxin Fan",
+      "Zhenjun Li",
+      "Minmin Gao",
+      "Fei Wang",
+      "Qingsong Cai",
+      "Hui Zhao"
     ],
     "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": true,
-    "score_boost": 0.0,
-    "score": 7.0,
-    "matched": [
-      "Antarctic",
-      "sea ice"
-    ],
-    "published": "2026-12-21",
-    "first_seen": "2026-12-21"
-  },
-  {
-    "title": "Elevation-Dependent Snow Dynamics Under Climate Variability: Implications for the Sustainability of Ski Tourism in the Almaty Mountain Cluster, Kazakhstan",
-    "journal": "Journal of Business and Tourism Management (JBTM)",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.64976/jbtm.28",
-    "doi": "10.64976/jbtm.28",
-    "abstract": "Climate change and variability are altering snow conditions and challenging the long-term sustainability of ski tourism worldwide, yet empirical evidence from Central Asia remains limited. This study investigates elevation-dependent snow dynamics and their implications for ski tourism sustainability in the Almaty Mountain Cluster, located on the northern macroslope of the Ile Alatau in southeastern Kazakhstan. Daily air temperature and snow depth data from four Kazhydromet meteorological stations at elevations ranging from 1,250 to 3,150 m above sea level were analysed for the 2001/02–2024/25 snow seasons. Snow phenology and climatological characteristics were evaluated over the complete snow season (1 October–31 May), while two tourism-oriented indicators, Snow Reliability Days (SRD) and Ski-Suitable Days (SSD), were calculated for the core ski season (1 November–31 March). Temporal trends were assessed using the Mann–Kendall test and Sen’s slope estimator, while future snow conditions were projected using NEX-GDDP-CMIP6 climate simulations under the SSP2-4.5 and SSP5-8.5 scenarios. Results reveal a pronounced elevation gradient, with mean seasonal air temperature decreasing from 4.7 °C at Kamenskoye Plateau to −4.6 °C at Mynzhylki and the duration of persistent snow cover increasing from 124 to 205 days. However, mean maximum snow depth was greatest at the mid-elevation Shymbulak station (33.4 cm), rather than at the highest-elevation station. Ski-tourism suitability also peaked at mid-elevations, with Shymbulak recording the highest values of Snow Reliability Days (112.3 days), Ski-Suitable Days (63.5 days), and Snow Reliability Index (0.748). It was also the only site to meet the internationally recognised reliability threshold of seven skiable winters in ten, with 70.8% of seasons meeting this criterion, while Big Almaty Lake narrowly fell below the threshold (66.7%). No statistically significant temporal trends were detected, suggesting that spatial differences in snow reliability across the study area were more pronounced than detectable temporal changes during the observation period. Nevertheless, climate projections indicate substantial declines in snow reliability by the late 21st century, particularly at lower elevations. The findings identify the 2,250–2,500 m elevation band as the most climatically resilient zone for ski tourism and provide important evidence to support climate adaptation and sustainable mountain tourism planning in Central Asia.",
-    "authors": [
-      "Zhanar Raimbekova",
-      "Aizhan Adbanova",
-      "Zh. Aliyeva",
-      "Aliya Aktymbayeva",
-      "Kemal Kantarcı",
-      "Ahmad Reza Sheikhi"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
+    "abstract_missing": true,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 7.0,
+    "score": 8.0,
     "matched": [
-      "sea level",
-      "CMIP",
-      "climate change",
-      "SSP"
+      "MIS stage"
     ],
-    "published": "2026-12-20",
-    "first_seen": "2026-12-21"
+    "published": "2026-12-28",
+    "first_seen": "2026-12-29"
   },
   {
     "title": "Influence of late-winter Arctic polar vortex on spring ecosystem water use efficiency in Northeast Asia",
@@ -1505,31 +1626,6 @@
     ],
     "published": "2026-12-26",
     "first_seen": "2026-12-27"
-  },
-  {
-    "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125286?af=R",
-    "doi": "10.1029/2026gl125286",
-    "abstract": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
-    "authors": [
-      "Mukesh Kumar",
-      "John T. Abatzoglou",
-      "Dmitri A. Kalashnikov",
-      "Mojtaba Sadegh",
-      "Crystal A. Kolden"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "heat wave"
-    ],
-    "published": "2026-12-21",
-    "first_seen": "2026-12-21"
   },
   {
     "title": "Structure-free generation of transition state conformations with Bayesian flow networks",
@@ -2175,6 +2271,29 @@
     "first_seen": "2026-12-28"
   },
   {
+    "title": "Identifying Shifts in Snow Phenology from 2000–2023 in the Canadian Arctic Archipelago",
+    "journal": "Glacies",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.3390/glacies0004700049",
+    "doi": "10.3390/glacies0004700049",
+    "abstract": "Snow cover onset and melt timing are key indicators of climate change in the Arctic, a region warming faster than the rest of the world. However, spatiotemporal analyses of snow phenology remain limited, particularly in the Canadian Arctic Archipelago (CAA). We used Terra and Aqua Moderate Resolution Imaging Spectroradiometer (MODIS) snow cover products to analyze snow phenology from 2000 to 2023, supplemented by ERA5 and selected weather station data. Area-wide averages (p > 0.05) show that snow-off shifted earlier, while the timing of 50% snow cover extent became later, reflecting strong regional differences. First and final snow-on dates moved in opposite directions, resulting in only a small net shift in area-wide snow-on timing. Combined with a later snow-on and 50% snow cover extent in fall, these changes extended the snow-free season across much of the CAA. Regional patterns varied, with parts of the southern CAA exhibiting significant shifts toward earlier snow-off, while the Queen Elizabeth Islands showed pronounced shifts toward later snow-on. Summer snow-on-the-ground days were uncommon and generally declined, particularly in the northern CAA. These observations were consistent with regional warming trends during snow-off and snow-on seasons. These findings show that area-wide averages can obscure substantial regional differences in snow phenology, underscoring the relationship between changing climatic conditions and snow cover onset and melt timing in the High Arctic.",
+    "authors": [
+      "Lisa Marno",
+      "Laura C. Brown"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 4.0,
+    "matched": [
+      "Arctic",
+      "climate change"
+    ],
+    "published": "2026-12-27",
+    "first_seen": "2026-12-29"
+  },
+  {
     "title": "Direct Eikonal Inversion of Ambient‐Noise Cross‐Correlation Phase: Application to the Western United States",
     "journal": "JGR Solid Earth",
     "source": "rss:jgr-solidearth",
@@ -2414,6 +2533,35 @@
     ],
     "published": "2026-12-21",
     "first_seen": "2026-12-26"
+  },
+  {
+    "title": "Surface ice texture mapping of Planpincieux glacier reveals spatial mechanical heterogeneities.",
+    "journal": "Journal of Glaciology",
+    "source": "openalex:cryosphere",
+    "url": "https://doi.org/10.1017/jog.2026.10243",
+    "doi": "10.1017/jog.2026.10243",
+    "abstract": "Crystallographic textures or Crystal Preferred Orientations (CPO) of glacier ice significantly influence its mechanical behavior by transferring mechanical anisotropy from the single-crystal scale to the macroscopic scale. However, their spatial variability and impact on fluidity remain poorly constrained in temperate glaciers. This study presents a detailed mapping of surface crystallographic textures on the Planpincieux Glacier (Mont Blanc Massif, Italy), combining field measurements, surface velocity data, and numerical modeling to assess mechanical heterogeneities. Six sampling zones were analyzed using an Automatic Ice Texture Analyser (AITA), revealing distinct crystallographic texture patterns linked to local strain configurations and boundary conditions. Weak crystallographic textures in zones near the glacier margins and crevasse areas suggest limited viscous deformation, while stronger crystallographic textures indicate deformation under various shear boundary conditions with impact of dynamic recrystallization. The resulting textures are associated with a fluidity enhancement factor reaching up to 2.3 and a fluidity anisotropy up to 5.4. These findings underscore the importance of integrating texture impact into glacier flow models, particularly in temperate environments where recrystallization and complex stress regimes prevail.",
+    "authors": [
+      "Thomas Chauve",
+      "Line Doucet",
+      "Mâurine Montagnat",
+      "O. Gagliardini",
+      "Paolo Perret",
+      "William Boffelli",
+      "Pietro Di Sopra",
+      "Luca Mondardini",
+      "Fabrizio Troilo"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 3.0,
+    "matched": [
+      "glacier"
+    ],
+    "published": "2026-12-28",
+    "first_seen": "2026-12-29"
   },
   {
     "title": "PorousLab 1.1: a modular finite element framework  for simulation of fractured porous media",
