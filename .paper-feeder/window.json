@@ -190,6 +190,30 @@
     "first_seen": "2026-12-29"
   },
   {
+    "title": "Beyond the 100- and 41-kyr dichotomy: ∼76- and ∼52-kyr signals and forbidden periodicities in Quaternary glacial cycles",
+    "journal": "Science Advances",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1126/sciadv.aei2979",
+    "doi": "10.1126/sciadv.aei2979",
+    "abstract": "The mid-Pleistocene transition (MPT) is often described as a shift from 41- to ∼100-thousand-year (kyr) glacial cycles, but this dichotomy misses much of the spectral evolution. Using weighted wavelet spectral analysis of benthic δ 18 O records on tuned and untuned chronologies, we identify overlooked signals, ∼52 kyr before 1.2 million years ago and ∼76 kyr thereafter, marking the MPT’s onset. These timescales are integer multiples of the local-mean climatic precession period (T p), shifted by obliquity, and their timing is set by the 405-kyr eccentricity cycle, near whose minima T p shortens to ∼19 kyr. Other periods are forbidden: Successive precession cycles rarely sum to 82 to 88 or 100 to 110 kyr, and when T p is 20.5 to 22 kyr, high eccentricity triggers early deglaciation, precluding cycles of 60 to 66 kyr. The pre-MPT regime, ∼41 kyr with ∼52-kyr cycles, evolved into a post-MPT sequence of quantized ∼76-, ∼95-, and ∼120-kyr cycles. Our results restore precession-based pacing, modulated by obliquity, throughout the Quaternary.",
+    "authors": [
+      "Takahito Mitsui"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 27.0,
+    "matched": [
+      "deglaciation",
+      "glacial cycle",
+      "Mid-Pleistocene transition",
+      "Quaternary"
+    ],
+    "published": "2027-01-01",
+    "first_seen": "2027-01-02"
+  },
+  {
     "title": "Sea Surface Temperature and Labrador Current Variability Off Newfoundland (Southwest Labrador Sea) During the Holocene",
     "journal": "Paleoceanography and Paleoclimatology",
     "source": "openalex:paleoclimate",
@@ -597,6 +621,28 @@
     "first_seen": "2026-12-31"
   },
   {
+    "title": "Beyond the 100- and 41-kyr dichotomy: ∼76- and ∼52-kyr signals and forbidden periodicities in Quaternary glacial cycles",
+    "journal": "Science Advances",
+    "source": "rss:sciadv",
+    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei2979?af=R",
+    "doi": "10.1126/sciadv.aei2979?af=r",
+    "abstract": "Science Advances, Volume 13, Issue 1, January 2027.",
+    "authors": [
+      "Takahito Mitsui"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 12.0,
+    "matched": [
+      "glacial cycle",
+      "Quaternary"
+    ],
+    "published": null,
+    "first_seen": "2027-01-02"
+  },
+  {
     "title": "Reorganization of East Asian Dust Sources and Western Pacific Oceanography Since the Late Pliocene: Evidence From the KC–7 Seamount",
     "journal": "Paleoceanography and Paleoclimatology",
     "source": "openalex:paleoclimate",
@@ -729,55 +775,6 @@
     ],
     "published": "2026-12-22",
     "first_seen": "2027-01-01"
-  },
-  {
-    "title": "Transient Mechanisms of the Interhemispheric Thermal Contrast in an Earth System Model",
-    "journal": "Geophysical Research Letters",
-    "source": "rss:grl",
-    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126260?af=R",
-    "doi": "10.1029/2026gl126260",
-    "abstract": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
-    "authors": [
-      "Feiyu Huang",
-      "Chengfei He",
-      "Yishuai Jin"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "Earth system model",
-      "Earth system"
-    ],
-    "published": "2026-12-24",
-    "first_seen": "2026-12-25"
-  },
-  {
-    "title": "Significant ecological reorganization of planktonic diatom communities across the Mid-Pleistocene transition in the Okhotsk sea",
-    "journal": "Quaternary Science Reviews",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.quascirev.2026.110449",
-    "doi": "10.1016/j.quascirev.2026.110449",
-    "abstract": null,
-    "authors": [
-      "Li Lo",
-      "Chih-Lin Wei",
-      "Liang‐Chi Wang",
-      "Yusuke Okazaki",
-      "Tien-Hsi Fang"
-    ],
-    "is_editorial": false,
-    "abstract_missing": true,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 10.0,
-    "matched": [
-      "Mid-Pleistocene transition"
-    ],
-    "published": "2026-12-24",
-    "first_seen": "2026-12-25"
   },
   {
     "title": "A sub decadal-resolution reconstruction of Late-Holocene hydroclimate variability from lacustrine geochemical and grain-size records in the central Northwest Territories, Canada",
@@ -915,6 +912,32 @@
     "first_seen": "2026-12-30"
   },
   {
+    "title": "Precession dominates hydroclimate variability at the edge of the tropics",
+    "journal": "Science Advances",
+    "source": "openalex:paleoclimate",
+    "url": "https://doi.org/10.1126/sciadv.aej0236",
+    "doi": "10.1126/sciadv.aej0236",
+    "abstract": "Tropical records of hydroclimate spanning the Late Quaternary show clear orbital periodicities, which exert their influence on the climate system through both glacial-interglacial cycles and local changes in seasonal incoming solar radiation. Glacial-interglacial variability (100-kyr) tends to dominate hydroclimate records in the Indo-Pacific Warm Pool (IPWP), but here we find that hydroclimate in northwest Australia, near the southern edge of the IPWP, is paced primarily by precession. A global synthesis of water isotope–based hydroclimate records across the tropics reveals systematic differences in orbital expression: Deep tropical locations exhibit pronounced 100-kyr variability, while precession dominates sites at the edge of the tropics and/or monsoon rain belt. These findings highlight two fundamentally different ways in which tropical hydroclimate responds to external climate forcing. Rainfall in the deep tropics primarily scales with global mean temperature as expected from thermodynamics, while rainfall at the edge of the tropics responds only to factors that influence the seasonal reach of the monsoon. This partitioning between the influence of mean annual climate and the seasonal cycle is present in both LGM and future warming climate model simulations. Our study implies that while tropical rainfall responses to anthropogenic warming are fairly predictable, changes at the edge of the tropics are less certain as they depend on model predictions of the seasonal reorganization of energy.",
+    "authors": [
+      "Trang T. Tran",
+      "Jessica E. Tierney",
+      "Ann Holbourn",
+      "David S. Battisti"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 9.0,
+    "matched": [
+      "LGM",
+      "interglacial",
+      "Quaternary"
+    ],
+    "published": "2027-01-01",
+    "first_seen": "2027-01-02"
+  },
+  {
     "title": "Geomorphometry of Antarctic Periglacial Landscapes",
     "journal": "Doklady Earth Sciences",
     "source": "openalex:cryosphere",
@@ -1009,37 +1032,6 @@
     ],
     "published": "2026-12-30",
     "first_seen": "2026-12-30"
-  },
-  {
-    "title": "Varved sediments constrain the seasonal timing and atmospheric dispersal of an early Holocene eruption",
-    "journal": "Communications Earth & Environment",
-    "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1038/s43247-026-04255-8",
-    "doi": "10.1038/s43247-026-04255-8",
-    "abstract": "Fine layers of volcanic glass (tephra) preserved in annually-varved sediments reveals past eruption frequency and provides seasonally-resolved chronological frameworks, which can refine our understanding of past atmospheric circulation. Here we identify the S1 tephra from Erciyes (Central Anatolian Volcanic Province, Türkiye) as a microtephra within a winter layer of the Dead Sea sediment record, providing direct evidence for the seasonal timing of the eruption. Geochemical fingerprinting links the Dead Sea to other Eastern Mediterranean S1 tephra sites. Preliminary Ash3D modelling, constrained by a network of distal sites, tested a range of winter atmospheric circulation patterns and plume heights. Combined with palaeoclimatic evidence, our results suggest that conditions equivalent to the modern Mediterranean Cyclone were dominant at the time of the eruption and ash dispersal, reproducing the observed southwards dispersal of the S1 tephra. These findings show how seasonal-scale tephra records and atmospheric modelling can constrain regional volcanic hazards.",
-    "authors": [
-      "Rebecca J. Kearney",
-      "Cécile L. Blanchet",
-      "Katherina Pflug",
-      "Emmanuel Guillerm",
-      "Ina Neugebauer",
-      "Markus Julius Schwab",
-      "Valby van Schijndel",
-      "Oona Appelt",
-      "Rik Tjallingii",
-      "Achim Brauer"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 7.0,
-    "matched": [
-      "paleoclimate",
-      "Holocene"
-    ],
-    "published": "2026-12-24",
-    "first_seen": "2026-12-25"
   },
   {
     "title": "Pleistocene–Holocene Boundary in the Northern Far East of Russia (Based on Palynological Records of Lake Sediments)",
@@ -1176,103 +1168,60 @@
     "first_seen": "2026-12-31"
   },
   {
-    "title": "The cryosphere beyond a planetary safe operating space",
-    "journal": "Science",
-    "source": "rss:science",
-    "url": "https://www.science.org/doi/abs/10.1126/science.aef5636?af=R",
-    "doi": "10.1126/science.aef5636?af=r",
-    "abstract": "Science, Volume 394, Issue 6831, Page 1467-1474, December 2026.",
-    "authors": [
-      "Bo Su",
-      "Johan Rockström",
-      "Deliang Chen",
-      "Ingo Fetzer",
-      "Haipeng Feng",
-      "Gustaf Hugelius",
-      "Ricarda Winkelmann",
-      "Albert V. Norström",
-      "Cunde Xiao",
-      "Edward Hanna",
-      "Keith Alverson",
-      "Jason E. Box",
-      "Dahe Qin",
-      "Martin Sommerkorn",
-      "Liss M. Andreassen",
-      "Petra Heil",
-      "Tandong Yao",
-      "Katherine Richardson",
-      "Steven J. Lade",
-      "Xuemei Bai",
-      "Joyeeta Gupta",
-      "Ben Stewart-Koster",
-      "Zhihan Zheng",
-      "John Pomeroy",
-      "Andrew Mackintosh",
-      "Taikan Oki",
-      "Aditi Mukherji",
-      "Miriam Jackson",
-      "Juan C. Rocha",
-      "Jonathan F. Donges",
-      "Lan Wang-Erlandsson"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 6.0,
-    "matched": [
-      "cryosphere"
-    ],
-    "published": null,
-    "first_seen": "2026-12-25"
-  },
-  {
-    "title": "Climate Change and GLOF Risk in Tajikistan: Glacier Retreat, Glacial Lake Expansion, and Emerging Hazards",
-    "journal": "Climate",
+    "title": "Impacts of Climate Change on Lakes in the Mongolian Altai Mountains, Western Mongolia",
+    "journal": "Geographical Issues",
     "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.3390/cli0004754474",
-    "doi": "10.3390/cli0004754474",
-    "abstract": "Glacial lake outburst floods (GLOFs) pose a significant hazard in high-mountain regions, where climate warming and glacier change are modifying glacial-lake conditions. Tajikistan is particularly exposed because of its extensive glacier systems and the importance of mountain water resources for downstream communities, ecosystems, and infrastructure. This review synthesizes scientific and institutional evidence on climate change, glacier dynamics, glacial-lake development, and GLOF risk in Tajikistan. The 2024 Tajikistan Glacier Inventory identified 12,325 glaciers covering 7720.26 km2, while the 2025 Atlas of Glacial Lakes of Tajikistan mapped 1436 glacial lakes, including 397 larger than 0.01 km2. Documented events, including the 2002 Dasht outburst and repeated outburst-related events in the Lakhsh District, demonstrate the potential for fatalities, road damage, and disruption of downstream infrastructure. The review also examines glacier-related triggering processes, climate projections, monitoring initiatives, early-warning activities, and infrastructure measures. The findings show that glacier retreat and lake expansion may modify potential GLOF sources but do not independently establish outburst probability or increasing event frequency. Important gaps remain in lake-depth and dam-stability data, site-specific flood modelling, downstream exposure assessment, and evidence of operational early-warning effectiveness. Strengthening GLOF risk reduction in Tajikistan requires integrated glacier and lake monitoring, targeted field investigations, site-specific hazard assessment, and improved preparedness and institutional coordination.",
+    "url": "https://journal.num.edu.mn/gi/article/view/11296",
+    "doi": null,
+    "abstract": "This study assesses lake surface area changes in the Mongolian Altai Mountains in relation to climate variability, considering the potential influences of glacier recession and permafrost degradation. Ten major lakes were mapped using Landsat imagery from 1995 and 2025, and air temperature and precipitation records from nine meteorological stations were analyzed for 1995–2024. Linear regression indicates warming across the three regional groups, with the largest estimated 30-year temperature increase in the Lower Altai (+0.86 °C) and the smallest in the Upper Altai (+0.54 °C). Precipitation varied spatially and temporally, with declining trends in all three groups during 2015–2024. Most lakes contracted, with the largest relative reduction observed in Tsetseg Lake (74.8%). Dayan, Tolbo, Khurgan, Khoton, Achit, and Döröö lakes contracted to varying degrees, whereas Uureg and Tal lakes expanded slightly. Correlation coefficients indicate a negative association between lake area and air temperature (r = −0.88, R² = 0.77) and a positive association with precipitation (r = 0.75, R² = 0.56). These associations are consistent with the potential influence of warming and changing water inputs, but do not establish causality. Lake-specific responses may reflect differences in basin morphology, hydrological connectivity, and water supply. Because lake areas were mapped at two time points, their intervening fluctuations and volumetric changes remain unresolved. These findings underscore the need for integrated monitoring of climate, glaciers, permafrost, rivers, and lakes to support regional water resource management.",
     "authors": [
-      "Zafarjon Sultonov",
-      "Hari K. Pant"
+      "Altanbold Enkhbold",
+      "Shuukhaaz Ganbat",
+      "Sandelger Dorligjav",
+      "Batsuren Dorjsuren",
+      "Erdenesukh Sumiya"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 6.0,
+    "score": 7.0,
     "matched": [
       "glacier",
+      "permafrost",
       "climate change"
     ],
-    "published": "2026-12-23",
-    "first_seen": "2026-12-25"
+    "published": "2026-12-31",
+    "first_seen": "2027-01-02"
   },
   {
-    "title": "Warm-season temperature over the last glacial–interglacial cycle (∼130 ka): a pollen-based climate reconstruction from Füramoos, Central Europe",
-    "journal": "Quaternary Science Reviews",
+    "title": "The conundrum of Holocene East Asian summer monsoon evolution",
+    "journal": "Science Advances",
     "source": "openalex:paleoclimate",
-    "url": "https://doi.org/10.1016/j.quascirev.2026.110436",
-    "doi": "10.1016/j.quascirev.2026.110436",
-    "abstract": null,
+    "url": "https://doi.org/10.1126/sciadv.aei9645",
+    "doi": "10.1126/sciadv.aei9645",
+    "abstract": "The Holocene evolution of the East Asian summer monsoon (EASM) remains a long-standing conundrum, with geological archives revealing two conflicting patterns: Isotopic proxies (e.g., speleothem δ 18 O) indicate an early Holocene maximum, whereas precipitation-sensitive records, including lake pollen-based reconstructions and paleosol sections, support a mid-Holocene maximum. Here, we argue that this contrast arises because the EASM variability involves coupled but asynchronous circulation and precipitation components, and different proxies preferentially record different aspects of monsoon dynamics. Synthesized paleo-isotope records reveal a coherent early Holocene depletion pattern across the Asian monsoon region, suggesting enhanced Asian monsoon circulation and broader hydroclimatic change. By contrast, precipitation-sensitive records reveal the spatially heterogeneous pattern of EASM rainfall change, characterized by an “increase-decrease-increase” (“decrease-increase-decrease”) pattern across north China, Yangtze River Valley, and south China during the middle (early/late) Holocene, respectively. Instead of framing the debate as a contradiction between proxies, we suggest that “wind” and “rain” indicators capture different aspects of monsoon dynamics, thereby providing a process-based perspective on the conundrum of Holocene EASM evolution.",
     "authors": [
-      "Chenao Lu",
-      "Oliver A. Kern",
-      "Jon Camuera",
-      "Niina Kuosmanen",
-      "Heikki Seppä"
+      "Jianbao Liu",
+      "Xiaokang Liu",
+      "Shengqian Chen",
+      "Jianhui Chen",
+      "Jie Chen",
+      "Yanwu Duan",
+      "Hai Cheng",
+      "Fahu Chen"
     ],
     "is_editorial": false,
-    "abstract_missing": true,
+    "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 6.0,
+    "score": 7.0,
     "matched": [
-      "interglacial"
+      "Holocene",
+      "proxy"
     ],
-    "published": "2026-12-24",
-    "first_seen": "2026-12-25"
+    "published": "2027-01-01",
+    "first_seen": "2027-01-02"
   },
   {
     "title": "Meridional Distribution of Oxygen Isotope Ratio Along 55/80°E Sections Across the Indian and Southern Oceans",
@@ -1575,29 +1524,6 @@
     "first_seen": "2027-01-01"
   },
   {
-    "title": "Evolución geomorfológica e hídrica en la cabecera del río Putaendo (32° S), Andes semiáridos subtropicales",
-    "journal": "Revista de geografía Norte Grande",
-    "source": "openalex:cryosphere",
-    "url": "https://revistanortegrande.uc.cl/index.php/RGNG/article/view/102710",
-    "doi": null,
-    "abstract": "La reconstrucción de la evolución del paisaje de alta montaña en los Andes subtropicales constituye un registro clave para comprender la respuesta de la geocriósfera a las variaciones climáticas. Este trabajo establece la geomorfología de la Quebrada del Chilón, en la cabecera del río Putaendo, mediante análisis de fotografías aéreas, imágenes satelitales y trabajos de campo. El mapeo identificó un mosaico de geoformas de origen glacial, periglacial y paraglacial. En la geomorfología glacial destacan circos, un valle en U y cinco cinturones morrénicos que evidencian la presencia pasada de glaciares de valle. Las geoformas periglaciales incluyen glaciares rocosos y lóbulos de gelifluxión asociados a permafrost de montaña, mientras que los procesos paraglaciales se expresan en abanicos aluviales y conos de escombros. Los resultados sugieren que la última glaciación condicionó la topografía para el desarrollo postglacial del permafrost de montaña, el cual actualmente ejerce control sobre la hidrología de la cuenca.",
-    "authors": [
-      "Hans Fernández-Navarro",
-      "Juan‐Luis García",
-      "Javiera Carraha"
-    ],
-    "is_editorial": false,
-    "abstract_missing": false,
-    "always_include": false,
-    "score_boost": 0.0,
-    "score": 4.0,
-    "matched": [
-      "permafrost"
-    ],
-    "published": "2026-12-23",
-    "first_seen": "2026-12-25"
-  },
-  {
     "title": "ҚАЗІРГІ МҰЗДАНУ ДЕГРАДАЦИЯСЫ ЖАҒДАЙЫНДА ІЛЕ АЛАТАУЫ МОРЕНАЛЫҚ КӨЛДЕРІНІҢ ТҮГЕНДЕЛУІ ЖӘНЕ КЕҢІСТІКТІК-УАҚЫТТЫҚ ДИНАМИКАСЫ",
     "journal": "Agricultural Systems and Natural Resources",
     "source": "openalex:cryosphere",
@@ -1815,31 +1741,106 @@
     "first_seen": "2027-01-01"
   },
   {
-    "title": "Seasonal Snow-Cover Bias in Landsat-Derived Glacier Areas: Implications for Assessing Associations of Glacier Retreat with Climate and Black Carbon in Central Chile (2000–2025)",
-    "journal": "Remote Sensing",
-    "source": "openalex:cryosphere",
-    "url": "https://doi.org/10.3390/rs0004696219",
-    "doi": "10.3390/rs0004696219",
-    "abstract": "Neighboring glaciers in the central Chilean Andes can exhibit contrasting changes in area despite experiencing similar regional climatic conditions. We reconstructed the annual areas of the Paloma Oeste Glacier (POG), located near open-pit copper mines, and the Bello Glacier (BG) using Landsat imagery for the hydrological years 2000–2025. We summarized climatic indicators using principal component analysis and a Seasonal Snow-Cover Index (SSCI) and modeled near-surface black carbon (BC) concentrations from MERRA-2 (BCSMASS). The SSCI represents the percentage of snow-covered pixels surrounding each glacier in the Landsat scene used for mapping. The analysis included first-difference regressions with relative-importance (LMG) decomposition, a comparative panel regression, uncertainty analyses, and out-of-sample checks. Between 2000 and 2025, POG and BG lost 61.7% and 45.2% of their initial areas, respectively. April–September precipitation declined by approximately 42% at both sites after 2010. The SSCI accounted for 63.2% and 62.3% of the variance explained by the first-difference models for POG and BG, respectively, while a precipitation–Pacific Decadal Oscillation component was statistically significant only at BG. Although mean BCSMASS concentrations were 3.6 times higher at POG than at BG, their interannual changes showed no statistically significant association with changes in glacier area at either glacier. Lagged and cumulative BC terms were also not statistically significant, although they accounted for 15–22% of the variance explained by the POG model. Over the study period, the normalized POG area was approximately 15 percentage points lower than that of BG on average. By 2025, POG and BG retained 38.3% and 54.8% of their initial areas, respectively. No individual covariate was significantly associated with the difference between glaciers. These findings indicate that interpreting annual glacier-area changes from optical imagery requires explicit statistical control for residual seasonal snow. Multiyear measurements of light-absorbing impurities in snow and ice at both glaciers are needed to evaluate the potential effects of persistent BC exposure.",
+    "title": "Rare species advantage in Antarctic lakes",
+    "journal": "Science Advances",
+    "source": "rss:sciadv",
+    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg5603?af=R",
+    "doi": "10.1126/sciadv.aeg5603?af=r",
+    "abstract": "Science Advances, Volume 13, Issue 1, January 2027.",
     "authors": [
-      "Lina Mabel Castro",
-      "Felipe McCracken",
-      "Tomás Rafael Bolaño-Ortiz",
-      "Álvaro Ossandón",
-      "Mauricio Osses",
-      "Raúl P. Flores",
-      "Karina Vallejos"
+      "Emily R. Reynebeau",
+      "Cristina D. Takacs-Vesbach",
+      "Davorka Gulisija",
+      "Mitchell G. Newberry"
     ],
     "is_editorial": false,
     "abstract_missing": false,
     "always_include": false,
     "score_boost": 0.0,
-    "score": 3.0,
+    "score": 4.0,
     "matched": [
-      "glacier"
+      "Antarctic"
     ],
-    "published": "2026-12-24",
-    "first_seen": "2026-12-25"
+    "published": null,
+    "first_seen": "2027-01-02"
+  },
+  {
+    "title": "Antarctic fast-ice disintegration triggers extreme biogenic sulfur emissions",
+    "journal": "Science Advances",
+    "source": "rss:sciadv",
+    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aek2635?af=R",
+    "doi": "10.1126/sciadv.aek2635?af=r",
+    "abstract": "Science Advances, Volume 13, Issue 1, January 2027.",
+    "authors": [
+      "Eunho Jang",
+      "Ki-Tae Park",
+      "Young Jun Yoon"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 4.0,
+    "matched": [
+      "Antarctic"
+    ],
+    "published": null,
+    "first_seen": "2027-01-02"
+  },
+  {
+    "title": "The conundrum of Holocene East Asian summer monsoon evolution",
+    "journal": "Science Advances",
+    "source": "rss:sciadv",
+    "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei9645?af=R",
+    "doi": "10.1126/sciadv.aei9645?af=r",
+    "abstract": "Science Advances, Volume 13, Issue 1, January 2027.",
+    "authors": [
+      "Jianbao Liu",
+      "Xiaokang Liu",
+      "Shengqian Chen",
+      "Jianhui Chen",
+      "Jie Chen",
+      "Yanwu Duan",
+      "Hai Cheng",
+      "Fahu Chen"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 4.0,
+    "matched": [
+      "Holocene"
+    ],
+    "published": null,
+    "first_seen": "2027-01-02"
+  },
+  {
+    "title": "Chlorophyll Trends and Hotspots in the Southern Ocean: A 25‐Year Multi‐Satellite Analysis",
+    "journal": "JGR Oceans",
+    "source": "rss:jgr-oceans",
+    "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024781?af=R",
+    "doi": "10.1029/2026jc024781",
+    "abstract": "Journal of Geophysical Research: Oceans, Volume 132, Issue 1, January 2027.",
+    "authors": [
+      "Carlos E. Del Castillo",
+      "Emily Mocek",
+      "Guoqing Wang",
+      "Marina Engelhardt",
+      "Vivien Kocsis",
+      "Lionel Arteaga",
+      "Cecile S. Rousseaux"
+    ],
+    "is_editorial": false,
+    "abstract_missing": false,
+    "always_include": false,
+    "score_boost": 0.0,
+    "score": 4.0,
+    "matched": [
+      "Southern Ocean"
+    ],
+    "published": "2027-01-02",
+    "first_seen": "2027-01-02"
   },
   {
     "title": "Tropical Pacific Corals Reveal Coherent Reductions in Early 19th Century ENSO Variability",
